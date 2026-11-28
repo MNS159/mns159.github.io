@@ -1,0 +1,2477 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "edition": "Morning edition",
+  "generated_at": "2026-11-28T18:19:32+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-trump-officials-expedite-construction-projects-a",
+          "section": "politics",
+          "headline": "Trump officials expedite construction projects ahead of Democratic takeover of Congress",
+          "beat_label": "White House/Congress",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.3,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 2,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "Washington Post",
+            "MSN",
+            "Facebook"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Washington Post",
+              "url": "https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "MSN",
+              "url": "https://www.msn.com/en-us/news/other/ar-AA2inwN3"
+            },
+            {
+              "outlet": "Facebook",
+              "url": "https://www.facebook.com/washingtonpost/posts/exclusive-mark-paoletta-a-white-house-official-who-leads-the-national-capital-pl/1523974189594451/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Mark Paoletta is a White House official.",
+                "status": "supported",
+                "source_ids": [
+                  "The Washington Post",
+                  "MSN",
+                  "Facebook"
+                ]
+              },
+              {
+                "text": "Mark Paoletta leads the National Capital Planning Commission (NCPC).",
+                "status": "supported",
+                "source_ids": [
+                  "The Washington Post",
+                  "MSN",
+                  "Facebook"
+                ]
+              },
+              {
+                "text": "Paoletta is holding a special meeting of the NCPC.",
+                "status": "supported",
+                "source_ids": [
+                  "The Washington Post",
+                  "MSN",
+                  "Facebook"
+                ]
+              },
+              {
+                "text": "The stated purpose of the meeting is to expedite several of President Trump's planned construction projects.",
+                "status": "supported",
+                "source_ids": [
+                  "The Washington Post",
+                  "MSN",
+                  "Facebook"
+                ]
+              },
+              {
+                "text": "The meeting is scheduled to take place in the days before Democrats take control of Congress.",
+                "status": "supported",
+                "source_ids": [
+                  "The Washington Post",
+                  "MSN",
+                  "Facebook"
+                ]
+              },
+              {
+                "text": "The story was reported by The Washington Post.",
+                "status": "supported",
+                "source_ids": [
+                  "The Washington Post",
+                  "MSN",
+                  "Facebook"
+                ]
+              },
+              {
+                "text": "The story appeared on MSN.",
+                "status": "supported",
+                "source_ids": [
+                  "The Washington Post",
+                  "MSN",
+                  "Facebook"
+                ]
+              },
+              {
+                "text": "The story appeared on Facebook.",
+                "status": "supported",
+                "source_ids": [
+                  "The Washington Post",
+                  "MSN",
+                  "Facebook"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "ladder": {
+            "facts": [
+              "Mark Paoletta, a White House official, leads the National Capital Planning Commission (NCPC)",
+              "Paoletta is holding a special meeting of the NCPC",
+              "The stated purpose of the meeting is to expedite several of President Trump's planned construction projects",
+              "The meeting is scheduled to take place in the days before Democrats take control of Congress",
+              "The story was reported by The Washington Post and also appeared on MSN and Facebook"
+            ],
+            "analysis": "The available material does not specify which construction projects are involved, their cost, location, or legal basis, nor does it explain the National Capital Planning Commission's role or authority. It also does not include any statements from Paoletta, the NCPC, or congressional leaders explaining the reason for the timing of the meeting before the change in control of Congress.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "implications": "Further reporting will likely need to identify the specific projects being expedited, the role and authority of the National Capital Planning Commission, and whether the timing before the congressional transition carries any procedural or legal significance, including whether incoming Democratic lawmakers raise oversight questions about the move."
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-myanmar-military-air-strikes-kill-dozens-at-wedd",
+          "section": "world",
+          "headline": "Myanmar military air strikes kill dozens at wedding, school, and other civilian sites",
+          "beat_label": "Myanmar Conflict",
+          "byline": "International & World desk",
+          "body": [
+            "Myanmar’s military has carried out a series of air strikes on civilian sites across the country, killing dozens of people in attacks on a wedding venue, a school, a market, and a residential area, according to witnesses, rescue officials, and the exiled National Unity Government (NUG). The deadliest strike occurred Saturday afternoon in Moe Bye village, in southern Shan state, where a wedding venue was bombed. A local aid group reported 21 people killed, including five children, and more than 40 wounded. Rescuers said a second bomb was dropped after they arrived, wounding additional people.",
+            "On Thursday, an air strike hit a school in In Yon village, in central Myanmar’s Magway region, killing at least 20 civilians, including students, young monks, and teachers, according to the NUG. The NUG also said nine members of the People’s Defence Forces were killed in the same attack, which involved bombs, artillery, and drones. In a separate attack Saturday evening, the military bombed a residential area in Mrauk-U town, in western Rakhine state, killing more than 10 people and wounding about 20 others, according to witnesses. A market in Mrauk-U was also hit, with a local funeral organisation reporting nine dead. The area is controlled by the Arakan Army, one of the strongest ethnic armed groups fighting the military regime.",
+            "Myanmar’s military-led government has not commented on the strikes. The attacks are the latest mass-casualty incidents in the brutal civil war that began after the military seized power in a February 2021 coup, toppling the elected civilian government led by Aung San Suu Kyi. Monitoring group ACLED says more than 100,000 people have been killed on all sides in the conflict. Military air strikes have occurred almost daily since the coup, with villages burned and ground offensives carried out in areas the military cannot control, including territories held by the NUG and ethnic armed organisations.",
+            "The strikes come days after the International Court of Justice (ICJ) ruled on November 19 that Myanmar committed genocide against its mostly Muslim Rohingya minority during a 2017 military crackdown that killed thousands and forced more than 700,000 to flee. It was the first time an international court had found a state guilty of genocide. Myanmar’s leader, Min Aung Hlaing, who led the 2021 coup and was installed as civilian president this year after widely criticised elections, said his government would not comply with “inappropriate” aspects of the ruling, according to state media."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Al Jazeera"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Myanmar's military has carried out a series of air strikes.",
+                "status": "supported",
+                "source_ids": [
+                  "witnesses",
+                  "rescue officials",
+                  "exiled National Unity Government (NUG)"
+                ]
+              },
+              {
+                "text": "The air strikes were on civilian sites.",
+                "status": "supported",
+                "source_ids": [
+                  "witnesses",
+                  "rescue officials",
+                  "exiled National Unity Government (NUG)"
+                ]
+              },
+              {
+                "text": "The air strikes were across the country.",
+                "status": "supported",
+                "source_ids": [
+                  "witnesses",
+                  "rescue officials",
+                  "exiled National Unity Government (NUG)"
+                ]
+              },
+              {
+                "text": "The air strikes killed dozens of people.",
+                "status": "supported",
+                "source_ids": [
+                  "witnesses",
+                  "rescue officials",
+                  "exiled National Unity Government (NUG)"
+                ]
+              },
+              {
+                "text": "The attacks were on a wedding venue, a school, a market, and a residential area.",
+                "status": "supported",
+                "source_ids": [
+                  "witnesses",
+                  "rescue officials",
+                  "exiled National Unity Government (NUG)"
+                ]
+              },
+              {
+                "text": "The deadliest strike occurred Saturday afternoon in Moe Bye village, in southern Shan state, where a wedding venue was bombed.",
+                "status": "supported",
+                "source_ids": [
+                  "local aid group"
+                ]
+              },
+              {
+                "text": "A local aid group reported 21 people killed, including five children, and more than 40 wounded.",
+                "status": "supported",
+                "source_ids": [
+                  "local aid group"
+                ]
+              },
+              {
+                "text": "Rescuers said a second bomb was dropped after they arrived, wounding additional people.",
+                "status": "supported",
+                "source_ids": [
+                  "rescuers"
+                ]
+              },
+              {
+                "text": "On Thursday, an air strike hit a school in In Yon village, in central Myanmar's Magway region, killing at least 20 civilians, including students, young monks, and teachers.",
+                "status": "supported",
+                "source_ids": [
+                  "exiled National Unity Government (NUG)"
+                ]
+              },
+              {
+                "text": "The NUG said nine members of the People's Defence Forces were killed in the same attack.",
+                "status": "supported",
+                "source_ids": [
+                  "exiled National Unity Government (NUG)"
+                ]
+              },
+              {
+                "text": "The attack involved bombs, artillery, and drones.",
+                "status": "supported",
+                "source_ids": [
+                  "exiled National Unity Government (NUG)"
+                ]
+              },
+              {
+                "text": "In a separate attack Saturday evening, the military bombed a residential area in Mrauk-U town, in western Rakhine state, killing more than 10 people and wounding about 20 others.",
+                "status": "supported",
+                "source_ids": [
+                  "witnesses"
+                ]
+              },
+              {
+                "text": "A market in Mrauk-U was also hit, with a local funeral organisation reporting nine dead.",
+                "status": "supported",
+                "source_ids": [
+                  "local funeral organisation"
+                ]
+              },
+              {
+                "text": "The area is controlled by the Arakan Army.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Arakan Army is one of the strongest ethnic armed groups fighting the military regime.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Myanmar's military-led government has not commented on the strikes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The attacks are the latest mass-casualty incidents in the civil war.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The civil war began after the military seized power in a February 2021 coup.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The coup toppled the elected civilian government led by Aung San Suu Kyi.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Monitoring group ACLED says more than 100,000 people have been killed on all sides in the conflict.",
+                "status": "supported",
+                "source_ids": [
+                  "ACLED"
+                ]
+              },
+              {
+                "text": "Military air strikes have occurred almost daily since the coup.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Villages have been burned since the coup.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ground offensives have been carried out in areas the military cannot control.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The areas include territories held by the NUG and ethnic armed organisations.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The strikes come days after the International Court of Justice (ICJ) ruled on November 19.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The ICJ ruled that Myanmar committed genocide against its mostly Muslim Rohingya minority during a 2017 military crackdown.",
+                "status": "supported",
+                "source_ids": [
+                  "International Court of Justice (ICJ)"
+                ]
+              },
+              {
+                "text": "The crackdown killed thousands.",
+                "status": "supported",
+                "source_ids": [
+                  "International Court of Justice (ICJ)"
+                ]
+              },
+              {
+                "text": "The crackdown forced more than 700,000 to flee.",
+                "status": "supported",
+                "source_ids": [
+                  "International Court of Justice (ICJ)"
+                ]
+              },
+              {
+                "text": "It was the first time an international court had found a state guilty of genocide.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Myanmar's leader is Min Aung Hlaing.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Min Aung Hlaing led the 2021 coup.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "He was installed as civilian president this year after widely criticised elections.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "He said his government would not comply with 'inappropriate' aspects of the ruling.",
+                "status": "supported",
+                "source_ids": [
+                  "state media"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.85,
+          "significance": 0.85,
+          "image": {
+            "url": "static/img/2026-11-28/world-myanmar-military-air-strikes-kill-dozens-at-wedd.jpg",
+            "alt": "Photograph of Myanmar military aircraft or bombed village in Shan state",
+            "credit": "Photo: GeminiAviation / Wikimedia Commons (CC BY-SA 4.0)",
+            "license": "CC BY-SA 4.0",
+            "width": 1000,
+            "height": 666
+          }
+        },
+        {
+          "id": "world-iran-denies-involvement-in-kuwait-drone-strike-t",
+          "section": "world",
+          "headline": "Iran denies involvement in Kuwait drone strike that killed two Italians",
+          "beat_label": "Iran-Israel War",
+          "byline": "International & World desk",
+          "body": [
+            "Two Italian nationals working for a European defence company in Kuwait were killed on Thursday when a drone struck a military site. The victims were identified as Antonio Saccoccio, 65, and Emanuele Lo Russo, 36. A Kuwaiti and a Pakistani national were also injured in the attack. Italy and Kuwait have attributed the strike to an Iranian-origin drone, but Iran has officially denied any role, calling the incident a \"false flag\" operation intended to draw European countries deeper into the conflict.",
+            "Iranian officials have offered conflicting narratives. Foreign Minister Abbas Araghchi described the incident as \"suspicious\" and said it \"looks like a precooked recipe for war,\" while Brigadier General Abolfazl Shekarchi accused the United States and Israel of a history of launching false flag operations. Some Iranian state-aligned media have suggested Ukraine was behind the attack, pointing to a recent Ukrainian strike on Russian vessels in Libya. Italy's Foreign Minister Antonio Tajani said the deaths were caused by shrapnel from an intercepted drone and acknowledged the possibility that Iran-aligned militias in other countries could have launched the projectiles.",
+            "The attack has heightened tensions between Iran and the European Union. EU Commission President Ursula von der Leyen said the bloc \"must step up pressure on Iran to put an end to these unacceptable attacks\" on Kuwait and other regional allies. James Moran, a former EU diplomat, said the incident will have negative effects on EU-Iranian relations, though he does not expect a kinetic response from Europe. Experts noted that the deaths could become a politically sensitive issue in Europe if public opinion links the attack to the ongoing US-Israeli war, which has disrupted energy supplies and driven up prices.",
+            "UN Secretary-General António Guterres condemned the drone attack and expressed solidarity with Kuwait, offering condolences to the victims' families. He called on all parties to exercise restraint and warned that renewed hostilities would have devastating consequences for the region and beyond. Analysts say the attack may be aimed at degrading Kuwait's defence capabilities ahead of a possible confrontation with the United States. The Italian government has not yet vowed military retaliation or additional sanctions against Iran."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.0,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 2,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "Al Jazeera",
+            "UN News"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+            },
+            {
+              "outlet": "UN News",
+              "url": "https://news.un.org/en/story/2026/11/1168893"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Two Italian nationals working for a European defence company in Kuwait were killed on Thursday when a drone struck a military site.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The victims were identified as Antonio Saccoccio, 65, and Emanuele Lo Russo, 36.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "A Kuwaiti and a Pakistani national were also injured in the attack.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Italy and Kuwait have attributed the strike to an Iranian-origin drone.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Iran has officially denied any role, calling the incident a 'false flag' operation intended to draw European countries deeper into the conflict.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Iranian Foreign Minister Abbas Araghchi described the incident as 'suspicious' and said it 'looks like a precooked recipe for war.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Brigadier General Abolfazl Shekarchi accused the United States and Israel of a history of launching false flag operations.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Some Iranian state-aligned media have suggested Ukraine was behind the attack, pointing to a recent Ukrainian strike on Russian vessels in Libya.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Italy's Foreign Minister Antonio Tajani said the deaths were caused by shrapnel from an intercepted drone.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Tajani acknowledged the possibility that Iran-aligned militias in other countries could have launched the projectiles.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "EU Commission President Ursula von der Leyen said the bloc 'must step up pressure on Iran to put an end to these unacceptable attacks' on Kuwait and other regional allies.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "James Moran, a former EU diplomat, said the incident will have negative effects on EU-Iranian relations.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Moran does not expect a kinetic response from Europe.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Experts noted that the deaths could become a politically sensitive issue in Europe if public opinion links the attack to the ongoing US-Israeli war, which has disrupted energy supplies and driven up prices.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "UN Secretary-General António Guterres condemned the drone attack and expressed solidarity with Kuwait, offering condolences to the victims' families.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Guterres called on all parties to exercise restraint and warned that renewed hostilities would have devastating consequences for the region and beyond.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts say the attack may be aimed at degrading Kuwait's defence capabilities ahead of a possible confrontation with the United States.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Italian government has not yet vowed military retaliation or additional sanctions against Iran.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.75
+        },
+        {
+          "id": "world-zelenskyy-criticizes-trump-s-strange-friendship-",
+          "section": "world",
+          "headline": "Zelenskyy criticizes Trump's 'strange' friendship with Putin, says US not pushing Russia hard enough",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk",
+          "body": [
+            "Ukrainian President Volodymyr Zelenskyy has voiced deep frustration with the United States, criticizing Donald Trump for calling Russian President Vladimir Putin 'my friend' and saying delays in delivering vital anti-ballistic missiles were costing Ukrainian lives. In an interview with the BBC at his central Kyiv office, Zelenskyy complained the US was not pushing Russia hard enough in peace talks and called it 'strange' that Trump posted a photo of himself embracing Putin. 'He's an aggressor, and a killer... He can't be a friend. Just cannot be,' Zelenskyy said, adding it was like saying you were friends with Adolf Hitler during World War Two.",
+            "Trump defended his reference to Putin on Thursday, telling reporters: 'We want to stop killing. I could say he's not a friend... I want to make a deal.' He added: 'I could walk in and say, I don't like you, and then we have the same problem that we have with Zelenskyy and Putin. You know... the biggest problem to that settlement is the fact that you have two leaders that really hate each other.' Kremlin spokesman Dmitry Peskov said Zelenskyy was 'insulting his counterpart,' showing that the Ukrainian leader 'is not willing to follow the path of (a) peace settlement.'",
+            "Since a bruising encounter with Trump in the Oval Office in 2025, Zelenskyy has been careful how he handles relations with the US. Trump's two envoys, Jared Kushner and Steve Witkoff, have been trying to negotiate a peace deal between Russia and Ukraine, but they often seem more in tune with Moscow's position than that of Kyiv. Kushner, Trump's son-in-law, said on Wednesday that Putin had shown 'restraint' by not using nuclear weapons in Ukraine and described Putin as a 'grand master of politics'. The latest round of peace talks in Abu Dhabi earlier this month made no obvious progress; Zelenskyy described it as 'the more we know, the more problems'. He said talks were expected to resume in December.",
+            "Zelenskyy also complained that the US was not delivering paid-for Patriot missiles that could stop Russia's ballistic missiles, saying the Pentagon was focusing on the Middle East. 'It's a pity they made a focus on Middle East and they help them more… It's a pity. We have huge questions with this,' Zelenskyy said. 'The deficit of these missiles - that is people's lives.' He confirmed that the US satellite communications system Starlink and its military version Starshield were still being restricted in occupied areas of Ukraine. Asked whose decision that was, Zelenskyy replied: 'Technically SpaceX, politically - I don't know, I really don't know. It's like... ping pong. We are asking one side, they say it's the other.'",
+            "Russian strikes across Ukraine have been growing more frequent and more deadly; the number of civilians being killed is at an all-time high. Russia launched close to 300 aerial attacks a week through Nov. 20 on Ukraine's civilian infrastructure, according to the Armed Conflict Location & Event Data Project. Zelenskyy said Ukraine's military can now destroy about 70% of Russia's fastest drones, but there is a 'very, very big' deficit of interceptors to stop ballistic missiles. Recent attacks on Kyiv have targeted bridges over the Dnipro River, apparently trying to cut the city in two. Some residents have already left town for the winter and businesses closed as power cuts and strikes on logistics networks have pushed operating costs unmanageably high. 'People can go, but we will try to defend our capital in any way. We need our capital. Without a capital, you don't have a country,' Zelenskyy said.",
+            "European Union leaders on Thursday failed to reach consensus after fraught talks over a new $49 billion loan for Ukraine's economic and military needs next year. Elections in the EU over the next 12 months could amplify the influence of parties reluctant to send more money to Ukraine and may fray the continent's support. Zelenskyy called for 'real helpful allies, who can push Russia' to achieve results and urged the US to live up to its reputation as a strong country with 'power and respect'. 'When you try to be very neutral with the aggressor... it means you support victims and you support also aggressor. It's not right,' he said."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.2,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 1,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "BBC",
+            "NBC News"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "NBC News",
+              "url": "https://www.nbcnews.com/world/ukraine/zelenskyy-questions-trumps-strange-reference-putin-friend-rcna611653",
+              "lean": -0.3,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Ukrainian President Volodymyr Zelenskyy voiced deep frustration with the United States.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy criticized Donald Trump for calling Russian President Vladimir Putin 'my friend'.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said delays in delivering vital anti-ballistic missiles were costing Ukrainian lives.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy complained the US was not pushing Russia hard enough in peace talks.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy called it 'strange' that Trump posted a photo of himself embracing Putin.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said 'He's an aggressor, and a killer... He can't be a friend. Just cannot be.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said it was like saying you were friends with Adolf Hitler during World War Two.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Trump defended his reference to Putin on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Trump told reporters: 'We want to stop killing. I could say he's not a friend... I want to make a deal.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Trump said: 'I could walk in and say, I don't like you, and then we have the same problem that we have with Zelenskyy and Putin.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Trump said: 'the biggest problem to that settlement is the fact that you have two leaders that really hate each other.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kremlin spokesman Dmitry Peskov said Zelenskyy was 'insulting his counterpart.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Peskov said Zelenskyy 'is not willing to follow the path of (a) peace settlement.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Since a bruising encounter with Trump in the Oval Office in 2025, Zelenskyy has been careful how he handles relations with the US.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Trump's two envoys, Jared Kushner and Steve Witkoff, have been trying to negotiate a peace deal between Russia and Ukraine.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kushner and Witkoff often seem more in tune with Moscow's position than that of Kyiv.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kushner said on Wednesday that Putin had shown 'restraint' by not using nuclear weapons in Ukraine.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kushner described Putin as a 'grand master of politics'.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The latest round of peace talks in Abu Dhabi earlier this month made no obvious progress.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy described the talks as 'the more we know, the more problems'.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said talks were expected to resume in December.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy complained that the US was not delivering paid-for Patriot missiles that could stop Russia's ballistic missiles.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said the Pentagon was focusing on the Middle East.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said: 'It's a pity they made a focus on Middle East and they help them more… It's a pity. We have huge questions with this.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said: 'The deficit of these missiles - that is people's lives.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy confirmed that the US satellite communications system Starlink and its military version Starshield were still being restricted in occupied areas of Ukraine.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy replied to a question about whose decision that was: 'Technically SpaceX, politically - I don't know, I really don't know. It's like... ping pong. We are asking one side, they say it's the other.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Russian strikes across Ukraine have been growing more frequent and more deadly.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The number of civilians being killed is at an all-time high.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Russia launched close to 300 aerial attacks a week through Nov. 20 on Ukraine's civilian infrastructure, according to the Armed Conflict Location & Event Data Project.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC",
+                  "Armed Conflict Location & Event Data Project"
+                ]
+              },
+              {
+                "text": "Zelenskyy said Ukraine's military can now destroy about 70% of Russia's fastest drones.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said there is a 'very, very big' deficit of interceptors to stop ballistic missiles.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Recent attacks on Kyiv have targeted bridges over the Dnipro River.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Recent attacks on Kyiv apparently tried to cut the city in two.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Some residents have already left town for the winter and businesses closed as power cuts and strikes on logistics networks have pushed operating costs unmanageably high.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said: 'People can go, but we will try to defend our capital in any way. We need our capital. Without a capital, you don't have a country.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "European Union leaders on Thursday failed to reach consensus after fraught talks over a new $49 billion loan for Ukraine's economic and military needs next year.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Elections in the EU over the next 12 months could amplify the influence of parties reluctant to send more money to Ukraine.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Elections in the EU over the next 12 months may fray the continent's support.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy called for 'real helpful allies, who can push Russia' to achieve results.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy urged the US to live up to its reputation as a strong country with 'power and respect'.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelenskyy said: 'When you try to be very neutral with the aggressor... it means you support victims and you support also aggressor. It's not right.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.75
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [
+        {
+          "id": "markets-s-p-500-enters-correction-but-dow-posts-best-wee",
+          "section": "markets",
+          "headline": "S&P 500 enters correction but Dow posts best week since 2022",
+          "beat_label": "Stock Markets",
+          "byline": "Financial & Markets desk",
+          "body": [
+            "The S&P 500 fell into a correction on Nov. 20 for the first time since April 2025, closing at 6,910.39 after a 3.7% decline that marked its seventh consecutive daily drop. The index ended 11.6% below its Oct. 6 record close of 7,818.93. A correction is defined as a decline of at least 10% from a recent high. The selloff was driven by mounting investor concern over a potential slowdown in AI spending, elevated mega-cap technology valuations, and the path of Federal Reserve interest rate policy.",
+            "Despite the correction, major U.S. benchmarks posted strong weekly gains in the holiday-shortened week ending Nov. 27. The Dow Jones Industrial Average rose 591.99 points, or 1.18%, to close at 50,774.94 on Friday, notching its biggest weekly advance since October 2022. The S&P 500 added 1.6% to end at 7,297.49, posting its best week since April 2025. The Nasdaq Composite surged 2.31% to 24,129.50, also scoring its largest weekly gain since April. For the week, the Dow and S&P 500 each rose more than 5%, while the Nasdaq gained more than 6%.",
+            "The week began with a sharp rally after Jensen Huang was reinstated as CEO at Nvidia, sending the stock up 31% on Monday and driving the S&P 500 and Nasdaq to their best single-day performances since April 2025. The Dow advanced more than 1,400 points, or roughly 3%, that day. However, Nvidia and other AI-related stocks gave back some of those gains later in the week. Technology stocks led Friday's bounce: Meta Platforms and Amazon each rose more than 3% and about 4%, respectively, while Broadcom gained nearly 4% and shares of AI lab Anthropic added nearly 11%.",
+            "The S&P 500 correction does not necessarily foreshadow a recession or bear market. A bear market, defined as a drop of 20% or more from a recent peak, has overlapped with a recession in eight of 13 instances since 1962, according to a CNBC analysis, but five bear markets occurred without one, including in 1987 and 2022. Deutsche Bank macro strategist Henry Allen noted that every S&P 500 bear market since the 1962 'Kennedy Slide' has coincided with at least one of three factors: a recession, worsening economic data raising recession fears, or a cycle of Fed rate hikes. None of those are present today, he said. Economic data remain solid, with the November U.S. flash composite Purchasing Managers' Index at 54.6, indicating expansion. Allen also observed that markets are pricing fewer Fed rate hikes through September 2027 than they were on Oct. 6, when the S&P 500 set its record, and that pricing has 'shifted slightly dovishly with the equity declines.'",
+            "Analysts point to a range of factors behind the volatility, including a rethinking of the AI data-center buildout amid cost concerns, expected slowdowns in data-center construction following Democratic gains in the midterm elections, expectations of slower earnings growth in 2027 and 2028, and the prospect of more aggressive Fed rate increases amid persistent inflation. The Morningstar US Technology Index is down about 24% from its peak, qualifying as a bear market. Market concentration has amplified the moves: as of Oct. 6, technology stocks made up 37% of the Morningstar US Total Market Index, with Nvidia alone accounting for nearly 7%. Between Oct. 6 and Nov. 26, technology and communications services stocks were responsible for the entirety of the index's decline, with Nvidia's nearly 38% drop detracting 2.8 percentage points. 'Market corrections have tended to develop when several known risks intensify at once, rather than from an unexpected shock,' said Doug Beath, global equity strategist at the Wells Fargo Investment Institute.",
+            "Looking ahead, the Federal Reserve is widely expected to raise rates again at its final meeting of the year on Dec. 9. The latest personal consumption expenditures price index reading reinforced trader expectations for multiple rate hikes over the coming months. Ben Fulton, CEO of WEBs Investments, said fears surrounding AI, except those regarding debt financing, are 'a bit overblown,' and that the 'biggest risk' is whether AI companies can keep funding their growth. 'The risk seems to be on the upside right now,' he said. 'You don't want to be short this market, at least the AI names.'"
+          ],
+          "contested": false,
+          "covered_by": [
+            "CNBC",
+            "MarketWatch",
+            "Investor's Business Daily",
+            "Morningstar",
+            "Yahoo Finance"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
+            },
+            {
+              "outlet": "MarketWatch",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-thanksgiving-holiday-shortened-black-friday-trading"
+            },
+            {
+              "outlet": "Investor's Business Daily",
+              "url": "https://www.investors.com/research/investing-action-plan/stock-market-week-ahead-follow-throughs-and-footholds/"
+            },
+            {
+              "outlet": "Morningstar",
+              "url": "https://www.morningstar.com/markets/why-has-stock-market-gotten-so-volatile"
+            },
+            {
+              "outlet": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-just-dropped-correction-113202176.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The S&P 500 fell into a correction on Nov. 20 for the first time since April 2025.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The S&P 500 closed at 6,910.39 on Nov. 20.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The S&P 500's decline on Nov. 20 was 3.7%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The S&P 500's decline on Nov. 20 marked its seventh consecutive daily drop.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The S&P 500 ended 11.6% below its Oct. 6 record close of 7,818.93.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "A correction is defined as a decline of at least 10% from a recent high.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The selloff was driven by mounting investor concern over a potential slowdown in AI spending.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The selloff was driven by mounting investor concern over elevated mega-cap technology valuations.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The selloff was driven by mounting investor concern over the path of Federal Reserve interest rate policy.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Major U.S. benchmarks posted strong weekly gains in the holiday-shortened week ending Nov. 27.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Dow Jones Industrial Average rose 591.99 points, or 1.18%, to close at 50,774.94 on Friday, Nov. 27.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Dow's weekly advance was its biggest since October 2022.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The S&P 500 added 1.6% to end at 7,297.49 on Nov. 27.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The S&P 500's weekly gain was its best since April 2025.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Nasdaq Composite surged 2.31% to 24,129.50 on Nov. 27.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Nasdaq's weekly gain was its largest since April 2025.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "For the week ending Nov. 27, the Dow and S&P 500 each rose more than 5%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "For the week ending Nov. 27, the Nasdaq gained more than 6%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The week ending Nov. 27 began with a sharp rally after Jensen Huang was reinstated as CEO at Nvidia.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia's stock rose 31% on Monday of that week.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The S&P 500 and Nasdaq had their best single-day performances since April 2025 on that Monday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Dow advanced more than 1,400 points, or roughly 3%, on that Monday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia and other AI-related stocks gave back some of those gains later in the week.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Technology stocks led Friday's bounce.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Meta Platforms rose more than 3% on Friday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Amazon rose about 4% on Friday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Broadcom gained nearly 4% on Friday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Shares of AI lab Anthropic added nearly 11% on Friday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "A bear market is defined as a drop of 20% or more from a recent peak.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "A bear market has overlapped with a recession in eight of 13 instances since 1962, according to a CNBC analysis.",
+                "status": "supported",
+                "source_ids": [
+                  "CNBC"
+                ]
+              },
+              {
+                "text": "Five bear markets since 1962 occurred without a recession, including in 1987 and 2022.",
+                "status": "supported",
+                "source_ids": [
+                  "CNBC"
+                ]
+              },
+              {
+                "text": "Deutsche Bank macro strategist Henry Allen noted that every S&P 500 bear market since the 1962 'Kennedy Slide' has coincided with at least one of three factors: a recession, worsening economic data raising recession fears, or a cycle of Fed rate hikes.",
+                "status": "supported",
+                "source_ids": [
+                  "Deutsche Bank"
+                ]
+              },
+              {
+                "text": "Henry Allen said none of those three factors are present today.",
+                "status": "supported",
+                "source_ids": [
+                  "Deutsche Bank"
+                ]
+              },
+              {
+                "text": "The November U.S. flash composite Purchasing Managers' Index was at 54.6, indicating expansion.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Henry Allen observed that markets are pricing fewer Fed rate hikes through September 2027 than they were on Oct. 6, when the S&P 500 set its record.",
+                "status": "supported",
+                "source_ids": [
+                  "Deutsche Bank"
+                ]
+              },
+              {
+                "text": "Henry Allen observed that pricing has 'shifted slightly dovishly with the equity declines.'",
+                "status": "supported",
+                "source_ids": [
+                  "Deutsche Bank"
+                ]
+              },
+              {
+                "text": "Analysts point to a rethinking of the AI data-center buildout amid cost concerns as a factor behind the volatility.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts point to expected slowdowns in data-center construction following Democratic gains in the midterm elections as a factor behind the volatility.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts point to expectations of slower earnings growth in 2027 and 2028 as a factor behind the volatility.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts point to the prospect of more aggressive Fed rate increases amid persistent inflation as a factor behind the volatility.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Morningstar US Technology Index is down about 24% from its peak, qualifying as a bear market.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "As of Oct. 6, technology stocks made up 37% of the Morningstar US Total Market Index.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "As of Oct. 6, Nvidia alone accounted for nearly 7% of the Morningstar US Total Market Index.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Between Oct. 6 and Nov. 26, technology and communications services stocks were responsible for the entirety of the index's decline.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Between Oct. 6 and Nov. 26, Nvidia's nearly 38% drop detracted 2.8 percentage points from the index.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Doug Beath, global equity strategist at the Wells Fargo Investment Institute, said 'Market corrections have tended to develop when several known risks intensify at once, rather than from an unexpected shock.'",
+                "status": "supported",
+                "source_ids": [
+                  "Wells Fargo Investment Institute"
+                ]
+              },
+              {
+                "text": "The Federal Reserve is widely expected to raise rates again at its final meeting of the year on Dec. 9.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The latest personal consumption expenditures price index reading reinforced trader expectations for multiple rate hikes over the coming months.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ben Fulton, CEO of WEBs Investments, said fears surrounding AI, except those regarding debt financing, are 'a bit overblown.'",
+                "status": "supported",
+                "source_ids": [
+                  "WEBs Investments"
+                ]
+              },
+              {
+                "text": "Ben Fulton said the 'biggest risk' is whether AI companies can keep funding their growth.",
+                "status": "supported",
+                "source_ids": [
+                  "WEBs Investments"
+                ]
+              },
+              {
+                "text": "Ben Fulton said 'The risk seems to be on the upside right now.'",
+                "status": "supported",
+                "source_ids": [
+                  "WEBs Investments"
+                ]
+              },
+              {
+                "text": "Ben Fulton said 'You don't want to be short this market, at least the AI names.'",
+                "status": "supported",
+                "source_ids": [
+                  "WEBs Investments"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,297.49",
+            "chg": "−0.59%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,5.4 15.2,12.5 22.0,3.8 28.8,4.8 35.7,5.2 42.5,2.2"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "24,129.50",
+            "chg": "−0.82%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,4.8 15.2,12.5 22.0,3.6 28.8,5.7 35.7,6.6 42.5,3.3"
+          },
+          {
+            "sym": "Dow",
+            "val": "50,774.94",
+            "chg": "+0.03%",
+            "dir": "up",
+            "spark": "1.5,3.9 8.3,8.5 15.2,12.5 22.0,6.4 28.8,4.7 35.7,4.0 42.5,1.5"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,750.30",
+            "chg": "+1.79%",
+            "dir": "up",
+            "spark": "1.5,3.8 8.3,7.7 15.2,12.5 22.0,6.8 28.8,5.8 35.7,4.5 42.5,1.5"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "4.94%",
+            "chg": "-13 bp",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,2.2 15.2,9.3 22.0,9.0 28.8,9.7 35.7,12.5 42.5,8.1"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$83.08",
+            "chg": "−0.16%",
+            "dir": "down",
+            "spark": "1.5,3.7 9.7,1.5 17.9,12.5 26.1,7.1 34.3,2.4 42.5,4.1"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,668.50",
+            "chg": "−0.46%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,12.5 17.9,3.7 26.1,9.5 34.3,11.2 42.5,4.5"
+          },
+          {
+            "sym": "BTC",
+            "val": "$59,385",
+            "chg": "−2.90%",
+            "dir": "down",
+            "spark": "1.5,1.8 8.3,1.5 15.2,10.3 22.0,6.5 28.8,5.8 35.7,9.6 42.5,12.5"
+          },
+          {
+            "sym": "VIX",
+            "val": "23.8",
+            "chg": "−16.3%",
+            "dir": "down",
+            "spark": "1.5,8.3 8.3,1.5 15.2,9.9 22.0,10.2 28.8,8.4 35.7,9.8 42.5,12.5"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "AMD",
+            "chg": "−15.7%",
+            "dir": "down"
+          },
+          {
+            "sym": "UNH",
+            "chg": "−9.82%",
+            "dir": "down"
+          },
+          {
+            "sym": "DIS",
+            "chg": "+8.81%",
+            "dir": "up"
+          },
+          {
+            "sym": "AVGO",
+            "chg": "−8.57%",
+            "dir": "down"
+          },
+          {
+            "sym": "TSLA",
+            "chg": "+5.23%",
+            "dir": "up"
+          },
+          {
+            "sym": "WMT",
+            "chg": "+4.40%",
+            "dir": "up"
+          }
+        ],
+        "as_of": "1:20 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-steelers-win-after-releasing-aaron-rodgers-rodge",
+          "section": "sports",
+          "headline": "Steelers beat Broncos after releasing Aaron Rodgers; veteran QB unlikely to play again",
+          "beat_label": "NFL",
+          "byline": "Sports desk",
+          "body": [
+            "The Pittsburgh Steelers defeated the Denver Broncos 27-5 on Friday night, capping a week of upheaval that saw the team release starting quarterback Aaron Rodgers after he publicly criticized the franchise. The win, which came against a Denver side described as toothless, marked a strong rebound for the Steelers as players appeared to rally around head coach Mike McCarthy.",
+            "Rodgers, 42, signed a one-year deal with the Steelers after being released by the New York Jets with a June 1 designation following the 2024 season. In 10 games for Pittsburgh in 2026, he completed 60.9 percent of his passes for 2,241 yards, 16 touchdowns and six interceptions. According to a report from Tom Pelissero, Rodgers is now unlikely to play again after clearing waivers and becoming a free agent. League sources expressed skepticism that any team would sign him due to his age, current skill level, and potential disruption, though an emergency injury situation could still lead to a deal. One anonymous agent noted that Rodgers has now burned bridges with the Green Bay Packers, the Jets, and Pittsburgh: \"It's three for three now. I'd be very surprised if anyone does that.\"",
+            "The drama began after Rodgers made comments that painted the Steelers as a \"clown show,\" drawing criticism from commentators including Tom Brady, Terry Bradshaw, and Michael Strahan. Rodgers later defended his actions, saying he was barred from the facility before appearing on The Pat McAfee Show, and that he learned he was being benched via a text message from tight end Pat Freiermuth. Team leaders including pass rushers T.J. Watt and Cameron Heyward met with McCarthy to clear the air and bring their grievances to the table.",
+            "In a separate but notable development following the win, two of the organization's greatest players reunited for the first time in years. Antonio Brown shared photos of himself and former quarterback Ben Roethlisberger together at Roethlisberger's home, posting on X: \"Reunion with my brother # 7. So many great memories.\" Brown was in town for the game as part of the Terrible Tailgate, where he met with fans and signed autographs. The relationship between Brown and Roethlisberger had been rocky after Brown was traded in 2019, with Brown later apologizing in 2020 and contributing to Roethlisberger's retirement video. The photo, taken with a microphone in front of Roethlisberger in his basement, suggests a podcast episode between the two may be forthcoming.",
+            "The Steelers' victory over the Broncos demonstrated the team's ability to move past the Rodgers controversy, with players appearing to unite behind McCarthy. The future of Rodgers, a former first-round pick who agreed to a four-year, $134 million extension with over $100 million guaranteed in 2018 and later a three-year, $150 million extension with $101 million guaranteed before being traded to the Jets, remains uncertain. For now, the Steelers have turned the page, while Rodgers' NFL career appears to be at a crossroads."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Yahoo Sports",
+            "NFLTradeRumors.co"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/american-football/videos/c69vw7dyr9v3o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/nfl/articles/ben-roethlisberger-antonio-brown-reunite-180239739.html"
+            },
+            {
+              "outlet": "NFLTradeRumors.co",
+              "url": "https://nfltraderumors.co/report-aaron-rodgers-unlikely-to-play-again/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "The Pittsburgh Steelers defeated the Denver Broncos 27-5 on Friday night.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Steelers released starting quarterback Aaron Rodgers after he publicly criticized the franchise.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The win came against a Denver side described as toothless.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rodgers signed a one-year deal with the Steelers after being released by the New York Jets with a June 1 designation following the 2024 season.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In 10 games for Pittsburgh in 2026, Rodgers completed 60.9 percent of his passes for 2,241 yards, 16 touchdowns and six interceptions.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "According to a report from Tom Pelissero, Rodgers is now unlikely to play again after clearing waivers and becoming a free agent.",
+                "status": "supported",
+                "source_ids": [
+                  "Tom Pelissero"
+                ]
+              },
+              {
+                "text": "League sources expressed skepticism that any team would sign him due to his age, current skill level, and potential disruption.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "An emergency injury situation could still lead to a deal for Rodgers.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "One anonymous agent noted that Rodgers has now burned bridges with the Green Bay Packers, the Jets, and Pittsburgh.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The anonymous agent said: 'It's three for three now. I'd be very surprised if anyone does that.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rodgers made comments that painted the Steelers as a 'clown show.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rodgers drew criticism from commentators including Tom Brady, Terry Bradshaw, and Michael Strahan.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rodgers later defended his actions, saying he was barred from the facility before appearing on The Pat McAfee Show.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rodgers said he learned he was being benched via a text message from tight end Pat Freiermuth.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Team leaders including pass rushers T.J. Watt and Cameron Heyward met with McCarthy to clear the air and bring their grievances to the table.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Antonio Brown shared photos of himself and former quarterback Ben Roethlisberger together at Roethlisberger's home.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Brown posted on X: 'Reunion with my brother # 7. So many great memories.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Brown was in town for the game as part of the Terrible Tailgate, where he met with fans and signed autographs.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The relationship between Brown and Roethlisberger had been rocky after Brown was traded in 2019.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Brown later apologized in 2020 and contributed to Roethlisberger's retirement video.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The photo was taken with a microphone in front of Roethlisberger in his basement.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The photo suggests a podcast episode between the two may be forthcoming.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rodgers was a former first-round pick.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rodgers agreed to a four-year, $134 million extension with over $100 million guaranteed in 2018.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rodgers later agreed to a three-year, $150 million extension with $101 million guaranteed before being traded to the Jets.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8,
+          "significance": 0.575,
+          "image": {
+            "url": "static/img/2026-11-28/sports-steelers-win-after-releasing-aaron-rodgers-rodge.jpg",
+            "alt": "Photograph of Steelers vs Broncos football game",
+            "credit": "Photo: Staff Sgt. Breanne Donnell / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1000,
+            "height": 667
+          }
+        },
+        {
+          "id": "sports-nba-cup-knockout-round-bracket-set-after-final-g",
+          "section": "sports",
+          "headline": "NBA Cup Knockout-Round Bracket Set After Final Night of Group Play",
+          "beat_label": "NBA",
+          "byline": "Sports desk",
+          "body": [
+            "The eight-team knockout bracket for the 2026 NBA Cup is officially set following the conclusion of group play on Black Friday. The Dallas Mavericks entered the night as the only team guaranteed to advance, but a full field emerged after a dramatic 11-game slate. The Mavericks (4-0, +40 point differential) secured the top seed in the Western Conference, while the Detroit Pistons (3-1, +46) claimed the No. 1 seed in the East. The quarterfinals are scheduled for Dec. 4 and 5, with higher seeds hosting.",
+            "In the Eastern Conference, the Atlanta Hawks upset the previously unbeaten Boston Celtics 87-86 to win Group C, sending the Celtics into the knockout round as a wild card. The Pistons beat the Milwaukee Bucks 113-98 to take Group A and the top seed, while the Philadelphia 76ers defeated the Indiana Pacers 111-87 to win Group B and claim the No. 2 seed. The quarterfinal matchups are: No. 4 Celtics at No. 1 Pistons (Dec. 5 in Detroit), and No. 3 Hawks at No. 2 76ers (Dec. 4 in Atlanta).",
+            "In the Western Conference, the Portland Trail Blazers dominated the Golden State Warriors 116-94 to win Group C, with the San Antonio Spurs rallying from a 20-point deficit to beat the Los Angeles Lakers. The Memphis Grizzlies defeated the Minnesota Timberwolves 114-109 to take Group B. The West quarterfinals are: No. 4 Spurs at No. 1 Mavericks (Dec. 4 in Dallas), and No. 3 Grizzlies at No. 2 Trail Blazers (Dec. 5 in Portland). The Mavericks were the only team to finish group play undefeated.",
+            "The semifinals will be played Dec. 8 or 9 at the home arena of the higher seed, a change from previous years when both the semifinals and championship were held in Las Vegas. The championship game, which does not count toward regular-season standings, will be played Dec. 11 at Hinkle Fieldhouse on the campus of Butler University in Indianapolis. The league will reschedule the Dec. 11 game between the Atlanta Hawks and Portland Trail Blazers if either team reaches the final, according to a source cited by The New York Times.",
+            "Notable teams that failed to advance include the defending NBA Cup champion New York Knicks, who went 1-3 in group play, and the Los Angeles Lakers, who blew a 20-point lead to the Spurs on Friday. The Knicks became the first team to win both the NBA Cup and the NBA championship in the same season a year ago. The San Antonio Spurs, who lost the Cup final last season, are viewed as a heavy favorite in a bracket that saw several top Western Conference contenders eliminated."
+          ],
+          "contested": false,
+          "covered_by": [
+            "NYT",
+            "Yahoo Sports",
+            "Sports Illustrated",
+            "CBS Sports",
+            "OregonLive.com",
+            "Detroit Free Press",
+            "The Detroit News",
+            "NBC Sports Philadelphia",
+            "ESPN",
+            "CelticsBlog",
+            "New York Post"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/athletic/7819100/2026/11/28/nba-cup-portland-trail-blazers-atlanta-hawks-schedule/",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-cup-2026-knockout-round-bracket-officially-set-after-final-night-of-group-play-action-052840672.html"
+            },
+            {
+              "outlet": "Sports Illustrated",
+              "url": "https://www.si.com/nba/official-2026-nba-cup-bracket-full-schedule"
+            },
+            {
+              "outlet": "CBS Sports",
+              "url": "https://www.cbssports.com/nba/news/2026-nba-cup-bracket-schedule-group-stage-winners-and-losers/"
+            },
+            {
+              "outlet": "OregonLive.com",
+              "url": "https://www.oregonlive.com/blazers/2026/11/the-trail-blazers-arent-just-a-feel-good-story-theyre-13-6-and-heading-to-the-nba-cup.html"
+            },
+            {
+              "outlet": "Detroit Free Press",
+              "url": "https://www.freep.com/story/sports/nba/pistons/2026/11/27/detroit-pistons-game-score-recap-milwaukee-bucks-isaiah-joe/92987678007/"
+            },
+            {
+              "outlet": "The Detroit News",
+              "url": "https://www.detroitnews.com/story/sports/nba/pistons/2026/11/27/pistons-bench-helps-key-victory-over-lowly-bucks-in-nba-cup/92985345007/"
+            },
+            {
+              "outlet": "NBC Sports Philadelphia",
+              "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-pacers-analysis-lebron-james-joel-embiid-nba-cup/770058/"
+            },
+            {
+              "outlet": "ESPN",
+              "url": "https://www.espn.com/nba/recap?gameId=401909328"
+            },
+            {
+              "outlet": "CelticsBlog",
+              "url": "https://www.celticsblog.com/celtics-scores-results/151106/celtics-lose-group-c-to-hawks-87-86-will-be-play-in-wildcard"
+            },
+            {
+              "outlet": "New York Post",
+              "url": "https://nypost.com/2026/11/27/sports/knicks-eliminated-from-nba-cup-after-comeback-vs-heat-comes-up-short/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "The eight-team knockout bracket for the 2026 NBA Cup is officially set following the conclusion of group play on Black Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Dallas Mavericks entered the night as the only team guaranteed to advance.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "A full field emerged after a dramatic 11-game slate.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Mavericks secured the top seed in the Western Conference with a 4-0 record and +40 point differential.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Detroit Pistons claimed the No. 1 seed in the East with a 3-1 record and +46 point differential.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The quarterfinals are scheduled for December 4 and 5.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "Higher seeds host the quarterfinals.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Atlanta Hawks defeated the Boston Celtics 87-86 to win Group C.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Boston Celtics were previously unbeaten before the game against the Hawks.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Celtics advanced to the knockout round as a wild card.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Detroit Pistons defeated the Milwaukee Bucks 113-98 to win Group A and the top seed.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Philadelphia 76ers defeated the Indiana Pacers 111-87 to win Group B and claim the No. 2 seed.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The quarterfinal matchup is No. 4 Celtics at No. 1 Pistons on December 5 in Detroit.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The quarterfinal matchup is No. 3 Hawks at No. 2 76ers on December 4 in Atlanta.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Portland Trail Blazers defeated the Golden State Warriors 116-94 to win Group C.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The San Antonio Spurs rallied from a 20-point deficit to beat the Los Angeles Lakers.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Memphis Grizzlies defeated the Minnesota Timberwolves 114-109 to win Group B.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The West quarterfinal matchup is No. 4 Spurs at No. 1 Mavericks on December 4 in Dallas.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The West quarterfinal matchup is No. 3 Grizzlies at No. 2 Trail Blazers on December 5 in Portland.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Mavericks were the only team to finish group play undefeated.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The semifinals will be played December 8 or 9 at the home arena of the higher seed.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "In previous years, both the semifinals and championship were held in Las Vegas.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The championship game does not count toward regular-season standings.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The championship game will be played December 11 at Hinkle Fieldhouse on the campus of Butler University in Indianapolis.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The league will reschedule the December 11 game between the Atlanta Hawks and Portland Trail Blazers if either team reaches the final, according to a source cited by The New York Times.",
+                "status": "supported",
+                "source_ids": [
+                  "The New York Times"
+                ]
+              },
+              {
+                "text": "The New York Knicks, the defending NBA Cup champion, failed to advance with a 1-3 record in group play.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The Los Angeles Lakers blew a 20-point lead to the Spurs on Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The New York Knicks became the first team to win both the NBA Cup and the NBA championship in the same season a year ago.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              },
+              {
+                "text": "The San Antonio Spurs lost the Cup final last season.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA Cup article"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": [
+        {
+          "id": "health-science-world-s-largest-sea-turtle-expands-nesting-groun",
+          "section": "health-science",
+          "headline": "World's largest sea turtle expands nesting grounds to cooler Ecuador coast",
+          "beat_label": "Conservation",
+          "byline": "Health & Science desk",
+          "body": [
+            "Researchers have documented an unprecedented number of eastern Pacific leatherback turtle nests along Ecuador’s coastline during the 2025-2026 nesting season, more than 1,000 miles from the species’ traditional nesting grounds in Mexico and Costa Rica. The discovery, published in the journal Chelonian Conservation and Biology on October 19, 2026, suggests the critically endangered turtles may be adapting to climate change by seeking cooler coastal environments, offering a rare glimmer of hope for a population that has declined by more than 90% since the 1980s.",
+            "According to the study led by Juan José Alava, an adjunct professor at Simon Fraser University’s School of Resource and Environmental Management, the shift in nesting activity appears linked to rising ocean temperatures. The team analyzed more than 45 years of historical data from Ecuador’s coastline, including sightings of reproductively mature females, nesting attempts, nest numbers, hatching success, and strandings, and compared these with El Niño and La Niña events. Over the past decade, leatherback activity and nesting along Ecuador’s coast increased during La Niña events, when waters in the southeastern tropical Pacific become cooler. The number of eggs laid per nest and the proportion that successfully hatched were similar to those at established nesting sites farther north, with some Ecuadorian nests producing even more hatchlings.",
+            "“Historically, observing female Eastern Pacific leatherbacks on Ecuador’s beaches was a rare or unusual event, but our findings suggest they are adapting their reproductive cycle to thrive and survive in coastal Ecuador,” Alava said. “It signals new hope for a subspecies of leatherback on track for extinction in the eastern Pacific within 60 years. They are making their way alongside nature against all odds, representing hope for this species and other sea turtle species even as they reach tipping points.”",
+            "The eastern Pacific leatherback is unique among sea turtles in its ability to thrive in both warm and cold environments, traveling thousands of miles annually between tropical nesting beaches and feeding areas in subpolar Pacific waters where jellyfish are abundant. Leatherbacks have been documented off Canada’s west coast, with more than 150 records between 1931 and 2024. Since the 1980s, the population has declined by more than 90% due to natural pressures including warm El Niño episodes intensified by human-caused climate change, as well as threats from accidental capture in fishing gear, plastic pollution, collisions with vessels, egg harvesting, and destruction of nesting habitats.",
+            "Researchers highlighted the case of a female leatherback named Bella, who on a moonlit January night in 2026 emerged at Ecuador’s Playa de Crucita but was confused by artificial light from nearby streetlamps and returned to the sea without laying eggs. Two nights later, she successfully nested on a quieter stretch of beach, laying 47 eggs. By the end of the season, 134 of Bella’s 146 eggs had produced hatchlings, a hatching success rate of 91.8%. Researchers fitted Bella with a tracking tag during her first nesting attempt and determined she nested four to five times in 2026; one nest was left undisturbed, while the others were transferred to the San Jacinto hatchery.",
+            "Alava emphasized that securing the population’s long-term survival will require continued monitoring, coordinated conservation initiatives, measures to reduce accidental capture in fisheries, and careful management of Ecuador’s coastal areas to safeguard nesting beaches. “Management and conservation efforts should be championed in close consultation and participation with local and traditional ecological knowledge through coastal, community-grounded interventions,” he said. The study was conducted by researchers from Simon Fraser University and multiple Ecuadorian institutions, with materials provided by Simon Fraser University."
+          ],
+          "contested": false,
+          "covered_by": [
+            "ScienceDaily"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Researchers have documented an unprecedented number of eastern Pacific leatherback turtle nests along Ecuador’s coastline during the 2025-2026 nesting season.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The nests are more than 1,000 miles from the species’ traditional nesting grounds in Mexico and Costa Rica.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The discovery was published in the journal Chelonian Conservation and Biology on October 19, 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The discovery suggests the critically endangered turtles may be adapting to climate change by seeking cooler coastal environments.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The population of eastern Pacific leatherback turtles has declined by more than 90% since the 1980s.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The study was led by Juan José Alava, an adjunct professor at Simon Fraser University’s School of Resource and Environmental Management.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "According to the study, the shift in nesting activity appears linked to rising ocean temperatures.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The team analyzed more than 45 years of historical data from Ecuador’s coastline.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The historical data included sightings of reproductively mature females, nesting attempts, nest numbers, hatching success, and strandings.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The team compared these data with El Niño and La Niña events.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Over the past decade, leatherback activity and nesting along Ecuador’s coast increased during La Niña events.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "La Niña events are associated with cooler waters in the southeastern tropical Pacific.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The number of eggs laid per nest and the proportion that successfully hatched were similar to those at established nesting sites farther north.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Some Ecuadorian nests produced even more hatchlings than those at established sites.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Juan José Alava said that historically, observing female Eastern Pacific leatherbacks on Ecuador’s beaches was a rare or unusual event.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Juan José Alava said the findings suggest leatherbacks are adapting their reproductive cycle to thrive and survive in coastal Ecuador.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Juan José Alava said the subspecies is on track for extinction in the eastern Pacific within 60 years.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The eastern Pacific leatherback is unique among sea turtles in its ability to thrive in both warm and cold environments.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The eastern Pacific leatherback travels thousands of miles annually between tropical nesting beaches and feeding areas in subpolar Pacific waters.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The feeding areas in subpolar Pacific waters are where jellyfish are abundant.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Leatherbacks have been documented off Canada’s west coast, with more than 150 records between 1931 and 2024.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The population decline since the 1980s is due to natural pressures including warm El Niño episodes intensified by human-caused climate change.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Threats to leatherbacks include accidental capture in fishing gear, plastic pollution, collisions with vessels, egg harvesting, and destruction of nesting habitats.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Researchers highlighted the case of a female leatherback named Bella.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Bella emerged at Ecuador’s Playa de Crucita on a moonlit January night in 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Bella was confused by artificial light from nearby streetlamps and returned to the sea without laying eggs.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Two nights later, Bella successfully nested on a quieter stretch of beach, laying 47 eggs.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "By the end of the season, 134 of Bella’s 146 eggs had produced hatchlings.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Bella's hatching success rate was 91.8%.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Researchers fitted Bella with a tracking tag during her first nesting attempt.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Researchers determined Bella nested four to five times in 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "One of Bella's nests was left undisturbed, while the others were transferred to the San Jacinto hatchery.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Alava said securing the population’s long-term survival will require continued monitoring, coordinated conservation initiatives, measures to reduce accidental capture in fisheries, and careful management of Ecuador’s coastal areas.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Alava said management and conservation efforts should be championed in close consultation and participation with local and traditional ecological knowledge.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "The study was conducted by researchers from Simon Fraser University and multiple Ecuadorian institutions.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              },
+              {
+                "text": "Materials for the study were provided by Simon Fraser University.",
+                "status": "supported",
+                "source_ids": [
+                  "Simon Fraser University"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "health-science-uganda-starts-first-mrna-ebola-vaccine-trial-in-",
+          "section": "health-science",
+          "headline": "Uganda starts first mRNA Ebola vaccine trial in Africa",
+          "beat_label": "Infectious Disease",
+          "byline": "Health & Science desk",
+          "body": [
+            "Uganda has begun Africa’s first clinical trial of an mRNA vaccine targeting the Bundibugyo strain of Ebola, the strain responsible for a deadly outbreak in the neighbouring Democratic Republic of the Congo. The state-run Uganda Virus Research Institute (UVRI) announced on Friday that the trial is being conducted in collaboration with the United States-based biotechnology company Moderna, which manufactures the vaccine.",
+            "This is the second human trial for the vaccine; Moderna launched the first in Canada in August, involving adults aged 18 to 65. The Ugandan trial will for the first time evaluate the vaccine’s safety and ability to provoke an immune response in children aged one year and older. UVRI said it aims to enrol 224 volunteers. “Children are often among those hardest hit when Ebola strikes, yet they are too often the last to benefit from new vaccines,” said Richard Hatchett, chief executive officer of the Coalition for Epidemic Preparedness Innovations (CEPI), which is helping to fund the vaccine.",
+            "Another candidate for combating the Bundibugyo strain is the ChAdOx1 adenoviral vector vaccine developed by the University of Oxford and India’s Serum Institute. That vaccine is set to begin testing in the DRC on Monday. Gavi, the Vaccine Alliance, has already signed a purchase commitment with the Serum Institute for 1.5 million doses of ChAdOx1 and plans to have “hundreds of thousands” ready for deployment if trials prove successful and the vaccine gains approval from the World Health Organization and the DRC government. Emanuele Capobianco, Gavi’s director of global health security, said he hoped the ChAdOx1 trials would conclude in early 2027 and that the purchase deal could accelerate deployment by months.",
+            "The DRC has been grappling with an Ebola outbreak since mid-May. As of Thursday, government data showed at least 12,021 confirmed infections and 5,904 deaths. Uganda declared its own Ebola outbreak over on July 28, having recorded 20 infections and two deaths, according to the Ministry of Health."
+          ],
+          "contested": false,
+          "covered_by": [
+            "Al Jazeera"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Uganda has begun Africa’s first clinical trial of an mRNA vaccine targeting the Bundibugyo strain of Ebola.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The Bundibugyo strain of Ebola was responsible for a deadly outbreak in the neighbouring Democratic Republic of the Congo.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The state-run Uganda Virus Research Institute (UVRI) announced on Friday that the trial is being conducted.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The trial is being conducted in collaboration with the United States-based biotechnology company Moderna.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Moderna manufactures the vaccine.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "This is the second human trial for the vaccine.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Moderna launched the first trial in Canada in August.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The first trial involved adults aged 18 to 65.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The Ugandan trial will for the first time evaluate the vaccine’s safety and ability to provoke an immune response in children aged one year and older.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "UVRI said it aims to enrol 224 volunteers.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Richard Hatchett is chief executive officer of the Coalition for Epidemic Preparedness Innovations (CEPI).",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "CEPI is helping to fund the vaccine.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Richard Hatchett said: 'Children are often among those hardest hit when Ebola strikes, yet they are too often the last to benefit from new vaccines.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Another candidate for combating the Bundibugyo strain is the ChAdOx1 adenoviral vector vaccine developed by the University of Oxford and India’s Serum Institute.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "That vaccine is set to begin testing in the DRC on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Gavi, the Vaccine Alliance, has already signed a purchase commitment with the Serum Institute for 1.5 million doses of ChAdOx1.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Gavi plans to have 'hundreds of thousands' of doses ready for deployment if trials prove successful and the vaccine gains approval from the World Health Organization and the DRC government.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Emanuele Capobianco is Gavi’s director of global health security.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Emanuele Capobianco said he hoped the ChAdOx1 trials would conclude in early 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Emanuele Capobianco said the purchase deal could accelerate deployment by months.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The DRC has been grappling with an Ebola outbreak since mid-May.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "As of Thursday, government data showed at least 12,021 confirmed infections and 5,904 deaths in the DRC.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Uganda declared its own Ebola outbreak over on July 28.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Uganda recorded 20 infections and two deaths, according to the Ministry of Health.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": [
+        {
+          "id": "tech-ai-police-turn-water-cannons-on-protesters-outside-",
+          "section": "tech-ai",
+          "headline": "Police turn water cannons on protesters outside Meta offices in India",
+          "beat_label": "Meta",
+          "byline": "Tech / AI desk",
+          "body": [
+            "Police in the Indian state of Haryana deployed water cannons against protesters from the opposition Congress party gathered outside Meta’s offices, according to Reuters. The action marks an escalation in ongoing demonstrations by the Congress party’s youth wing, which accuses Meta of bowing to pressure from Prime Minister Narendra Modi’s Bharatiya Janata Party (BJP) and censoring Congress party accounts.",
+            "Last week, protesters allegedly breached Meta’s offices in Delhi, demanding the company reinstate party leaders’ accounts. While some accounts were reinstated, a representative of the Congress party’s youth wing, Manu Jain, told Reuters that “thousands” more remain restricted. The party has accused the Modi government of trying to stifle free speech.",
+            "The Congress party has now filed a suit against Meta and the government. According to Reuters, a court filing claims that the country’s recently implemented rules regarding the removal of “unlawful” content have become “an instrument for the suppression of lawful political expression.”",
+            "Meta did not respond to a request for comment on the continuing protests and the police response."
+          ],
+          "contested": false,
+          "covered_by": [
+            "The Verge"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "The Verge",
+              "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Police in the Indian state of Haryana deployed water cannons against protesters from the opposition Congress party gathered outside Meta’s offices.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The action marks an escalation in ongoing demonstrations by the Congress party’s youth wing.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The Congress party’s youth wing accuses Meta of bowing to pressure from Prime Minister Narendra Modi’s Bharatiya Janata Party (BJP) and censoring Congress party accounts.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Last week, protesters allegedly breached Meta’s offices in Delhi.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Protesters demanded the company reinstate party leaders’ accounts.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Some accounts were reinstated.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "A representative of the Congress party’s youth wing, Manu Jain, told Reuters that “thousands” more remain restricted.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The Congress party has accused the Modi government of trying to stifle free speech.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The Congress party has now filed a suit against Meta and the government.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "A court filing claims that the country’s recently implemented rules regarding the removal of “unlawful” content have become “an instrument for the suppression of lawful political expression.”",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Meta did not respond to a request for comment on the continuing protests and the police response.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    }
+  },
+  "front_page": [
+    {
+      "section": "world",
+      "story_id": "world-myanmar-military-air-strikes-kill-dozens-at-wedd"
+    },
+    {
+      "section": "sports",
+      "story_id": "sports-steelers-win-after-releasing-aaron-rodgers-rodge"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "world",
+      "headline": "Ukraine hits Russian oil refinery, plans to destroy Crimea bridge as deep strikes intensify",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "US disables ship trying to leave Iran; Tehran vows to confront blockade",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Brentford thrash Manchester United 4-0 at Old Trafford for first time since 1937",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "James Webb Telescope Discovers Primitive Galaxy From 13 Billion Years Ago, Offering Clues to Universe's First Stars",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "Calorie restriction reduces immune protein linked to aging, study finds",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "New analysis questions long-term benefit of anti-amyloid Alzheimer's drugs lecanemab and donanemab",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "OpenAI countersues Apple, accusing it of pressuring vendors",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Banned Nvidia Blackwell AI Racks Surface in China, Tied to $14M Loan and Alleged Spy Alice Huang",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Los Angeles schools block Google AI features, may drop products",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Trump's AI Gambit Fuels Wild Thanksgiving Week on Wall Street",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    }
+  ]
+}
