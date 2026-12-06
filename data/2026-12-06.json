@@ -1,0 +1,2543 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-06T18:48:12+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-chuck-schumer-announces-he-will-not-seek-re-elec",
+          "section": "politics",
+          "headline": "Chuck Schumer announces he will not seek re-election in 2028",
+          "beat_label": "Congress",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "NPR",
+            "Politico",
+            "The Hill",
+            "BBC",
+            "Fox News",
+            "Time Magazine"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Politico",
+              "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race",
+              "lean": 0.5,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Time Magazine",
+              "url": "https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Sen. Chuck Schumer is a Democrat from New York.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer is 76 years old.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer announced on Sunday he will not seek re-election in 2028.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer's current Senate term will end in January 2029.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer made the announcement in a speech in Manhattan.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer first disclosed the decision in an interview with The New York Times.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer will serve out his final two years as Senate Majority Leader.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer was re-elected as Senate Democratic leader the previous Tuesday by a 38-12 secret-ballot vote of his caucus.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer defeated a challenge from Sen. Chris Van Hollen (D-Md.).",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer's public career began in 1974 with his election to the New York State Assembly.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer served in the U.S. House from 1981 to 1999.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer has held his Senate seat since 1999.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Democrats won 56 Senate seats in the November midterm elections.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Democrats won 260 House seats in the November midterm elections.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Two House races were still uncalled at time of reporting.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "This was Democrats' largest House majority since the early 1990s.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer's exit opens his New York Senate seat to competition.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer's exit opens the Senate Democratic leadership post to competition.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Rep. Alexandria Ocasio-Cortez has been named as a possible contender.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Sen. Brian Schatz (D-Hawaii) has been named as a possible contender.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Rep. Pat Ryan (D-N.Y.) is reportedly considering a Senate run.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Ocasio-Cortez issued a statement responding to the announcement.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Rep. Hakeem Jeffries issued a statement.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Sen. Chris Van Hollen issued a statement.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Sen.-elect Abdul El-Sayed issued a statement.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "New York Mayor Zohran Mamdani issued a statement.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "None of these statements announced a competing candidacy at the time.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer's decision ends a congressional career spanning nearly five decades.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer survived the first contested Senate Democratic leadership election since 1994.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer announced retirement just days after winning a leadership vote he fought hard to keep.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "There are two distinct succession contests: who leads Senate Democrats after 2028, and who holds Schumer's New York seat.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Van Hollen's challenge surfaced a broader intra-party debate over whether Democratic leadership needs generational turnover.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer frames his decision as a voluntary exit from a position of strength after securing his leadership post and a strong midterm.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schumer's critics describe the decision with the preceding leadership challenge and calls for generational change as backdrop.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Both descriptions are drawn directly from the record without either side disputing the other's facts.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Over the next two years, attention will center on who emerges as a candidate for Schumer's New York Senate seat.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Attention will center particularly on whether Ocasio-Cortez enters the race.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Attention will also center on the parallel contest to succeed Schumer as Senate Democratic leader.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Sen. Brian Schatz is seen as an early possible frontrunner for the Senate Democratic leader post.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "There is a broader debate over the Democratic Party's direction between its progressive and establishment factions heading into the 2028 elections.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "Sen. Chuck Schumer (D-N.Y.), 76, announced Sunday he will not seek re-election in 2028, meaning his current Senate term will end in January 2029.",
+              "Schumer made the announcement in a speech in Manhattan after first disclosing the decision in an interview with The New York Times; he will serve out his final two years as Senate Majority Leader.",
+              "Schumer was re-elected as Senate Democratic leader the previous Tuesday by a 38-12 secret-ballot vote of his caucus, defeating a challenge from Sen. Chris Van Hollen (D-Md.).",
+              "Schumer's public career began in 1974 with his election to the New York State Assembly; he served in the U.S. House from 1981 to 1999 and has held his Senate seat since 1999.",
+              "Democrats won 56 Senate seats and 260 House seats in the November midterm elections (with two House races still uncalled at time of reporting), their largest House majority since the early 1990s.",
+              "Schumer's exit opens both his New York Senate seat and the Senate Democratic leadership post to competition; Rep. Alexandria Ocasio-Cortez and Sen. Brian Schatz (D-Hawaii) have been named as possible contenders, and Rep. Pat Ryan (D-N.Y.) is reportedly considering a Senate run.",
+              "Ocasio-Cortez, Rep. Hakeem Jeffries, Van Hollen, Sen.-elect Abdul El-Sayed, and New York Mayor Zohran Mamdani all issued statements responding to the announcement, none announcing a competing candidacy at the time."
+            ],
+            "analysis": "Schumer's decision ends a congressional career spanning nearly five decades and comes immediately after he survived the first contested Senate Democratic leadership election since 1994. The timing—announcing retirement just days after winning a leadership vote he fought hard to keep—sets up two distinct succession contests that will shape the party's direction: who leads Senate Democrats after 2028, and who holds Schumer's New York seat, a race in which Ocasio-Cortez's potential candidacy would test the balance between the party's progressive and establishment wings. The announcement follows a broader intra-party debate, surfaced by Van Hollen's challenge, over whether Democratic leadership needs generational turnover after the party's strong November midterm showing.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Schumer and his critics describe the same decision in different terms—he frames it as a voluntary exit from a position of strength after securing his leadership post and a strong midterm, while the preceding leadership challenge and calls for generational change form the backdrop against which that framing is being read; both descriptions are drawn directly from the record without either side disputing the other's facts.",
+            "implications": "Over the next two years, attention will center on who emerges as a candidate for Schumer's New York Senate seat—particularly whether Ocasio-Cortez enters the race—and on the parallel contest to succeed him as Senate Democratic leader, with Schatz seen as an early possible frontrunner. Both contests are likely to serve as proxies for the broader debate over the Democratic Party's direction between its progressive and establishment factions heading into the 2028 elections."
+          },
+          "interestingness": 0.9,
+          "significance": 0.95,
+          "image": {
+            "url": "static/img/2026-12-06/politics-chuck-schumer-announces-he-will-not-seek-re-elec.jpg",
+            "alt": "Photograph of Chuck Schumer at the U.S. Capitol",
+            "credit": "Photo: George Munger / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1000,
+            "height": 587
+          }
+        },
+        {
+          "id": "politics-nvidia-chip-smuggling-scheme-officials-blame-sec",
+          "section": "politics",
+          "headline": "Nvidia chip smuggling scheme: officials blame second-party companies and Commerce Department leaks",
+          "beat_label": "Technology",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.07,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 1,
+              "center": 2,
+              "conservative": 1
+            }
+          },
+          "covered_by": [
+            "The Hill",
+            "Fox News",
+            "Forbes",
+            "NBC News"
+          ],
+          "anchored_on": [],
+          "reliability": "medium",
+          "sources": [
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6262051-ag-blames-middlemen-ai-chips/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/jensen-huangs-affair-ignited-dc-firestorm-who-chinese-exec-heart-nvidias-spy-scandal",
+              "lean": 0.5,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Forbes",
+              "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/sen-john-kennedy-says-congress-could-axe-lutnicks-authority-over-export-controls-after-nvidia-scandal/"
+            },
+            {
+              "outlet": "NBC News",
+              "url": "https://www.nbcnews.com/meet-the-press/video/chris-van-hollen-says-the-heart-of-nvidia-scrutiny-is-political-corruption-in-the-white-house-274735685992",
+              "lean": -0.3,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Attorney General Todd Blanche said the alleged scheme that routed Nvidia's restricted AI chips to companies with ties to the Chinese military stemmed from second- or third-party companies, not direct U.S. non-compliance.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Sen. John Kennedy (R-La.) accused the Commerce Department of 'leaking like a sieve' on its handling of Nvidia chip export issues.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Sen. John Kennedy (R-La.) proposed shifting export-control authority to Treasury Secretary Scott Bessent or Secretary of State Marco Rubio.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Alice Huang (Huang Le), a roughly 42-year-old Hong Kong resident with a background at HSBC, CITIC Securities and Shanghai Hexi Investment Management, took a controlling stake in Megaspeed, a Singapore-based cloud-computing firm and Nvidia business partner, in March 2023.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "U.S. federal investigators began examining Megaspeed in 2024 over suspected semiconductor diversion.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Commerce sought Nvidia's sales records in May 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Nvidia halted sales to Megaspeed in June 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The Justice Department took over the criminal probe of Megaspeed.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Singapore separately investigated Megaspeed starting February 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Singapore held Alice Huang's passport from June 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Singapore concluded in February 2026 there was insufficient evidence to establish Alice Huang's involvement in the suspected offenses.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Singapore found Alice Huang had misrepresented her role at Megaspeed.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Singapore issued Alice Huang a formal warning.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Singapore barred Alice Huang from returning to Singapore.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Singapore returned Alice Huang's passport on Feb. 26, 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Alice Huang left Singapore on Feb. 26, 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Jensen Huang told Congress in written testimony he never suspected Alice Huang of being a Chinese intelligence asset.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Jensen Huang told Congress in written testimony he never received a defensive intelligence briefing about Alice Huang.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Jensen Huang told Congress in written testimony he does not believe he gave Alice Huang sensitive or confidential information.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Jensen Huang resigned from Nvidia on Nov. 12, 2025 after the affair became public.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The affair was first reported by the Financial Times on Nov. 6.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Jensen Huang acknowledged the affair on Nov. 8.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Jensen Huang later returned as CEO of Nvidia.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The New York Times reported that Secretary of State Marco Rubio oversaw a classified memo describing intelligence that China's Ministry of State Security had recruited Alice Huang to target Jensen Huang.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Beijing has rejected the spying allegations.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Nvidia's board said it found no evidence company secrets or national security were compromised.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Sen. Chris Van Hollen (D-Md.) said on Meet the Press that the 'heart of' the Nvidia scrutiny is 'political corruption in the White House,' referencing Huang's reinstatement as CEO.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts",
+                  "Attributed Democratic positions"
+                ]
+              },
+              {
+                "text": "An unnamed GOP senator said on Meet the Press that 'having him reinstated was a mistake,' referring to Jensen Huang's return as Nvidia CEO.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts",
+                  "Attributed Republican positions"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "Attorney General Todd Blanche said the alleged scheme that routed Nvidia's restricted AI chips to companies with ties to the Chinese military stemmed from second- or third-party companies, not direct U.S. non-compliance.",
+              "Sen. John Kennedy (R-La.) accused the Commerce Department of 'leaking like a sieve' on its handling of Nvidia chip export issues and proposed shifting export-control authority to Treasury Secretary Scott Bessent or Secretary of State Marco Rubio.",
+              "Alice Huang (Huang Le), a roughly 42-year-old Hong Kong resident with a background at HSBC, CITIC Securities and Shanghai Hexi Investment Management, took a controlling stake in Megaspeed, a Singapore-based cloud-computing firm and Nvidia business partner, in March 2023.",
+              "U.S. federal investigators began examining Megaspeed in 2024 over suspected semiconductor diversion; Commerce sought Nvidia's sales records in May 2025, Nvidia halted sales to Megaspeed in June 2025, and the Justice Department then took over the criminal probe.",
+              "Singapore separately investigated Megaspeed starting February 2025, held Alice Huang's passport from June 2025, concluded in February 2026 there was insufficient evidence to establish her involvement in the suspected offenses but found she had misrepresented her role, issued her a formal warning, barred her from returning, returned her passport Feb. 26, 2026, and she left the country that day.",
+              "Jensen Huang told Congress in written testimony he never suspected Alice Huang of being a Chinese intelligence asset, never received a defensive intelligence briefing about her, and does not believe he gave her sensitive or confidential information; he resigned from Nvidia Nov. 12, 2025 after the affair became public (first reported by the Financial Times Nov. 6, acknowledged by Huang Nov. 8) and later returned as CEO.",
+              "The New York Times reported that Secretary of State Marco Rubio oversaw a classified memo describing intelligence that China's Ministry of State Security had recruited Alice Huang to target Jensen Huang; Beijing has rejected the spying allegations, and Nvidia's board said it found no evidence company secrets or national security were compromised.",
+              "Sen. Chris Van Hollen (D-Md.) said on Meet the Press that the 'heart of' the Nvidia scrutiny is 'political corruption in the White House,' referencing Huang's reinstatement as CEO, while an unnamed GOP senator said on the same program that 'having him reinstated was a mistake.'"
+            ],
+            "analysis": "The controversy centers on whether Nvidia's advanced AI chips, subject to U.S. export restrictions due to national-security concerns, were diverted to Chinese military-linked entities through intermediary firms such as Singapore-based Megaspeed. That commercial and regulatory dispute became entangled with a personal matter after reports surfaced that Nvidia CEO Jensen Huang had an extramarital affair with Megaspeed's controlling owner, Alice Huang, whose background and reported contacts with Chinese intelligence drew scrutiny from U.S. officials, including a classified intelligence memo reportedly overseen by Secretary of State Marco Rubio. Separate U.S. and Singaporean investigations into Megaspeed concluded with no criminal charges against Alice Huang but found she misrepresented her role at the company. Congressional Republicans and Democrats have both raised concerns, though for different reasons: some lawmakers focus on enforcement gaps and leaks within the Commerce Department, while others question the political handling of Jensen Huang's reinstatement as Nvidia's chief executive after the scandal became public.",
+            "debate": {
+              "dem": [
+                "Sen. Chris Van Hollen (D-Md.) said the 'heart of' the Nvidia scrutiny is 'political corruption in the White House,' tying the controversy to Jensen Huang's reinstatement as CEO."
+              ],
+              "rep": [
+                "Sen. John Kennedy (R-La.) accused the Commerce Department of 'leaking like a sieve' and proposed moving export-control authority to Treasury Secretary Scott Bessent or Secretary of State Marco Rubio.",
+                "An unnamed GOP senator said on Meet the Press that 'having him reinstated was a mistake,' referring to Jensen Huang's return as Nvidia CEO."
+              ]
+            },
+            "steelman": "Despite differing motives—Republicans emphasizing bureaucratic leaks and enforcement failures, Democrats emphasizing political favoritism—both sides converge on the same underlying worry: that oversight of who controls access to America's most sensitive AI chips has broken down at multiple levels, from corporate compliance to federal agency handling to executive accountability.",
+            "implications": "Expect continued congressional hearings and possible legislative action over which federal agency should control chip export enforcement, further scrutiny of Megaspeed and other intermediary firms suspected of enabling diversion, and ongoing debate over Jensen Huang's leadership role at Nvidia as investigators and lawmakers assess both the counterintelligence and compliance dimensions of the case."
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-israeli-strike-kills-hamas-military-chief-in-gaz",
+          "section": "world",
+          "headline": "Israeli strike kills Hamas military chief in Gaza; civilian casualties reported",
+          "beat_label": "Israel-Hamas War",
+          "byline": "International & World desk",
+          "body": [
+            "An Israeli airstrike before dawn on Sunday killed the head of Hamas's military wing in Gaza, Nafez Sabih, along with five others, including two children, according to Gaza's Hamas-run health ministry. The strike targeted an apartment building in Gaza City, and 12 people were wounded. The Israel Defense Forces (IDF) confirmed the operation was conducted jointly with the Shin Bet security agency, saying precision munitions and aerial surveillance were used to mitigate civilian harm.",
+            "Sabih, 52, was the fifth commander to lead Hamas's military wing since the Gaza war began in October 2023. The IDF said he had held key positions including head of military intelligence. Also killed was Malek Shubair, who headed the Oversight Authority of the al-Qassam Brigades. Hamas officially confirmed the deaths of Sabih and three other commanders in a statement. A Hamas spokesperson, Basem Naim, wrote on Telegram: \"This is a profound loss. As for our enemy: You have succeeded in killing the leaders, but you will not succeed in breaking our will.\"",
+            "Israeli Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz said in a joint statement that they had ordered the strike, adding: \"As we promised, no Hamas leader will be immune. We will settle accounts with each and every one of them.\" The IDF accused Hamas of rebuilding its military capabilities under Sabih's command, saying his activities obstructed disarmament efforts. The military stated that the strike was carried out \"to remove the threat he posed\" and that Israel's offensive policy will continue \"until Hamas is no longer in Gaza.\"",
+            "Sabih took over the military wing about six months ago after a series of targeted killings of his predecessors. Since the war began, Israel has killed Mohammed Deif in July 2024, Yahya Sinwar three months later, and then Mohammed Sinwar in May 2025. Earlier this year, during a period of supposed ceasefire, Israel killed Izz al-Din al-Haddad and Mohammed Odeh, each in their apartments with family members present.",
+            "The strike comes as the Trump administration's Board of Peace, overseen by international envoy Nickolay Mladenov, works on a plan for Hamas to disarm and Israeli forces to withdraw from Gaza. The U.S.-backed agreement calls for staged disarmament alongside Israeli withdrawal, but Netanyahu has insisted on complete disarmament before progress on other elements. Mladenov said last week that continued Israeli strikes were setting back efforts to implement the agreement and urged Israel to stop attacks that do not respond to an immediate threat.",
+            "Thousands of Palestinians attended Sabih's funeral in Gaza on Sunday, carrying Hamas flags and chanting slogans declaring that another leader would follow him. The Hamas-led attack on southern Israel on October 7, 2023, killed about 1,200 people and took 251 hostages, triggering the war. Since then, more than 74,800 people have been killed in Israeli attacks in Gaza, including 1,739 during the ceasefire that took effect in October 2025, according to Gaza's health ministry."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.2,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 1,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "BBC",
+            "NPR"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "An Israeli airstrike occurred before dawn on Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Hamas-run health ministry"
+                ]
+              },
+              {
+                "text": "The airstrike killed Nafez Sabih, head of Hamas's military wing in Gaza.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Hamas-run health ministry"
+                ]
+              },
+              {
+                "text": "The airstrike killed five others, including two children.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Hamas-run health ministry"
+                ]
+              },
+              {
+                "text": "The strike targeted an apartment building in Gaza City.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Hamas-run health ministry"
+                ]
+              },
+              {
+                "text": "12 people were wounded in the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Hamas-run health ministry"
+                ]
+              },
+              {
+                "text": "The Israel Defense Forces confirmed the operation was conducted jointly with the Shin Bet security agency.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "Precision munitions were used in the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "Aerial surveillance was used in the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "Precision munitions and aerial surveillance were used to mitigate civilian harm.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "Nafez Sabih was 52 years old.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nafez Sabih was the fifth commander to lead Hamas's military wing since the Gaza war began in October 2023.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The IDF stated that Sabih had held key positions including head of military intelligence.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "Malek Shubair was killed in the strike.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Malek Shubair headed the Oversight Authority of the al-Qassam Brigades.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Hamas officially confirmed the deaths of Sabih and three other commanders in a statement.",
+                "status": "supported",
+                "source_ids": [
+                  "Hamas"
+                ]
+              },
+              {
+                "text": "Hamas spokesperson Basem Naim wrote on Telegram that the enemy (Israel) has succeeded in killing the leaders.",
+                "status": "supported",
+                "source_ids": [
+                  "Hamas spokesperson Basem Naim"
+                ]
+              },
+              {
+                "text": "Israeli Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz said in a joint statement that they had ordered the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "Israeli Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz"
+                ]
+              },
+              {
+                "text": "Netanyahu and Katz said 'no Hamas leader will be immune.'",
+                "status": "supported",
+                "source_ids": [
+                  "Israeli Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz"
+                ]
+              },
+              {
+                "text": "Netanyahu and Katz said 'We will settle accounts with each and every one of them.'",
+                "status": "supported",
+                "source_ids": [
+                  "Israeli Prime Minister Benjamin Netanyahu and Defense Minister Israel Katz"
+                ]
+              },
+              {
+                "text": "The IDF accused Hamas of rebuilding its military capabilities under Sabih's command.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "The IDF stated that Sabih's activities obstructed disarmament efforts.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "The IDF stated that the strike was carried out to remove the threat posed by Sabih.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "The IDF stated that Israel's offensive policy will continue until Hamas is no longer in Gaza.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel Defense Forces (IDF)"
+                ]
+              },
+              {
+                "text": "Sabih took over the military wing about six months before the article's date.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Sabih's takeover followed a series of targeted killings of his predecessors.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Israel killed Mohammed Deif in July 2024.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Israel killed Yahya Sinwar three months after July 2024.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Israel killed Mohammed Sinwar in May 2025.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Israel killed Izz al-Din al-Haddad earlier this year during a period of supposed ceasefire.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Israel killed Mohammed Odeh earlier this year during a period of supposed ceasefire.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Izz al-Din al-Haddad was killed in his apartment with family members present.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Mohammed Odeh was killed in his apartment with family members present.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Trump administration's Board of Peace exists.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Board of Peace is overseen by international envoy Nickolay Mladenov.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Board of Peace works on a plan for Hamas to disarm and Israeli forces to withdraw from Gaza.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The U.S.-backed agreement calls for staged disarmament alongside Israeli withdrawal.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu has insisted on complete disarmament before progress on other elements.",
+                "status": "supported",
+                "source_ids": [
+                  "Israeli Prime Minister Benjamin Netanyahu"
+                ]
+              },
+              {
+                "text": "Nickolay Mladenov said last week that continued Israeli strikes were setting back efforts to implement the agreement.",
+                "status": "supported",
+                "source_ids": [
+                  "Nickolay Mladenov"
+                ]
+              },
+              {
+                "text": "Nickolay Mladenov urged Israel to stop attacks that do not respond to an immediate threat.",
+                "status": "supported",
+                "source_ids": [
+                  "Nickolay Mladenov"
+                ]
+              },
+              {
+                "text": "Thousands of Palestinians attended Sabih's funeral in Gaza on Sunday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Attendees carried Hamas flags.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Attendees chanted slogans declaring that another leader would follow Sabih.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Hamas-led attack on southern Israel occurred on October 7, 2023.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Hamas-led attack killed about 1,200 people.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Hamas-led attack took 251 hostages.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The attack triggered the war.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "More than 74,800 people have been killed in Israeli attacks in Gaza since the war began.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's health ministry"
+                ]
+              },
+              {
+                "text": "1,739 of those killings occurred during a ceasefire that took effect in October 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's health ministry"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8,
+          "significance": 0.9,
+          "image": {
+            "url": "static/img/2026-12-06/world-israeli-strike-kills-hamas-military-chief-in-gaz.jpg",
+            "alt": "Photograph of Apartment building damaged by airstrike in Gaza City",
+            "credit": "Photo: Jaber Jehad Badwan / Wikimedia Commons (CC BY-SA 4.0)",
+            "license": "CC BY-SA 4.0",
+            "width": 1000,
+            "height": 563
+          }
+        },
+        {
+          "id": "world-houthi-drone-strikes-skyscraper-in-saudi-capital",
+          "section": "world",
+          "headline": "Houthi drone strikes skyscraper in Saudi capital Riyadh",
+          "beat_label": "Yemen War",
+          "byline": "International & World desk",
+          "body": [
+            "A skyscraper in Saudi Arabia's capital, Riyadh, was hit Sunday in an attack claimed by the Iran-backed Houthi rebels based in neighboring Yemen. The strike targeted the Faisaliah Tower, Saudi Arabia's first skyscraper, and marked the first confirmed direct hit on the building. The Houthis had threatened to strike the tower and the headquarters of state-owned oil giant Aramco a day earlier.",
+            "A regional official with direct knowledge of the attack said it was likely carried out by a drone, speaking on condition of anonymity because he was not authorized to speak to reporters. Riyadh residents reported seeing \"something hitting the tower\" and hearing explosions, with one resident describing damage visible from afar. Both spoke anonymously for their safety. A Saudi-backed coalition fighting the Houthis confirmed that an office tower in Riyadh was struck by a projectile, but reported no injuries.",
+            "The Houthis claimed responsibility, saying the strike was retaliation for a Saudi attack on Yemen's rebel-held capital, Sanaa. On Saturday, Houthi spokesperson Brig. Gen. Yahya Saree had called on all employees in the threatened buildings \"to evacuate immediately\" and urged people near the tower to stay away if \"the enemy carries out its threat to target what it announced in the capital, Sanaa.\"",
+            "The Saudi-led coalition has been fighting the Houthis after a sharp escalation this summer. The rebels have repeatedly struck high-profile targets in the kingdom, including airports and oil and other infrastructure. The coalition has carried out strikes in Yemen, including in Sanaa, and the renewed fighting has revived Yemen's devastating civil war after several years of relative calm."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.3,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 1,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "NPR",
+            "France 24"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "France 24",
+              "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "A skyscraper in Saudi Arabia's capital, Riyadh, was hit Sunday in an attack.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The attack was claimed by the Iran-backed Houthi rebels.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The Houthi rebels are based in neighboring Yemen.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The strike targeted the Faisaliah Tower.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The Faisaliah Tower is Saudi Arabia's first skyscraper.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "This was the first confirmed direct hit on the Faisaliah Tower.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The Houthis had threatened to strike the tower and the headquarters of state-owned oil giant Aramco a day earlier.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "A regional official said the attack was likely carried out by a drone.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The regional official spoke on condition of anonymity because he was not authorized to speak to reporters.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "Riyadh residents reported seeing something hitting the tower.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "Riyadh residents reported hearing explosions.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "One resident described damage visible from afar.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "Both residents spoke anonymously for their safety.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "A Saudi-backed coalition fighting the Houthis confirmed that an office tower in Riyadh was struck by a projectile.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The coalition reported no injuries.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The Houthis claimed responsibility for the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The Houthis said the strike was retaliation for a Saudi attack on Yemen's rebel-held capital, Sanaa.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "On Saturday, Houthi spokesperson Brig. Gen. Yahya Saree called on all employees in the threatened buildings to evacuate immediately.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "He urged people near the tower to stay away if the enemy carries out its threat to target what it announced in Sanaa.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The Saudi-led coalition has been fighting the Houthis.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "There was a sharp escalation in fighting this summer.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The rebels have repeatedly struck high-profile targets in the kingdom, including airports and oil and other infrastructure.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The coalition has carried out strikes in Yemen, including in Sanaa.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              },
+              {
+                "text": "The renewed fighting has revived Yemen's devastating civil war after several years of relative calm.",
+                "status": "supported",
+                "source_ids": [
+                  "news article"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.736,
+          "image": {
+            "url": "static/img/2026-12-06/world-houthi-drone-strikes-skyscraper-in-saudi-capital.jpg",
+            "alt": "Photograph of Faisaliah Tower skyscraper in Riyadh",
+            "credit": "Photo: Abdulrahman.Dallal / Wikimedia Commons (CC BY-SA 4.0)",
+            "license": "CC BY-SA 4.0",
+            "width": 1000,
+            "height": 1018
+          }
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [
+        {
+          "id": "markets-u-s-stock-exchanges-begin-23-5-trading-moving-cl",
+          "section": "markets",
+          "headline": "U.S. Stock Exchanges Begin 23/5 Trading, Moving Closer to Continuous Equity Market",
+          "beat_label": "Markets",
+          "byline": "Financial & Markets desk",
+          "body": [
+            "U.S. equity markets reached a milestone Sunday as Nasdaq and NYSE Arca transitioned to 23-hour, five-day-a-week trading, extending the traditional 9:30 a.m. to 4 p.m. ET session into a nearly continuous market. The new schedule adds an overnight session from 9 p.m. to 4 a.m. ET, with a one-hour maintenance pause from 8 p.m. to 9 p.m. each day. Trading will run from 9 p.m. ET Sunday through 8 p.m. ET Friday without interruption beyond the daily break.",
+            "The shift reflects pressure from the 24/7 cryptocurrency market and the growing demand for on-demand access from global investors. 'Consumers increasingly expect access on demand,' Morgan Stanley analyst Michael Cyprys said in a note. 'One can order something on Amazon at midnight, send money instantly, or access almost any other digital service when needed, yet financial markets still operate around more limited hours. U.S. equities are beginning to catch up.' The new schedule splits the trading day into four segments: overnight (9 p.m. to 4 a.m. ET), premarket (4 a.m. to 9:30 a.m.), regular trading (9:30 a.m. to 4 p.m.), and after-hours (4 p.m. to 8 p.m.). Investors will have access to the National Best Bid and Offer (NBBO) throughout the extended session, providing more consistent price visibility.",
+            "Brokerages have been expanding overnight trading for years. Robinhood has offered 24-hour, five-day-a-week trading since 2023. Schwab introduced a similar offering last year following its integration of TD Ameritrade, which had made overnight trading available in 2018. Interactive Brokers began overnight trading on some ETFs in 2022. Fidelity plans to expand its hours in phases, targeting 22/5 trading by summer 2027 before moving to 23/5. Vanguard currently offers limited extended-hours trading but has not announced expansion plans.",
+            "Despite the expansion, overnight liquidity is expected to remain thinner than during regular hours, potentially leading to wider spreads and larger price moves on small volumes, said ClearStreet analyst Owen Lau. 'The key things I would look at are liquidity, how many shares they trade during that hour and who are the clients that actually trade on these shares,' he said. 'It could be just one of the first steps for them to expand capabilities.' A survey by Crisil Coalition Greenwich found that many equity traders viewed around-the-clock trading as introducing unnecessary risk with little reward, and most institutional investors do not plan to staff overnight sessions. 'Traders don't want to have things going off in the middle of the night and having a portfolio manager calling at 2 a.m., \"Hey, my stock is blowing up, you know, what do I do?\"' said Linda Giordano of Crisil Coalition Greenwich. 'No one wants to be that guy.'",
+            "Individual investors could be particularly vulnerable in the extended hours, warned Prof. Bidisha Chakrabarty, chair of the Department of Finance at Iowa State University. 'You don't have the algorithms. You don't have the real-time data feed from all exchanges. You don't have all the many things that institutional and informed investors have. You better understand who you are going to trade against in these markets. You cannot just jump in.' The change is expected to benefit investors in Asia, particularly in Tokyo, Shanghai, Seoul and Hong Kong, who can now trade U.S. stocks during their daytime hours. London and European investors also gain additional access, though they could previously trade in premarket sessions.",
+            "The success of 23/5 trading will depend on whether exchanges can attract meaningful liquidity and expand their client base. 'Crypto has normalized 24/7 access, futures already trade close to around the clock during the week, and newer products (e.g., perpetual futures, prediction markets, and tokenized equities) are increasingly being built around always-on access,' Cyprys said. 'Against that backdrop, limiting exchange access largely to U.S. hours increasingly looks dated for an asset class with a global investor base.' While the regular 9:30 a.m. to 4 p.m. session remains intact, the extended hours represent what Nasdaq chief economist Phil Mackintosh called 'a change that was bound to happen at some point.'"
+          ],
+          "contested": false,
+          "covered_by": [
+            "MarketWatch",
+            "CNBC",
+            "NYT",
+            "The Guardian",
+            "NPR",
+            "Barron's"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories"
+            },
+            {
+              "outlet": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Barron's",
+              "url": "https://www.barrons.com/articles/23-hour-stock-trading-nasdaq-nyse-arca-71f15445"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Nasdaq and NYSE Arca transitioned to 23-hour, five-day-a-week trading on Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The new schedule adds an overnight session from 9 p.m. to 4 a.m. ET.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The new schedule includes a one-hour maintenance pause from 8 p.m. to 9 p.m. each day.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Trading runs from 9 p.m. ET Sunday through 8 p.m. ET Friday without interruption beyond the daily break.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The shift reflects pressure from the 24/7 cryptocurrency market.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The shift reflects the growing demand for on-demand access from global investors.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Morgan Stanley analyst Michael Cyprys said that consumers increasingly expect access on demand.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that one can order something on Amazon at midnight.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that one can send money instantly.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that one can access almost any other digital service when needed.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that financial markets still operate around more limited hours.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that U.S. equities are beginning to catch up.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The new schedule splits the trading day into four segments: overnight (9 p.m. to 4 a.m. ET), premarket (4 a.m. to 9:30 a.m.), regular trading (9:30 a.m. to 4 p.m.), and after-hours (4 p.m. to 8 p.m.).",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Investors will have access to the National Best Bid and Offer (NBBO) throughout the extended session.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Brokerages have been expanding overnight trading for years.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Robinhood has offered 24-hour, five-day-a-week trading since 2023.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Schwab introduced a similar offering last year following its integration of TD Ameritrade.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "TD Ameritrade made overnight trading available in 2018.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Interactive Brokers began overnight trading on some ETFs in 2022.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Fidelity plans to expand its hours in phases, targeting 22/5 trading by summer 2027 before moving to 23/5.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Vanguard currently offers limited extended-hours trading but has not announced expansion plans.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "ClearStreet analyst Owen Lau said that overnight liquidity is expected to remain thinner than during regular hours.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "ClearStreet analyst Owen Lau said that thinner liquidity could lead to wider spreads and larger price moves on small volumes.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Owen Lau said that the key things to look at are liquidity, how many shares they trade during that hour, and who the clients are.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Owen Lau said that the expanded trading could be just one of the first steps for them to expand capabilities.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "A survey by Crisil Coalition Greenwich found that many equity traders viewed around-the-clock trading as introducing unnecessary risk with little reward.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "A survey by Crisil Coalition Greenwich found that most institutional investors do not plan to staff overnight sessions.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Linda Giordano of Crisil Coalition Greenwich said that traders do not want to have things going off in the middle of the night and having a portfolio manager calling at 2 a.m.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Linda Giordano said that no one wants to be that guy.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Prof. Bidisha Chakrabarty warned that individual investors could be particularly vulnerable in the extended hours.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Prof. Bidisha Chakrabarty said that individual investors do not have the algorithms that institutional investors have.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Prof. Bidisha Chakrabarty said that individual investors do not have the real-time data feed from all exchanges.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Prof. Bidisha Chakrabarty said that individual investors do not have all the many things that institutional and informed investors have.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Prof. Bidisha Chakrabarty said that individual investors need to understand who they are going to trade against.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Prof. Bidisha Chakrabarty said that individual investors cannot just jump in.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The change is expected to benefit investors in Asia, particularly in Tokyo, Shanghai, Seoul and Hong Kong, who can now trade U.S. stocks during their daytime hours.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "London and European investors also gain additional access, though they could previously trade in premarket sessions.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The success of 23/5 trading will depend on whether exchanges can attract meaningful liquidity and expand their client base.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that crypto has normalized 24/7 access.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that futures already trade close to around the clock during the week.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that newer products (e.g., perpetual futures, prediction markets, and tokenized equities) are increasingly being built around always-on access.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Michael Cyprys said that limiting exchange access largely to U.S. hours increasingly looks dated for an asset class with a global investor base.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The regular 9:30 a.m. to 4 p.m. session remains intact.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Nasdaq chief economist Phil Mackintosh said that the extended hours represent a change that was bound to happen at some point.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,297.07",
+            "chg": "+1.33%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,6.8 15.2,4.5 22.0,1.6 28.8,1.7 35.7,1.5 42.5,6.9"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "24,186.78",
+            "chg": "+1.91%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,7.6 15.2,4.4 22.0,1.5 28.8,2.5 35.7,1.7 42.5,7.1"
+          },
+          {
+            "sym": "Dow",
+            "val": "50,760.79",
+            "chg": "+1.48%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,6.4 15.2,5.9 22.0,4.8 28.8,1.5 35.7,2.5 42.5,6.6"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,772.91",
+            "chg": "+3.28%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,5.9 15.2,5.8 22.0,3.7 28.8,1.5 35.7,1.9 42.5,2.7"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "5.02%",
+            "chg": "+17 bp",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,8.3 15.2,8.9 22.0,2.6 28.8,1.5 35.7,1.5 42.5,4.1"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$83.15",
+            "chg": "+0.91%",
+            "dir": "up",
+            "spark": "1.5,12.5 11.8,2.9 22.0,1.5 32.2,7.8 42.5,10.7"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,783.30",
+            "chg": "+3.21%",
+            "dir": "up",
+            "spark": "1.5,9.8 11.8,12.5 22.0,8.8 32.2,2.4 42.5,1.5"
+          },
+          {
+            "sym": "BTC",
+            "val": "$46,025",
+            "chg": "−22.7%",
+            "dir": "down",
+            "spark": "1.5,1.6 8.3,1.5 15.2,2.0 22.0,6.0 28.8,10.9 35.7,12.5 42.5,10.5"
+          },
+          {
+            "sym": "VIX",
+            "val": "21.7",
+            "chg": "−19.1%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,5.4 15.2,7.8 22.0,11.4 28.8,12.5 35.7,12.4 42.5,8.2"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "NVDA",
+            "chg": "−10.7%",
+            "dir": "down"
+          },
+          {
+            "sym": "MSFT",
+            "chg": "−9.30%",
+            "dir": "down"
+          },
+          {
+            "sym": "AMD",
+            "chg": "+9.16%",
+            "dir": "up"
+          },
+          {
+            "sym": "TSLA",
+            "chg": "+6.75%",
+            "dir": "up"
+          },
+          {
+            "sym": "DIS",
+            "chg": "+6.14%",
+            "dir": "up"
+          },
+          {
+            "sym": "META",
+            "chg": "+6.08%",
+            "dir": "up"
+          }
+        ],
+        "as_of": "1:49 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-college-football-playoff-field-announced-committ",
+          "section": "sports",
+          "headline": "College Football Playoff field set; Big Ten commissioner blasts committee, ESPN draw criticism for selection show delay",
+          "beat_label": "College Football",
+          "byline": "Sports desk",
+          "body": [
+            "The 12-team College Football Playoff field was finalized Sunday, with Georgia earning the No. 1 seed after winning the SEC championship and the Bulldogs opening as +120 favorites to win the national title. The bracket features No. 2 seed Utah (13-0), No. 3 Notre Dame (+350 title odds) and No. 4 Wake Forest (+1400), the latter jumping three spots into a bye after winning the ACC title. The first-round matchups include No. 6 Tennessee hosting No. 11 Iowa (total of 37.5 points), No. 7 Miami hosting No. 10 Texas Tech (total 63.5), No. 8 Indiana vs. No. 9 BYU (Indiana a 2.5-point road favorite) and No. 5 Texas vs. No. 12 Boise State.",
+            "Big Ten commissioner Tony Petitti, in a statement to On3's Pete Nakos and Andy Staples, called the committee's treatment of the Big Ten 'completely disrespectful to the quality of football shown by our teams during the regular season.' The Big Ten landed only two bids — champion Indiana and Iowa — despite being a power conference; USC was the first team out of the 12-team field, while UCLA was among the first four out. 'The treatment of the Big Ten champion and the Big Ten Conference by the committee is completely disrespectful,' Petitti said.",
+            "Fans also excoriated ESPN for the network's handling of the selection show. The full bracket was not revealed until 32 minutes into the hour-long program; the first 19 minutes were consumed by punditry, remote reports from campus watch parties and a commercial break. College football content creator Lucy Rohden wrote on social media: 'DEBATE LATER JUST TELL US THE FIELD ENOUGH W THE YAPPING.' Critics noted that every campus reporter delivered essentially the same message — each school believed it deserved to be in or deserved a higher seed. The panel, which included Rece Davis, Booger McFarland, Greg McElroy, and Joey Galloway, paused to debate the committee's rankings after revealing only No. 3 Notre Dame, spending two minutes on the perceived inconsistency of how the committee valued conference championship games from last year to this year.",
+            "The championship odds from FanDuel Sportsbook reflect a clear hierarchy. Georgia (+120) leads, followed by Notre Dame (+350) and Texas (+900), despite the Longhorns falling three spots after their SEC title loss to Georgia. Miami (+1100) and Wake Forest (+1400) round out the top five. Utah, despite being the only undefeated team and the No. 2 seed, has surprisingly long odds at +2200. Boise State is the longest shot at +50000, facing a brutal first-round draw at Texas. The first-round games are scheduled to begin on campus sites, with the winners advancing to the quarterfinals at neutral sites.",
+            "Petitti's strong rebuke of the committee highlights tension between the Big Ten and the selection body. For now, the 12 teams turn their attention to the opening round, where the defending champion Indiana Hoosiers — who won the Big Ten title and are a road favorite at BYU — could provide an early test."
+          ],
+          "contested": false,
+          "covered_by": [
+            "Yahoo Sports",
+            "CBS Sports"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/college-football/articles/tony-petitti-calls-cfp-committee-183314340.html"
+            },
+            {
+              "outlet": "CBS Sports",
+              "url": "https://www.cbssports.com/college-football/news/cfp-national-championship-odds-2027/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "The 12-team College Football Playoff field was finalized Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Georgia earned the No. 1 seed after winning the SEC championship.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Georgia opened as +120 favorites to win the national title.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The bracket features No. 2 seed Utah (13-0).",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The bracket features No. 3 Notre Dame (+350 title odds).",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The bracket features No. 4 Wake Forest (+1400).",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Wake Forest jumped three spots into a bye after winning the ACC title.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The first-round matchups include No. 6 Tennessee hosting No. 11 Iowa (total of 37.5 points).",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The first-round matchups include No. 7 Miami hosting No. 10 Texas Tech (total 63.5).",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The first-round matchups include No. 8 Indiana vs. No. 9 BYU (Indiana a 2.5-point road favorite).",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The first-round matchups include No. 5 Texas vs. No. 12 Boise State.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Big Ten commissioner Tony Petitti, in a statement to On3's Pete Nakos and Andy Staples, called the committee's treatment of the Big Ten 'completely disrespectful to the quality of football shown by our teams during the regular season.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The Big Ten landed only two bids — champion Indiana and Iowa — despite being a power conference.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "USC was the first team out of the 12-team field.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "UCLA was among the first four out.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Petitti said: 'The treatment of the Big Ten champion and the Big Ten Conference by the committee is completely disrespectful.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fans also excoriated ESPN for the network's handling of the selection show.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The full bracket was not revealed until 32 minutes into the hour-long program.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The first 19 minutes were consumed by punditry, remote reports from campus watch parties and a commercial break.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "College football content creator Lucy Rohden wrote on social media: 'DEBATE LATER JUST TELL US THE FIELD ENOUGH W THE YAPPING.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Critics noted that every campus reporter delivered essentially the same message — each school believed it deserved to be in or deserved a higher seed.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The panel, which included Rece Davis, Booger McFarland, Greg McElroy, and Joey Galloway, paused to debate the committee's rankings after revealing only No. 3 Notre Dame.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The panel spent two minutes on the perceived inconsistency of how the committee valued conference championship games from last year to this year.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The championship odds from FanDuel Sportsbook reflect a clear hierarchy.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Georgia (+120) leads the championship odds from FanDuel Sportsbook.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Notre Dame (+350) is second in the championship odds from FanDuel Sportsbook.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Texas (+900) is third in the championship odds from FanDuel Sportsbook.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Texas fell three spots after their SEC title loss to Georgia.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Miami (+1100) and Wake Forest (+1400) round out the top five in the championship odds from FanDuel Sportsbook.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Utah, despite being the only undefeated team and the No. 2 seed, has surprisingly long odds at +2200.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Boise State is the longest shot at +50000.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Boise State faces a brutal first-round draw at Texas.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The first-round games are scheduled to begin on campus sites.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The winners of the first-round games advance to the quarterfinals at neutral sites.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Petitti's strong rebuke of the committee highlights tension between the Big Ten and the selection body.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The defending champion Indiana Hoosiers won the Big Ten title.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Indiana Hoosiers are a road favorite at BYU.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8,
+          "significance": 0.78,
+          "image": {
+            "url": "static/img/2026-12-06/sports-college-football-playoff-field-announced-committ.jpg",
+            "alt": "Photograph of College Football Playoff trophy and logo",
+            "credit": "Photo: Bobak Ha'Eri / Wikimedia Commons (CC BY 3.0)",
+            "license": "CC BY 3.0",
+            "width": 1000,
+            "height": 563
+          }
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": []
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": [
+        {
+          "id": "tech-ai-openai-and-anthropic-find-weaknesses-in-internet",
+          "section": "tech-ai",
+          "headline": "OpenAI and Anthropic find weaknesses in internet cryptography, say no immediate threat",
+          "beat_label": "AI / Security",
+          "byline": "Tech / AI desk · anchored on AP",
+          "body": [
+            "OpenAI and Anthropic released a joint statement revealing that researchers at both companies separately identified weaknesses in the cryptography that underpins internet security. The flaws, which the companies say are inherent in the underlying mathematics and have always existed, were discovered while testing unreleased AI models. The companies immediately disclosed the findings to the U.S. government and acknowledged they are the 'frontier SI companies' referenced in a December 2nd National Security Agency announcement urging an accelerated transition to post-quantum cryptography standards.",
+            "The news triggered a sell-off of Bitcoin and other cryptocurrencies as traders worried about potential AI-powered cyberattacks. However, OpenAI and Anthropic emphasized that the findings do not affect the National Institute of Standards and Technology's post-quantum standards and 'aren't an immediate threat to the public.'",
+            "The companies said they have restricted access to the findings, tightened security around their most capable models, and are not publishing their methods or exact discovery timelines. They are also accelerating their own migration to post-quantum cryptography, moving from a timeline of several years out to the first half of 2027. 'This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them,' the companies stated, citing cryptographer Shafi Goldwasser's view that slowing legitimate research will not prevent adversaries from making similar discoveries.",
+            "The NSA, in its earlier statement, noted that while the vulnerabilities do not present an immediate and widespread threat, it is likely that some bad actors are already collecting encrypted information that could be decrypted at a later date, exposing sensitive data. The agency called for industry and government to work together to upgrade digital infrastructure and cybersecurity capabilities. A group of major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle issued a separate statement expressing strong support for the government's guidance and committing to accelerate the transition to post-quantum cryptography.",
+            "The revelations have reignited debate about the dangers posed by advanced AI models. Sociologist Zeynep Tufekci described the reaction as a 'fake' freakout based on 'a maybe of a maybe of a maybe squared,' but still called for accountability, standards, monitoring, and liability in the industry. OpenAI and Anthropic said they are making a distinction between slowing legitimate research, which they oppose, and pacing the frontier, which they support. The companies stressed that the new post-quantum cryptography standards rely on different mathematical principles that do not share the same weaknesses as current systems."
+          ],
+          "contested": false,
+          "covered_by": [
+            "The Verge",
+            "TechCrunch",
+            "AP"
+          ],
+          "anchored_on": [
+            "AP"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+            },
+            {
+              "outlet": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            },
+            {
+              "outlet": "AP",
+              "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
+              "lean": 0.0,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "OpenAI and Anthropic released a joint statement.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Researchers at OpenAI and Anthropic separately identified weaknesses in the cryptography that underpins internet security.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The flaws are inherent in the underlying mathematics and have always existed.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The flaws were discovered while testing unreleased AI models.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies immediately disclosed the findings to the U.S. government.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies acknowledged they are the 'frontier SI companies' referenced in a December 2nd National Security Agency announcement.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The NSA announcement urged an accelerated transition to post-quantum cryptography standards.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The news triggered a sell-off of Bitcoin and other cryptocurrencies.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Traders worried about potential AI-powered cyberattacks.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "OpenAI and Anthropic emphasized that the findings do not affect the National Institute of Standards and Technology's post-quantum standards.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "OpenAI and Anthropic emphasized that the findings 'aren't an immediate threat to the public.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies said they have restricted access to the findings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies said they have tightened security around their most capable models.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies said they are not publishing their methods or exact discovery timelines.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies are accelerating their own migration to post-quantum cryptography.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies moved their migration timeline from several years out to the first half of 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies stated: 'This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies cited cryptographer Shafi Goldwasser's view that slowing legitimate research will not prevent adversaries from making similar discoveries.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The NSA noted that the vulnerabilities do not present an immediate and widespread threat.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The NSA noted that it is likely that some bad actors are already collecting encrypted information that could be decrypted at a later date, exposing sensitive data.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The NSA called for industry and government to work together to upgrade digital infrastructure and cybersecurity capabilities.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "A group of major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle issued a separate statement.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The group of technology companies expressed strong support for the government's guidance.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The group of technology companies committed to accelerate the transition to post-quantum cryptography.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The revelations have reignited debate about the dangers posed by advanced AI models.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Sociologist Zeynep Tufekci described the reaction as a 'fake' freakout based on 'a maybe of a maybe of a maybe squared.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Zeynep Tufekci called for accountability, standards, monitoring, and liability in the industry.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "OpenAI and Anthropic said they are making a distinction between slowing legitimate research, which they oppose, and pacing the frontier, which they support.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The companies stressed that the new post-quantum cryptography standards rely on different mathematical principles that do not share the same weaknesses as current systems.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8,
+          "significance": 0.65
+        },
+        {
+          "id": "tech-ai-nvidia-ceo-jensen-huang-says-i-do-not-recall-138",
+          "section": "tech-ai",
+          "headline": "Nvidia CEO Jensen Huang says 'I do not recall' 138 times in congressional testimony",
+          "beat_label": "Congress",
+          "byline": "Tech / AI desk",
+          "body": [
+            "Nvidia CEO Jensen Huang said “I do not recall” 138 times and “I don’t know” 122 times during his closed-door testimony with the House Foreign Affairs Committee, according to a statement from the committee. Committee Chairman Brian Mast criticized Huang for “willful blindness” and said the executive repeatedly claimed ignorance when asked basic questions. The full, lightly redacted transcript is now public.",
+            "In exchanges detailed in the transcript, Huang was unable to answer basic questions about his national security clearance. When asked if he holds a clearance, Huang replied, “From time to time, sir.” Pressed on specific clearance levels, he said, “I don’t know,” “I’m not familiar with those,” or “I don’t recall.” When asked about Megaspeed—a Singaporean chip company where Alice Huang was an executive—Huang said Nvidia performed a standard customer screening, but when asked if he had seen any diligence materials, he repeatedly said, “Not that I recall.” Huang acknowledged an affair with Alice Huang, but said he did not recall the dates of their interactions. He stated, “I never thought she was a Chinese intelligence asset or a spy.”",
+            "The transcript shows committee members growing frustrated with Huang’s answers. At one point, after Huang’s lawyer said his client was “trying to be responsive,” Mast replied, “He clearly is not, but it’s a nice try.” An interviewer later asked Huang, “Do you have a memory disorder?” Huang said he had received no instructions from the White House regarding his testimony, but his lawyer noted an email with guidance from the White House Counsel’s Office was received.",
+            "Following his House testimony on Tuesday, Huang also appeared before the Senate Banking, Housing, and Urban Affairs Committee on Thursday, where senators from both parties repeatedly attacked his trustworthiness and credibility. Nvidia delayed a regulatory filing this week, citing a need for more time to investigate Huang’s affair along with the actions of other executives. In a joint statement, Mast and Representative John Moolenaar reiterated their criticism of Huang’s “willful blindness” and said, “We will continue to hold him accountable and Congress must act to pass export control legislation before the end of the year.”"
+          ],
+          "contested": false,
+          "covered_by": [
+            "TechCrunch"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Nvidia CEO Jensen Huang said 'I do not recall' 138 times during his closed-door testimony with the House Foreign Affairs Committee.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Nvidia CEO Jensen Huang said 'I don’t know' 122 times during his closed-door testimony with the House Foreign Affairs Committee.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The statement about the number of times Huang said 'I do not recall' and 'I don’t know' comes from a statement from the House Foreign Affairs Committee.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Committee Chairman Brian Mast criticized Huang for 'willful blindness'.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Committee Chairman Brian Mast said the executive repeatedly claimed ignorance when asked basic questions.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The full, lightly redacted transcript of Huang's testimony is now public.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "In exchanges detailed in the transcript, Huang was unable to answer basic questions about his national security clearance.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "When asked if he holds a clearance, Huang replied, 'From time to time, sir.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Pressed on specific clearance levels, Huang said, 'I don’t know,' 'I’m not familiar with those,' or 'I don’t recall.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "When asked about Megaspeed—a Singaporean chip company where Alice Huang was an executive—Huang said Nvidia performed a standard customer screening.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "When asked if he had seen any diligence materials regarding Megaspeed, Huang repeatedly said, 'Not that I recall.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Huang acknowledged an affair with Alice Huang.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Huang said he did not recall the dates of his interactions with Alice Huang.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Huang stated, 'I never thought she was a Chinese intelligence asset or a spy.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The transcript shows committee members growing frustrated with Huang’s answers.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "At one point, after Huang’s lawyer said his client was 'trying to be responsive,' Mast replied, 'He clearly is not, but it’s a nice try.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "An interviewer later asked Huang, 'Do you have a memory disorder?'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Huang said he had received no instructions from the White House regarding his testimony.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Huang’s lawyer noted an email with guidance from the White House Counsel’s Office was received.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Following his House testimony on Tuesday, Huang also appeared before the Senate Banking, Housing, and Urban Affairs Committee on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Senators from both parties repeatedly attacked Huang’s trustworthiness and credibility during his Senate appearance.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Nvidia delayed a regulatory filing this week.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Nvidia cited a need for more time to investigate Huang’s affair along with the actions of other executives as the reason for the delay.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "In a joint statement, Mast and Representative John Moolenaar reiterated their criticism of Huang’s 'willful blindness'.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Mast and Moolenaar said, 'We will continue to hold him accountable and Congress must act to pass export control legislation before the end of the year.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7
+        }
+      ]
+    }
+  },
+  "front_page": [
+    {
+      "section": "politics",
+      "story_id": "politics-chuck-schumer-announces-he-will-not-seek-re-elec"
+    },
+    {
+      "section": "world",
+      "story_id": "world-israeli-strike-kills-hamas-military-chief-in-gaz"
+    },
+    {
+      "section": "sports",
+      "story_id": "sports-college-football-playoff-field-announced-committ"
+    },
+    {
+      "section": "world",
+      "story_id": "world-houthi-drone-strikes-skyscraper-in-saudi-capital"
+    },
+    {
+      "section": "tech-ai",
+      "story_id": "tech-ai-openai-and-anthropic-find-weaknesses-in-internet"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "markets",
+      "headline": "Trump lashes out at Fed over expected rate hike, demands 'giant' cut",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Celtics, Grizzlies, Hawks, Spurs advance to NBA Cup semifinals",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Verstappen wins Abu Dhabi Grand Prix in thrilling finish",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "CDC issues measles health advisory as U.S. outbreak nears 7,000 cases",
+      "reason": "revise failed; flagged claims unresolved",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "US official: China tested new space weapon the US does not have",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    }
+  ]
+}
