@@ -1,0 +1,1018 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-10T01:00:35+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-nvidia-cuts-ceo-huang-s-pay-to-1-amid-escalating",
+          "section": "politics",
+          "headline": "Nvidia cuts CEO Huang's pay to $1 amid escalating China chip scandal and investigations",
+          "beat_label": "Tech/National Security",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "NPR",
+            "BBC",
+            "Fox News"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/megaspeed-claims-chinese-national-indicted-doj-has-never-worked-company",
+              "lean": 0.5,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Nvidia's board cut CEO Jensen Huang's base salary to $1 when it reinstated him last month.",
+                "status": "supported",
+                "source_ids": [
+                  "SEC filings"
+                ]
+              },
+              {
+                "text": "Huang had briefly resigned after disclosure of an affair with former Megaspeed executive Alice Huang.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Alice Huang is suspected of ties to Chinese intelligence.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Huang had a separate relationship with an Nvidia executive who reported to him.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The board reinstated Huang after lobbying from the White House.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia said Huang forfeited $189 million in share awards upon stepping down.",
+                "status": "supported",
+                "source_ids": [
+                  "Nvidia"
+                ]
+              },
+              {
+                "text": "Huang's prior package included a $1.5 million base salary and total compensation exceeding $35 million in 2026.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Huang will not receive cash incentives or new equity awards through the beginning of 2028.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Huang separately holds an Nvidia stake worth more than $100 billion.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia disclosed that the SEC, Justice Department, Commerce Department and multiple state authorities are investigating matters involving Megaspeed, export-control compliance, Huang's conduct, the board's decisions, and the company's public disclosures.",
+                "status": "supported",
+                "source_ids": [
+                  "Nvidia"
+                ]
+              },
+              {
+                "text": "Nvidia faces shareholder lawsuits over these matters.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia's share price has fallen more than 40% since the start of October.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia delayed a required quarterly SEC filing while stating certain prior financial reports should not be relied upon.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Huang is scheduled to testify Thursday in a closed-door, classified hearing before the House Intelligence Committee.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "This is Huang's third Capitol Hill appearance this month.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Justice Department indicted Chinese businessman Shuwei 'Sam' Shao.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The indictment accuses Shao of using front companies to purchase more than 1,000 servers containing Nvidia AI chips valued at at least $2.5 billion.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The indictment accuses Shao of diverting the servers to Megaspeed and China-based clients.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The indictment alleges Shao acted with help from Yih-Shyan 'Wally' Liaw and Ruei-Tsang 'Steven' Chang.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Megaspeed chairman and CEO Tan Yong Pong denied the company authorized Shao to act on its behalf.",
+                "status": "supported",
+                "source_ids": [
+                  "Megaspeed"
+                ]
+              },
+              {
+                "text": "Tan Yong Pong said any activities Shao conducted under Megaspeed's name were 'entirely unrelated' to the firm.",
+                "status": "supported",
+                "source_ids": [
+                  "Megaspeed"
+                ]
+              },
+              {
+                "text": "Tan Yong Pong said Megaspeed may pursue legal action against Shao.",
+                "status": "supported",
+                "source_ids": [
+                  "Megaspeed"
+                ]
+              },
+              {
+                "text": "Nvidia's advanced AI chips are subject to U.S. export controls meant to keep cutting-edge computing power out of China.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The allegations against Megaspeed and Shao center on whether those controls were circumvented through intermediary purchases and shipments.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Prosecutors have cited private messages from Liaw describing Megaspeed as the 'downstream buyer' in the transactions Shao allegedly facilitated.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "ladder": {
+            "facts": [
+              "Nvidia's board cut CEO Jensen Huang's base salary to $1 when it reinstated him last month, according to SEC filings disclosed Wednesday afternoon.",
+              "Huang had briefly resigned after disclosure of an affair with former Megaspeed executive Alice Huang — suspected of ties to Chinese intelligence — and a separate relationship with an Nvidia executive who reported to him; the board reinstated him after lobbying from the White House.",
+              "Nvidia said Huang forfeited $189 million in share awards upon stepping down; his prior package included a $1.5 million base salary and total compensation exceeding $35 million in 2026, and he will not receive cash incentives or new equity awards through the beginning of 2028. He separately holds an Nvidia stake worth more than $100 billion.",
+              "Nvidia disclosed that the SEC, Justice Department, Commerce Department and multiple state authorities are investigating matters involving Megaspeed, export-control compliance, Huang's conduct, the board's decisions, and the company's public disclosures; Nvidia also faces shareholder lawsuits over these matters.",
+              "Nvidia's share price has fallen more than 40% since the start of October, and the company delayed a required quarterly SEC filing while stating certain prior financial reports should not be relied upon.",
+              "Huang is scheduled to testify Thursday in a closed-door, classified hearing before the House Intelligence Committee — his third Capitol Hill appearance this month.",
+              "The Justice Department indicted Chinese businessman Shuwei \"Sam\" Shao, accusing him of using front companies to purchase more than 1,000 servers containing Nvidia AI chips — valued at at least $2.5 billion — and diverting them to Megaspeed and China-based clients, allegedly with help from Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang.",
+              "Megaspeed chairman and CEO Tan Yong Pong denied the company authorized Shao to act on its behalf, said any activities Shao conducted under Megaspeed's name were \"entirely unrelated\" to the firm, and said Megaspeed may pursue legal action against Shao."
+            ],
+            "analysis": "This story sits at the intersection of corporate governance, personal scandal and national-security enforcement involving the world's most valuable chipmaker. Nvidia's advanced AI chips are subject to U.S. export controls meant to keep cutting-edge computing power out of China; the allegations against Megaspeed and Shao center on whether those controls were circumvented through intermediary purchases and shipments. Huang's personal relationships became entangled with that question because one partner, Alice Huang, is suspected of links to Chinese intelligence and worked at Megaspeed, prompting his brief resignation, the board's contested decision to reinstate him with White House involvement, and a cascade of regulatory scrutiny, delayed financial filings and shareholder litigation.\n\nThe pay cut to $1 and forfeiture of $189 million in stock awards is a symbolic governance response from Nvidia's board rather than a resolution of the matters under investigation by the SEC, DOJ, Commerce Department and state authorities, or the questions awaiting Huang's classified testimony before the House Intelligence Committee. Megaspeed has denied authorizing Shao's actions, even as prosecutors have cited private messages from Liaw describing Megaspeed as the \"downstream buyer\" in the transactions Shao allegedly facilitated.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Across all coverage, the throughline is that Nvidia's $1 pay cut addresses optics and governance but does not by itself resolve the export-control compliance questions, the extent of any China diversion, or the adequacy of board oversight — matters that remain under active investigation by federal and state authorities and subject to ongoing shareholder litigation.",
+            "implications": "The outcome of the House Intelligence Committee's classified hearing, the DOJ's case against Shao, and the broader federal and state investigations will determine whether Nvidia, Megaspeed or additional individuals face further legal exposure, and whether Huang's reinstatement and compensation changes satisfy shareholders and regulators or merely postpone a larger reckoning over the company's export-control practices and governance."
+          },
+          "interestingness": 0.9
+        },
+        {
+          "id": "politics-supreme-court-hears-arguments-on-trump-s-third-c",
+          "section": "politics",
+          "headline": "Supreme Court hears arguments on Trump's third-country deportation policy",
+          "beat_label": "Supreme Court",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.03,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 2,
+              "center": 0,
+              "conservative": 1
+            }
+          },
+          "covered_by": [
+            "NPR",
+            "Fox News",
+            "Washington Post"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/supreme-court-appears-divided-over-deportations-noncitizens-third-countries",
+              "lean": 0.5,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Washington Post",
+              "url": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The U.S. Supreme Court heard roughly 100 minutes of oral arguments on Wednesday over the Trump administration's practice of deporting noncitizens to third countries where they have no prior ties.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Experts estimate the Trump administration has deported about 30,000 people to third countries since last year.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Under Department of Homeland Security guidance, many immigrants are given roughly 24 hours to object before being put on removal flights to third countries.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The U.S. government has signed transfer agreements with at least 36 countries to accept deportees, including the Central African Republic, South Sudan, Uzbekistan and Jamaica.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Most deportees have been sent to Mexico.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Plaintiffs in the case include Venezuelan nationals removed to a maximum-security prison in El Salvador.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Plaintiffs in the case include Minnesota resident Kenis Lopez Gonzalez, who was deported to the Central African Republic despite having no criminal record.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "In June 2025 the Supreme Court temporarily allowed the third-country deportation flights to continue while litigation proceeds.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Lower courts had found the policy violated due process.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "A report from Democrats on the Senate Foreign Relations Committee found the administration committed more than $400 million to facilitate third-country removal agreements.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The report found about $80 million in direct payments to foreign governments.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "A decision from the Supreme Court is expected by summer.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Federal law already allows third-country removals when a migrant's home country won't take them back.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "The administration argues judges have no role in second-guessing where migrants are sent, especially given diplomatic assurances from receiving countries.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "Challengers counter that the policy's speed and lack of individualized screening have put people into unmonitored, dangerous situations abroad.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "Challengers argue the policy violates the Convention Against Torture and domestic due-process law.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "Democrats on the Senate Foreign Relations Committee released a report finding the administration has failed to monitor how third countries treat deportees, leaving some stranded, despite spending over $400 million on the arrangements.",
+                "status": "supported",
+                "source_ids": [
+                  "Attributed Democratic positions"
+                ]
+              },
+              {
+                "text": "The Trump administration argues third-country removals are an essential public safety tool to deport dangerous criminals.",
+                "status": "supported",
+                "source_ids": [
+                  "Attributed Republican positions"
+                ]
+              },
+              {
+                "text": "The Trump administration argues judges should play no role in weighing destination countries.",
+                "status": "supported",
+                "source_ids": [
+                  "Attributed Republican positions"
+                ]
+              },
+              {
+                "text": "The Trump administration argues delays from added notice requirements would derail a 'delicate diplomatic process.'",
+                "status": "supported",
+                "source_ids": [
+                  "Attributed Republican positions"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "The U.S. Supreme Court heard roughly 100 minutes of oral arguments on Wednesday over the Trump administration's practice of deporting noncitizens to third countries where they have no prior ties.",
+              "Experts estimate the Trump administration has deported about 30,000 people to third countries since last year.",
+              "Under Department of Homeland Security guidance, many immigrants are given roughly 24 hours to object before being put on removal flights to third countries.",
+              "The U.S. government has signed transfer agreements with at least 36 countries to accept deportees, including the Central African Republic, South Sudan, Uzbekistan and Jamaica; most deportees have been sent to Mexico.",
+              "Plaintiffs in the case include Venezuelan nationals removed to a maximum-security prison in El Salvador and Minnesota resident Kenis Lopez Gonzalez, who was deported to the Central African Republic despite having no criminal record.",
+              "In June 2025 the Supreme Court temporarily allowed the third-country deportation flights to continue while litigation proceeds, after lower courts had found the policy violated due process.",
+              "A report from Democrats on the Senate Foreign Relations Committee found the administration committed more than $400 million to facilitate third-country removal agreements, including about $80 million in direct payments to foreign governments.",
+              "A decision from the Supreme Court is expected by summer."
+            ],
+            "analysis": "The case centers on a narrow but consequential legal question: when the federal government deports someone to a country other than their homeland, must it give them advance notice and a chance to argue they could face torture or persecution there? Federal law already allows third-country removals when a migrant's home country won't take them back, and the administration argues judges have no role in second-guessing where migrants are sent, especially given diplomatic assurances from receiving countries. Challengers counter that the policy's speed and lack of individualized screening have put people — including some with existing protection orders against return to their home countries — into unmonitored, dangerous situations abroad, which they argue violates the Convention Against Torture and domestic due-process law. The justices' questioning suggests broad unease with the lack of notice but no clear consensus on what, if any, judicial remedy is appropriate, making the eventual ruling a significant marker for how much oversight courts can exercise over executive immigration enforcement.",
+            "debate": {
+              "dem": [
+                "Democrats on the Senate Foreign Relations Committee released a report finding the administration has failed to monitor how third countries treat deportees, leaving some stranded, despite spending over $400 million on the arrangements."
+              ],
+              "rep": [
+                "The Trump administration, represented by Solicitor General John Sauer and DHS general counsel James Percival, argues third-country removals are an essential public safety tool to deport dangerous criminals, that judges should play no role in weighing destination countries, and that delays from added notice requirements would derail a 'delicate diplomatic process.'"
+              ]
+            },
+            "steelman": "The justices' own questioning shows this isn't a simple pro- or anti-deportation divide: even skeptics of unchecked executive power (Gorsuch, Sotomayor) are wrestling with how to avoid both enabling abuse-prone removals and imposing procedural rules that could realistically derail enforcement of removal orders against people the government says include violent criminals — Alito's 'navigating between two extremes' framing.",
+            "implications": "The Supreme Court's ruling, expected by summer, will likely set the governing standard for how much notice and process migrants must receive before third-country removal, directly affecting the tens of thousands already deported and the scope of judicial review over future executive immigration actions."
+          },
+          "interestingness": 0.8
+        },
+        {
+          "id": "politics-rubio-calls-zelenskyy-ungrateful-leaves-door-ope",
+          "section": "politics",
+          "headline": "Rubio calls Zelenskyy 'ungrateful,' leaves door open for 2028 White House bid",
+          "beat_label": "State Department",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.07,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 3,
+              "conservative": 1
+            }
+          },
+          "covered_by": [
+            "Politico",
+            "The Hill",
+            "BBC",
+            "Fox News"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Politico",
+              "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/policy/international/6270330-rubio-press-conference-nvidia-zelensky/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/rubio-broadsides-socialism-democratic-party-left-flank-gains-power",
+              "lean": 0.5,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Secretary of State Marco Rubio held a marathon year-end press conference at the State Department on Wednesday.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "The press conference covered Ukraine, China, socialism and his political future.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio called Ukrainian President Volodymyr Zelenskyy's comments 'ungrateful'.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Zelenskyy said in a Politico interview published Tuesday that he does not believe the Trump administration wants Ukraine to win its war against Russia.",
+                "status": "supported",
+                "source_ids": [
+                  "Politico"
+                ]
+              },
+              {
+                "text": "Zelenskyy said, 'No. Of course they don't want this.'",
+                "status": "supported",
+                "source_ids": [
+                  "Politico"
+                ]
+              },
+              {
+                "text": "Zelenskyy argued that if Ukraine wins, Russia loses, which he believes the White House views as 'escalation.'",
+                "status": "supported",
+                "source_ids": [
+                  "Politico"
+                ]
+              },
+              {
+                "text": "Rubio said the United States has provided more assistance to Ukraine than any other country.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio said Ukraine would not exist as a sovereign state without U.S. support across three administrations.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio said he had told NATO allies to assume there is not a 'quick and imminent' end to the war.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Envoys Steve Witkoff and Jared Kushner have expressed public optimism about negotiations.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Asked by Fox News whether he would commit to remaining at the State Department through the end of Trump's term, Rubio did not explicitly commit.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio said, 'I love both of my jobs... I have no plans to do anything other than that.'",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio criticized socialism and Marxism.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio cited the rise of Democratic Socialists of America-backed lawmakers from two to eight incoming House members.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio cited Rep. Alexandria Ocasio-Cortez's Senate candidacy for Chuck Schumer's seat.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "UN data cited by the BBC shows civilian deaths in Ukraine in 2026 are at their highest since 2022.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "UN data cited by the BBC shows a 40% rise in civilian deaths from January through November 2026 compared with the same period in 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "UN data cited by the BBC shows 3,305 civilians killed in Ukraine in 2026, including 794 women and 93 children.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The Trump administration pursues a negotiated end to the Russia-Ukraine war.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Envoys Witkoff and Kushner publicly signaled progress even as Rubio privately cautioned allies against expecting a quick resolution.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Zelenskyy's remarks to Politico reflect growing frustration in Kyiv over perceived U.S. ambivalence toward a decisive Ukrainian victory.",
+                "status": "supported",
+                "source_ids": [
+                  "Politico"
+                ]
+              },
+              {
+                "text": "A tension between Ukraine and the U.S. dates back to a February 2025 Oval Office clash between Trump, Vice President JD Vance and Zelenskyy.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio refused to rule out a future political bid.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio gave a sweeping critique of the Democratic Party's leftward shift.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Speculation exists that Rubio could compete with Vance for the 2028 Republican nomination.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "Rubio currently holds the dual role of Secretary of State and National Security Advisor.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "Secretary of State Marco Rubio held a marathon year-end press conference at the State Department on Wednesday, covering Ukraine, China, socialism and his political future.",
+              "Rubio called Ukrainian President Volodymyr Zelenskyy's comments \"ungrateful\" after Zelenskyy said in a Politico interview published Tuesday that he does not believe the Trump administration wants Ukraine to win its war against Russia.",
+              "Zelenskyy said, \"No. Of course they don't want this,\" and argued that if Ukraine wins, Russia loses, which he believes the White House views as 'escalation.'",
+              "Rubio said the United States has provided more assistance to Ukraine than any other country and that Ukraine would not exist as a sovereign state without U.S. support across three administrations.",
+              "Rubio said he had told NATO allies to assume there is not a 'quick and imminent' end to the war, even as envoys Steve Witkoff and Jared Kushner have expressed public optimism about negotiations.",
+              "Asked by Fox News whether he would commit to remaining at the State Department through the end of Trump's term, Rubio did not explicitly commit, saying, \"I love both of my jobs... I have no plans to do anything other than that.\"",
+              "Rubio also criticized socialism and Marxism, citing the rise of Democratic Socialists of America-backed lawmakers (from two to eight incoming House members) and Rep. Alexandria Ocasio-Cortez's Senate candidacy for Chuck Schumer's seat.",
+              "UN data cited by the BBC shows civilian deaths in Ukraine in 2026 are at their highest since 2022, with a 40% rise from January through November compared with the same period in 2025, totaling 3,305 civilians killed, including 794 women and 93 children."
+            ],
+            "analysis": "Rubio's press conference came as the Trump administration pursues a negotiated end to the Russia-Ukraine war, with envoys Witkoff and Kushner publicly signaling progress even as Rubio privately cautioned allies against expecting a quick resolution. Zelenskyy's remarks to Politico reflect growing frustration in Kyiv over perceived U.S. ambivalence toward a decisive Ukrainian victory, a tension that dates back to a February 2025 Oval Office clash between Trump, Vice President JD Vance and Zelenskyy. Separately, Rubio's refusal to rule out a future political bid, paired with his sweeping critique of the Democratic Party's leftward shift, unfolds against speculation that he could compete with Vance for the 2028 Republican nomination, underscoring how his current dual role as Secretary of State and National Security Advisor intersects with broader domestic political positioning.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Rubio's remarks on Ukraine and on his own political future both serve a dual purpose—reinforcing the administration's negotiating posture toward Kyiv while keeping his options open for 2028—making it hard to fully separate his diplomatic messaging from domestic political calculation.",
+            "implications": "How Zelenskyy and Kyiv respond to Rubio's 'ungrateful' characterization could affect the tone of ongoing ceasefire negotiations led by Witkoff and Kushner, while Rubio's unwillingness to rule out a future campaign is likely to intensify speculation about a 2028 GOP primary contest with Vance as both men's public statements continue to be scrutinized for political signaling."
+          },
+          "interestingness": 0.75
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-putin-vows-to-take-zaporizhzhia-and-donetsk-as-r",
+          "section": "world",
+          "headline": "Putin vows to take Zaporizhzhia and Donetsk as Russian troops close in on major city",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk · anchored on AP, Reuters",
+          "body": [
+            "Russian President Vladimir Putin has vowed to take full control of Ukraine's Zaporizhzhia and Donetsk regions, according to The Hill. The Russian military also claims its troops are closing in on a major Ukrainian city, the Associated Press reported.",
+            "Reuters reported that Russia has struggled to conquer these two regions since the start of its invasion in 2022, underscoring the challenges Moscow faces in achieving its territorial ambitions."
+          ],
+          "contested": false,
+          "covered_by": [
+            "AP",
+            "The Hill",
+            "Reuters"
+          ],
+          "anchored_on": [
+            "AP",
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "AP",
+              "url": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/policy/international/6269593-putin-vows-take-zaporizhzhia-donetsk/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/putin-says-he-believes-russia-will-take-all-ukraines-zaporizhzhia-donetsk-2026-12-09/",
+              "lean": 0.0,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Russian President Vladimir Putin has vowed to take full control of Ukraine's Zaporizhzhia and Donetsk regions.",
+                "status": "supported",
+                "source_ids": [
+                  "The Hill"
+                ]
+              },
+              {
+                "text": "The Russian military claims its troops are closing in on a major Ukrainian city.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Russia has struggled to conquer Zaporizhzhia and Donetsk regions since the start of its invasion in 2022.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8,
+          "significance": 0.8,
+          "image": {
+            "url": "static/img/2026-12-09/world-putin-vows-to-take-zaporizhzhia-and-donetsk-as-r.jpg",
+            "alt": "Photograph of Zaporizhzhia region of Ukraine",
+            "credit": "Photo: JGrin3 / Wikimedia Commons (CC BY 4.0)",
+            "license": "CC BY 4.0",
+            "width": 1000,
+            "height": 750
+          }
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,258.07",
+            "chg": "−1.18%",
+            "dir": "down",
+            "spark": "1.5,1.6 8.3,1.8 15.2,1.5 22.0,8.0 28.8,12.5 35.7,10.4 42.5,10.4"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "24,063.38",
+            "chg": "−1.70%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,2.8 15.2,1.8 22.0,8.4 28.8,12.5 35.7,10.2 42.5,9.8"
+          },
+          {
+            "sym": "Dow",
+            "val": "50,735.17",
+            "chg": "−0.17%",
+            "dir": "down",
+            "spark": "1.5,5.7 8.3,1.5 15.2,2.8 22.0,8.0 28.8,12.5 35.7,8.3 42.5,8.4"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,734.85",
+            "chg": "−0.60%",
+            "dir": "down",
+            "spark": "1.5,4.1 8.3,1.5 15.2,1.9 22.0,2.9 28.8,11.0 35.7,12.5 42.5,9.4"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "4.94%",
+            "chg": "-12 bp",
+            "dir": "down",
+            "spark": "1.5,3.2 8.3,1.5 15.2,1.5 22.0,5.8 28.8,7.2 35.7,7.2 42.5,12.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$82.14",
+            "chg": "−5.58%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,6.9 17.9,9.3 26.1,12.5 34.3,11.1 42.5,11.4"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,839.20",
+            "chg": "+4.34%",
+            "dir": "up",
+            "spark": "1.5,12.5 9.7,6.2 17.9,5.4 26.1,5.2 34.3,4.4 42.5,1.5"
+          },
+          {
+            "sym": "BTC",
+            "val": "$49,679",
+            "chg": "+9.53%",
+            "dir": "up",
+            "spark": "1.5,8.6 9.7,12.5 17.9,6.9 26.1,5.3 34.3,5.4 42.5,1.5"
+          },
+          {
+            "sym": "VIX",
+            "val": "20.7",
+            "chg": "+7.63%",
+            "dir": "up",
+            "spark": "1.5,10.5 8.3,12.5 15.2,12.3 22.0,5.1 28.8,1.5 35.7,4.7 42.5,7.2"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "TSLA",
+            "chg": "−15.6%",
+            "dir": "down"
+          },
+          {
+            "sym": "NVDA",
+            "chg": "−12.9%",
+            "dir": "down"
+          },
+          {
+            "sym": "MSFT",
+            "chg": "−6.02%",
+            "dir": "down"
+          },
+          {
+            "sym": "BA",
+            "chg": "−5.04%",
+            "dir": "down"
+          },
+          {
+            "sym": "GOOGL",
+            "chg": "−4.28%",
+            "dir": "down"
+          },
+          {
+            "sym": "DIS",
+            "chg": "+3.56%",
+            "dir": "up"
+          }
+        ],
+        "as_of": "8:02 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": []
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": []
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": []
+    }
+  },
+  "front_page": [
+    {
+      "section": "world",
+      "story_id": "world-putin-vows-to-take-zaporizhzhia-and-donetsk-as-r"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "House passes stopgap funding bill; Senate Democrats block broader package as shutdown deadline nears",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Federal Reserve raises interest rates despite Trump's calls for cuts",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "Houthi strike damages Riyadh's Kingdom Tower, 13 injured",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "US House passes stopgap funding bill as shutdown looms; Rubio backs Trump's Ukraine aid threat",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "AfD takes control of Saxony-Anhalt, Merz faces backlash",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "Rubio calls Zelensky 'ungrateful' for questioning Trump's support",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "Fed raises rates by quarter point, signals two more hikes in 2027 despite Trump pressure",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "Trump emailed Fed board members directly to demand rate cuts ahead of December meeting",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "Nvidia files 10-Q by deadline, warns of stock volatility and investor lawsuits",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Real Madrid thrash Arsenal in Champions League thriller",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Fury-Joshua news conference descends into chaos",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Celtics and Spurs advance to NBA Cup final; Harper injury concern",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Tyreek Hill suspended by NFL for rest of 2026 season",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Porto stun Liverpool with late comeback at Anfield",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "Inventiva's MASH drug trial data deemed unreliable, shares plunge; rival benefits",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "Measles outbreaks reported in Michigan and Wyoming; AAP recommends earlier vaccination for infants traveling near outbreaks",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "CIA shares secret economic intelligence with top AI companies",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Nvidia warns of business risks, cuts CEO salary to $1 amid China export turmoil",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Trump meets AI advisers on AI-powered hacks as fears over encryption and financial system risks grow",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Unsealed texts detail Alice Huang's role in Nvidia chip smuggling to China",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Hawley introduces first Republican bill to impose moratorium on AI data centers",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    }
+  ]
+}
