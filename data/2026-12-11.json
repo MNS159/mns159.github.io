@@ -1,0 +1,3942 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-12T03:33:01+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-milwaukee-mosque-shooting-leaves-two-dead-includ",
+          "section": "politics",
+          "headline": "Milwaukee mosque shooting leaves two dead, including gunman; police say targeted attack with swastika-adorned armor",
+          "beat_label": "Crime",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "NPR",
+            "The Hill",
+            "BBC"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "A shooting occurred at the Milwaukee Islamic Dawah Center in Wisconsin at approximately 1:15-1:18 p.m. local time on a Friday during a scheduled prayer service.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "A 19-year-old gunman, identified by law enforcement officials as Kaiden Fitterer of Edgerton, Wis. (about 70 miles from Milwaukee), drove to the center, exited his vehicle and opened fire in the parking lot.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The attack killed one person and wounded another.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The deceased victim was identified by CBS, citing a relative, as David Alston, reported by other outlets to be 21 years old and a volunteer security guard.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "An armed bystander shot the gunman at the scene.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The gunman was transported to a hospital, where he later died.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Police recovered multiple rifles, magazines, and ballistic body armor marked with a swastika at the scene.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Milwaukee Police Chief Jeffrey Norman said the FBI is assisting the investigation.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Milwaukee Police Chief Jeffrey Norman described the shooting as a 'targeted attack on the Muslim community.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The shooting was livestreamed, with a link shared on Telegram.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Law enforcement officials told CBS the gunman's writings referenced neo-Nazi ideology and race-based grievances, including concerns about demographic change, according to a document obtained by the AP.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS",
+                  "AP"
+                ]
+              },
+              {
+                "text": "Following the attack, New York City Mayor Zohran Mamdani announced increased police patrols near mosques and other 'sensitive locations' as a precaution.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Following the attack, the Los Angeles County Sheriff's Office announced increased police patrols near mosques and other 'sensitive locations' as a precaution.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The Council on American-Islamic Relations (CAIR) said it had tracked over a hundred bomb threats sent to Islamic centers and schools nationwide in the week of the attack alone.",
+                "status": "supported",
+                "source_ids": [
+                  "CAIR"
+                ]
+              },
+              {
+                "text": "CAIR described the Milwaukee shooting as 'tragically predictable.'",
+                "status": "supported",
+                "source_ids": [
+                  "CAIR"
+                ]
+              },
+              {
+                "text": "The rapid intervention by an armed bystander was credited by police with preventing further casualties.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "A shooting occurred at the Milwaukee Islamic Dawah Center in Wisconsin at approximately 1:15-1:18 p.m. local time on a Friday during a scheduled prayer service.",
+              "A 19-year-old gunman, identified by law enforcement officials as Kaiden Fitterer of Edgerton, Wis. (about 70 miles from Milwaukee), drove to the center, exited his vehicle and opened fire in the parking lot.",
+              "The attack killed one person and wounded another; the deceased victim was identified by CBS, citing a relative, as David Alston, reported by other outlets to be 21 years old and a volunteer security guard.",
+              "An armed bystander shot the gunman at the scene; the gunman was transported to a hospital, where he later died.",
+              "Police recovered multiple rifles, magazines, and ballistic body armor marked with a swastika at the scene.",
+              "Milwaukee Police Chief Jeffrey Norman said the FBI is assisting the investigation and described the shooting as a 'targeted attack on the Muslim community.'",
+              "The shooting was livestreamed, with a link shared on Telegram; law enforcement officials told CBS the gunman's writings referenced neo-Nazi ideology and race-based grievances, including concerns about demographic change, according to a document obtained by the AP.",
+              "Following the attack, New York City Mayor Zohran Mamdani and the Los Angeles County Sheriff's Office each announced increased police patrols near mosques and other 'sensitive locations' as a precaution."
+            ],
+            "analysis": "The Milwaukee shooting adds to a pattern of violence and threats targeting Muslim communities in the United States; the Council on American-Islamic Relations (CAIR) said it had tracked over a hundred bomb threats sent to Islamic centers and schools nationwide in the week of the attack alone, and described the Milwaukee shooting as 'tragically predictable.' The presence of neo-Nazi symbolism and extremist writings attributed to the suspect, combined with law enforcement's description of the attack as targeted and motivated by hostility toward Muslims, places the incident within a broader national conversation about domestic extremism and hate-motivated violence against religious minorities. The rapid intervention by an armed bystander — credited by police with preventing further casualties — and the swift law-enforcement response in Milwaukee, New York, and Los Angeles reflect how local authorities nationwide reacted to the attack as a potential signal of broader risk to Islamic institutions, even absent any specific additional threats.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Across jurisdictions and political affiliations, officials and advocacy groups converged on the same basic assessment — that this was a hate-motivated, targeted attack on a religious community — and responded with similar precautionary measures (increased patrols near mosques), suggesting a shared baseline concern about anti-Muslim violence that transcended typical partisan framing in this instance.",
+            "implications": "The investigation, now involving the FBI, is likely to focus on the suspect's background, online activity, and access to weapons, while Islamic centers nationwide may face pressure to reassess security following CAIR's call for institutions to increase protective measures. The law-enforcement response in multiple major cities signals that heightened vigilance around religious sites may persist in the near term as authorities continue to evaluate any broader threat patterns."
+          },
+          "interestingness": 0.9,
+          "significance": 0.95,
+          "image": {
+            "url": "static/img/2026-12-11/politics-milwaukee-mosque-shooting-leaves-two-dead-includ.jpg",
+            "alt": "Photograph of Exterior of a mosque in Milwaukee",
+            "credit": "Photo: Institute of Military Geography, Vienna / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1000,
+            "height": 729
+          }
+        },
+        {
+          "id": "politics-senate-passes-stopgap-funding-bill-averting-gove",
+          "section": "politics",
+          "headline": "Senate passes stopgap funding bill, averting government shutdown hours before deadline",
+          "beat_label": "Congress",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "NPR",
+            "The Hill",
+            "BBC",
+            "Fox News",
+            "CNN",
+            "CT Mirror",
+            "Brewers Association",
+            "Federal News Network",
+            "NBC News"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/high-school-prank-thats-plan-mcclintock-says-congress-rams-through-spending-bill",
+              "lean": 0.5,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "CNN",
+              "url": "https://www.cnn.com/2026/12/11/politics/iran-war-funding-shutdown-democrats-trump",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "CT Mirror",
+              "url": "https://ctmirror.org/2026/12/11/government-funding-bill-working-its-way-through-congress/"
+            },
+            {
+              "outlet": "Brewers Association",
+              "url": "https://www.brewersassociation.org/government-affairs-updates/congress-passes-funding-bill-hemp-restrictions-remain/"
+            },
+            {
+              "outlet": "Federal News Network",
+              "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
+            },
+            {
+              "outlet": "NBC News",
+              "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-senate-government-shutdown-congress-nvidia-live-updates-rcna614013",
+              "lean": -0.3,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The Senate voted 82-14 on Friday to pass a stopgap funding bill.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The House approved the stopgap funding bill 344-74 on Wednesday.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The bill extends most government funding at current levels through March 19, 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The bill now heads to President Trump's desk for signature.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The legislation provides full-year funding through the Sept. 30 end of the fiscal year for veterans affairs.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The legislation provides full-year funding through the Sept. 30 end of the fiscal year for military construction projects.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The legislation provides full-year funding through the Sept. 30 end of the fiscal year for the legislative branch.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Passage averted what would have been the third government shutdown of 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Passage averted what would have been the fourth government shutdown of the current Congress.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Senate Majority Leader John Thune's original proposal failed to advance after bipartisan negotiations broke down earlier in the week.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "Thune's original proposal was a broader package pairing funding with the annual defense policy bill, the farm bill, and an extension of FISA Section 702 surveillance authority.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The House passed a roughly 1,300-page farm bill on Friday by a 376-43 vote.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The farm bill sets agriculture and food-assistance policy through 2031.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The farm bill delays a new state SNAP cost-share requirement by two years.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The farm bill allows year-round sales of E15 gasoline blend.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The Senate had not yet scheduled a vote on the farm bill.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "A committee hearing was set for Monday to try to revive stalled defense, surveillance and college-sports bills.",
+                "status": "supported",
+                "source_ids": [
+                  "Facts"
+                ]
+              },
+              {
+                "text": "The stopgap passed Friday is narrower than what Senate GOP leadership initially wanted.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "Senate GOP leadership initially wanted a combined package addressing defense policy, agriculture programs and a key intelligence-surveillance authority.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "Those talks collapsed, forcing Congress to fall back on the House's simpler, shorter-term bill.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "Several significant pieces of legislation — the farm bill, defense authorization, FISA reauthorization, and college-sports rules — remain unresolved as unfinished business for the rest of this Congress.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "The new March 19 deadline sets up another funding cliff just as House and Senate control dynamics may shift.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "Democrats are referenced as expecting to take the majority in January.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysis"
+                ]
+              },
+              {
+                "text": "Across party lines, lawmakers and outside analysts described this as a recurring structural problem rather than a partisan dispute.",
+                "status": "supported",
+                "source_ids": [
+                  "Steelman"
+                ]
+              },
+              {
+                "text": "Must-pass funding deadlines are often the only leverage point to force action on unrelated priorities.",
+                "status": "supported",
+                "source_ids": [
+                  "Steelman"
+                ]
+              },
+              {
+                "text": "This produces repeated last-minute, stripped-down bills instead of full negotiated agreements.",
+                "status": "supported",
+                "source_ids": [
+                  "Steelman"
+                ]
+              },
+              {
+                "text": "With funding now set to lapse again on March 19, Congress faces another near-term deadline to negotiate longer-term appropriations.",
+                "status": "supported",
+                "source_ids": [
+                  "Implications"
+                ]
+              },
+              {
+                "text": "Unresolved items — the farm bill's Senate passage, defense policy, FISA Section 702 reauthorization, and college-sports legislation — remain pending business that could resurface as leverage points in the next funding fight.",
+                "status": "supported",
+                "source_ids": [
+                  "Implications"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "The Senate voted 82-14 on Friday to pass a stopgap funding bill, hours before the midnight deadline, after the House approved it 344-74 on Wednesday.",
+              "The bill extends most government funding at current levels through March 19, 2026, and now heads to President Trump's desk for signature.",
+              "The legislation also provides full-year funding, through the Sept. 30 end of the fiscal year, for veterans affairs, military construction projects and the legislative branch.",
+              "Passage averted what would have been the third government shutdown of 2026 and the fourth of the current Congress.",
+              "Senate Majority Leader John Thune's original proposal — a broader package pairing funding with the annual defense policy bill, the farm bill, and an extension of FISA Section 702 surveillance authority — failed to advance after bipartisan negotiations broke down earlier in the week.",
+              "Separately, the House passed a roughly 1,300-page farm bill on Friday by a 376-43 vote, setting agriculture and food-assistance policy through 2031, delaying a new state SNAP cost-share requirement by two years, and allowing year-round sales of E15 gasoline blend.",
+              "The Senate had not yet scheduled a vote on the farm bill, and a committee hearing was set for Monday to try to revive stalled defense, surveillance and college-sports bills."
+            ],
+            "analysis": "This episode fits a now-familiar pattern in Congress: rather than completing full-year appropriations bills on schedule each fall, lawmakers repeatedly rely on short-term continuing resolutions to keep agencies open while larger negotiations continue. The stopgap passed Friday is narrower than what Senate GOP leadership initially wanted — a combined package addressing defense policy, agriculture programs and a key intelligence-surveillance authority lapsed when those talks collapsed, forcing Congress to fall back on the House's simpler, shorter-term bill. That leaves several significant pieces of legislation — the farm bill, defense authorization, FISA reauthorization, and college-sports rules — unresolved as unfinished business for the rest of this Congress. The new March 19 deadline sets up another funding cliff just as House and Senate control dynamics may shift, since Democrats are referenced as expecting to take the majority in January.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Across party lines, lawmakers and outside analysts described this as a recurring structural problem rather than a partisan dispute: must-pass funding deadlines are often the only leverage point to force action on unrelated priorities, producing repeated last-minute, stripped-down bills instead of full negotiated agreements.",
+            "implications": "With funding now set to lapse again on March 19, Congress faces another near-term deadline to negotiate longer-term appropriations, while unresolved items — the farm bill's Senate passage, defense policy, FISA Section 702 reauthorization, and college-sports legislation — remain pending business that could resurface as leverage points in the next funding fight."
+          },
+          "interestingness": 0.8
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-russian-strike-on-bus-in-zaporizhzhia-kills-at-l",
+          "section": "world",
+          "headline": "Russian strike on bus in Zaporizhzhia kills 20; Kyiv car bomb kills general",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "At least 29 people were killed in Russian attacks across Ukraine on Friday, including a strike on a municipal bus in the southern city of Zaporizhzhia that left 20 dead and 11 injured, local officials said. Ukrainian President Volodymyr Zelensky condemned the bus attack as \"absolutely insane, savage.\" Earlier on Wednesday, five people were killed and seven injured in a separate Russian strike on a public minibus in the same city, according to Zaporizhzhia regional head Mykhailo Semikin, who called both attacks terror on civilians and announced a day of mourning for Saturday.",
+            "The number 18 municipal bus was crossing the Balkovyi bridge over the Dnipro river when it was hit. An eyewitness traveling in a car behind the bus told the BBC it was struck by a remote-controlled FPV drone. The witness said they were among the first at the scene and helped extinguish the fire before emergency services arrived. BBC Verify confirmed a video showing a crowd around the bus and bodies at the scene; an elderly woman is heard calling for help in Russian. Images of the earlier minibus strike showed the vehicle riddled with shrapnel holes.",
+            "In Kyiv, a car bombing killed four people, including three senior military officers: Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk, and Maj Viktor Romaniuk. Sirchenko had been awarded the title Hero of Ukraine and commanded the 11th Army Corps until earlier this year. The fourth victim was identified as former National Guard member Serhii Ohii. Ukrainian prosecutors classified the bombing as a \"terrorist act resulting in loss of life.\" The SBU state security service said the attack was part of a Russian policy of \"destabilising the socio-political situation in Ukraine\" and that it had thwarted 152 such attacks this year.",
+            "Zelensky said late Friday that the suspected organizer is a \"retired military service member who has no connection to this war and has numerous ties to Russia, as well as property in the temporarily occupied territory of Ukraine.\" He added that the individual had crossed into Poland and, according to operational information, was taken from Poland through Belarus. Witnesses initially assumed the explosion was part of a missile strike, though no air raid alert had sounded. The bombing is the deadliest incident involving senior military figures in Ukraine in years; the last Ukrainian general killed in hostilities was Maj Gen Serhiy Kulchytsky in 2014.",
+            "Separately, the US, Russia, and Ukraine floated the possibility of ceasefires over the Christmas and New Year period after phone calls with US President Donald Trump. Trump said on Truth Social that Russian President Vladimir Putin had agreed to a ceasefire from 31 December through 2 January and from 6 January through 8 January, the Orthodox Christmas period in Russia. Putin's senior adviser Yuri Ushakov said the Kremlin leader suggested the two ceasefires \"along the entire line of contact.\" Zelensky said Ukraine supported ceasefires \"proposed by the American president\" and that dates being discussed include 24–26 December, 31 December–2 January, and 6–8 January. The Orthodox Church of Ukraine changed its Christmas celebration to 25 December three years ago, though many Ukrainians continue to celebrate on 7 January or both."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "The Guardian",
+            "ABC News - Breaking News, Latest News and Videos",
+            "Reuters"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/International/4-killed-car-explosion-central-kyiv-ukraines-police/story?id=138842503"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/",
+              "lean": 0.0,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "At least 29 people were killed in Russian attacks across Ukraine on Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "local officials"
+                ]
+              },
+              {
+                "text": "A strike on a municipal bus in Zaporizhzhia left 20 dead and 11 injured.",
+                "status": "supported",
+                "source_ids": [
+                  "local officials"
+                ]
+              },
+              {
+                "text": "Ukrainian President Volodymyr Zelensky condemned the bus attack as 'absolutely insane, savage.'",
+                "status": "supported",
+                "source_ids": [
+                  "Zelensky"
+                ]
+              },
+              {
+                "text": "Earlier on Wednesday, five people were killed and seven injured in a separate Russian strike on a public minibus in the same city.",
+                "status": "supported",
+                "source_ids": [
+                  "Zaporizhzhia regional head Mykhailo Semikin"
+                ]
+              },
+              {
+                "text": "Mykhailo Semikin called both attacks terror on civilians and announced a day of mourning for Saturday.",
+                "status": "supported",
+                "source_ids": [
+                  "Mykhailo Semikin"
+                ]
+              },
+              {
+                "text": "The number 18 municipal bus was crossing the Balkovyi bridge over the Dnipro river when it was hit.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "An eyewitness traveling in a car behind the bus told the BBC it was struck by a remote-controlled FPV drone.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC",
+                  "eyewitness"
+                ]
+              },
+              {
+                "text": "The witness said they were among the first at the scene and helped extinguish the fire before emergency services arrived.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC",
+                  "eyewitness"
+                ]
+              },
+              {
+                "text": "BBC Verify confirmed a video showing a crowd around the bus and bodies at the scene; an elderly woman is heard calling for help in Russian.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC Verify"
+                ]
+              },
+              {
+                "text": "Images of the earlier minibus strike showed the vehicle riddled with shrapnel holes.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "In Kyiv, a car bombing killed four people, including three senior military officers: Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk, and Maj Viktor Romaniuk.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian officials"
+                ]
+              },
+              {
+                "text": "Sirchenko had been awarded the title Hero of Ukraine and commanded the 11th Army Corps until earlier this year.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian officials"
+                ]
+              },
+              {
+                "text": "The fourth victim was identified as former National Guard member Serhii Ohii.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian officials"
+                ]
+              },
+              {
+                "text": "Ukrainian prosecutors classified the bombing as a 'terrorist act resulting in loss of life.'",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian prosecutors"
+                ]
+              },
+              {
+                "text": "The SBU state security service said the attack was part of a Russian policy of 'destabilising the socio-political situation in Ukraine' and that it had thwarted 152 such attacks this year.",
+                "status": "supported",
+                "source_ids": [
+                  "SBU"
+                ]
+              },
+              {
+                "text": "Zelensky said late Friday that the suspected organizer is a 'retired military service member who has no connection to this war and has numerous ties to Russia, as well as property in the temporarily occupied territory of Ukraine.'",
+                "status": "supported",
+                "source_ids": [
+                  "Zelensky"
+                ]
+              },
+              {
+                "text": "Zelensky added that the individual had crossed into Poland and, according to operational information, was taken from Poland through Belarus.",
+                "status": "supported",
+                "source_ids": [
+                  "Zelensky"
+                ]
+              },
+              {
+                "text": "Witnesses initially assumed the explosion was part of a missile strike, though no air raid alert had sounded.",
+                "status": "supported",
+                "source_ids": [
+                  "witnesses"
+                ]
+              },
+              {
+                "text": "The bombing is the deadliest incident involving senior military figures in Ukraine in years; the last Ukrainian general killed in hostilities was Maj Gen Serhiy Kulchytsky in 2014.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The US, Russia, and Ukraine floated the possibility of ceasefires over the Christmas and New Year period after phone calls with US President Donald Trump.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Trump said on Truth Social that Russian President Vladimir Putin had agreed to a ceasefire from 31 December through 2 January and from 6 January through 8 January, the Orthodox Christmas period in Russia.",
+                "status": "supported",
+                "source_ids": [
+                  "Trump"
+                ]
+              },
+              {
+                "text": "Putin's senior adviser Yuri Ushakov said the Kremlin leader suggested the two ceasefires 'along the entire line of contact.'",
+                "status": "supported",
+                "source_ids": [
+                  "Yuri Ushakov"
+                ]
+              },
+              {
+                "text": "Zelensky said Ukraine supported ceasefires 'proposed by the American president' and that dates being discussed include 24–26 December, 31 December–2 January, and 6–8 January.",
+                "status": "supported",
+                "source_ids": [
+                  "Zelensky"
+                ]
+              },
+              {
+                "text": "The Orthodox Church of Ukraine changed its Christmas celebration to 25 December three years ago, though many Ukrainians continue to celebrate on 7 January or both.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.9,
+          "significance": 0.82,
+          "image": {
+            "url": "static/img/2026-12-11/world-russian-strike-on-bus-in-zaporizhzhia-kills-at-l.jpg",
+            "alt": "Photograph of Municipal bus in Zaporizhzhia, Ukraine",
+            "credit": "Photo: Sharon Hahn Darlin / Wikimedia Commons (CC BY 2.0)",
+            "license": "CC BY 2.0",
+            "width": 1000,
+            "height": 664
+          }
+        },
+        {
+          "id": "world-car-bomb-in-kyiv-kills-ukrainian-general-in-appa",
+          "section": "world",
+          "headline": "Car bomb in Kyiv kills Ukrainian general in apparent assassination",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk",
+          "body": [
+            "A car bomb in central Kyiv killed a Ukrainian general and three other people on Friday, in what Ukrainian authorities described as a terrorist attack orchestrated by Russia. The victims included Brigadier General Serhii Sirchenko, deputy commander of the North Operational Command, Lieutenant Colonel Bogdan Kalyniuk, and Major Viktor Romaniuk, according to military sources. A fourth victim was a former member of the Ukrainian National Guard. The explosion occurred on Velyka Zhytomyrska Street during a Russian missile attack on the capital.",
+            "The blast came after a particularly deadly 24 hours across Ukraine. Separate Russian air raids overnight killed at least five people and injured 18. In the southern city of Zaporizhzhia, two Russian attacks on Friday killed at least 25 people: a strike on a municipal bus killed 20 and wounded 16, while a separate attack on a minibus killed five, according to regional officials. President Volodymyr Zelensky called the bus attack \"absolutely insane\" and \"barbaric.\"",
+            "Ukraine’s prosecutor general’s office said it was classifying the car explosion as a \"terrorist attack,\" and the Security Service of Ukraine opened a criminal investigation, calling it part of Russia’s \"systematic policy to destabilize Ukraine.\" Zelensky later said that a suspect believed to have organized the bombing had already fled the country. The suspect, a retired military service member with ties to Russia and property in occupied Ukrainian territory, crossed into Poland and was then taken to Belarus, a Russian ally, Zelensky said on Telegram.",
+            "The assassination is one of the highest-profile targeted killings of the war. Car bombings have been used by both sides since the conflict began in 2022. In December, a Ukrainian officer was killed in a car bombing that Ukraine said was carried out by two Ukrainians recruited by Russia via Telegram. Russian officials have also been targeted: in October 2025, Ukraine claimed responsibility for killing a Russian officer with a car bomb inside Russia, and in April 2025, a Russian general was killed in a car explosion outside Moscow. Separately on Friday, President Donald Trump said Russian President Vladimir Putin had agreed to temporary holiday ceasefires, a proposal that Zelensky said he supported."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "CNN",
+            "NYT"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "CNN",
+              "url": "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "A car bomb in central Kyiv killed a Ukrainian general and three other people on Friday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ukrainian authorities described the attack as a terrorist attack orchestrated by Russia.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "According to military sources, the victims included Brigadier General Serhii Sirchenko, deputy commander of the North Operational Command.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "According to military sources, the victims included Lieutenant Colonel Bogdan Kalyniuk.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "According to military sources, the victims included Major Viktor Romaniuk.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "According to military sources, a fourth victim was a former member of the Ukrainian National Guard.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The explosion occurred on Velyka Zhytomyrska Street.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The explosion occurred during a Russian missile attack on the capital.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Separate Russian air raids overnight killed at least five people and injured 18.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In Zaporizhzhia, two Russian attacks on Friday killed at least 25 people.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "A strike on a municipal bus killed 20 and wounded 16, according to regional officials.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "A separate attack on a minibus killed five, according to regional officials.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "President Volodymyr Zelensky called the bus attack 'absolutely insane' and 'barbaric.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ukraine's prosecutor general's office said it was classifying the car explosion as a 'terrorist attack.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Security Service of Ukraine opened a criminal investigation.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Security Service of Ukraine called the attack part of Russia's 'systematic policy to destabilize Ukraine.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Zelensky later said that a suspect believed to have organized the bombing had already fled the country.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Zelensky said the suspect is a retired military service member with ties to Russia and property in occupied Ukrainian territory.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Zelensky said the suspect crossed into Poland and was then taken to Belarus, a Russian ally.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Zelensky said this on Telegram.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The assassination is one of the highest-profile targeted killings of the war.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Car bombings have been used by both sides since the conflict began in 2022.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In December, a Ukrainian officer was killed in a car bombing.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ukraine said that car bombing was carried out by two Ukrainians recruited by Russia via Telegram.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In October 2025, Ukraine claimed responsibility for killing a Russian officer with a car bomb inside Russia.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In April 2025, a Russian general was killed in a car explosion outside Moscow.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "On Friday, President Donald Trump said Russian President Vladimir Putin had agreed to temporary holiday ceasefires.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Zelensky said he supported that proposal.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "interestingness": 0.85
+        },
+        {
+          "id": "world-gunman-kills-one-in-targeted-attack-on-milwaukee",
+          "section": "world",
+          "headline": "Gunman kills one in targeted attack on Milwaukee mosque",
+          "beat_label": "Domestic Terrorism",
+          "byline": "International & World desk",
+          "body": [
+            "A 19-year-old gunman killed one person and wounded another at the Islamic Dawah Center in Milwaukee, Wisconsin, on Friday in what police described as a targeted attack on the Muslim community. The assailant, identified by law enforcement as Kaiden Fitterer, was shot by an armed bystander. He later died at a hospital, according to Milwaukee Police Chief Jeffrey Norman.",
+            "The shooter arrived by car and immediately opened fire, wounding the first victim and fatally shooting the second, who was pronounced dead at the scene. An armed individual then engaged the suspect, shooting him and ending the threat. Norman called the bystander's actions heroic, saying he prevented multiple casualties. Police recovered firearms, ammunition, and ballistic armor bearing a swastika emblem belonging to the suspect. The shooter also wore a body camera, whose feed showed him parking, exiting the vehicle, and firing a military-style rifle while advancing toward the mosque entrance, according to Reuters, which verified the video.",
+            "The attack occurred during Friday prayers, according to the Associated Press. The weekly gathering typically draws more than 200 people for a sermon and congregational prayer, according to Ahmed Quereshi, a board member of the Islamic Society of Milwaukee. An eyewitness told Al Jazeera that rapid gunfire interrupted his prayers and forced worshippers to crawl for cover. Outside, he saw the gunman wearing military-style body armor and a Kevlar helmet. Police chief Norman said the assailant immediately began shooting after exiting his vehicle.",
+            "President Donald Trump was briefed on the shooting, a White House official told Al Jazeera. U.S. Representative Gwen Moore, whose district includes Milwaukee, said in a post on X that her office had been made aware of the attack and that she was praying for the victims and community. Multiple cities and counties across the U.S. announced stepped-up security measures for Muslim communities in response. New York City Mayor Zohran Mamdani said police patrols would be increased around mosques and other locations, noting that the shooting followed suspected arson attacks at two mosques in Texas and threats against mosques nationwide. Los Angeles Mayor Karen Bass directed police to deploy more patrols around mosques, and Virginia's Fairfax County police said they were closely monitoring the situation. Dearborn, Michigan, Mayor Abdullah Hammoud said the city's police department remained on heightened alert.",
+            "Michigan senator-elect Abdul El-Sayed, the first Muslim elected to the U.S. Senate, issued a statement saying he and his wife were sickened by the attack. 'As we await a full investigation, it appears that the terrorist had been radicalized by online extremism and anti-Muslim hate speech,' he said. 'It reminds us that unchecked hatred can radicalize people to violence.' The incident comes as advocacy groups have warned of a surge in threats against mosques. On Wednesday, the Council on American-Islamic Relations (CAIR) said mosques and Islamic institutions in at least 14 states had received identical bomb threats. It was not immediately clear if the Islamic Dawah Center was among those that received a threat. Last week, two mosques in southern Texas were set ablaze in arson attacks, which federal and state authorities were still investigating."
+          ],
+          "contested": false,
+          "covered_by": [
+            "Al Jazeera"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "A 19-year-old gunman killed one person at the Islamic Dawah Center in Milwaukee, Wisconsin, on Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The same gunman wounded another person at the Islamic Dawah Center on Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Police described the attack as a targeted attack on the Muslim community.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Law enforcement identified the assailant as Kaiden Fitterer.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The assailant was shot by an armed bystander.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "He later died at a hospital, according to Milwaukee Police Chief Jeffrey Norman.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The shooter arrived by car and immediately opened fire.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The shooter wounded the first victim and fatally shot the second victim, who was pronounced dead at the scene.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "An armed individual engaged the suspect, shooting him and ending the threat.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Norman called the bystander's actions heroic, saying he prevented multiple casualties.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Police recovered firearms, ammunition, and ballistic armor bearing a swastika emblem belonging to the suspect.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The shooter wore a body camera.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The body camera feed showed him parking, exiting the vehicle, and firing a military-style rifle while advancing toward the mosque entrance, according to Reuters.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Reuters verified the video.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The attack occurred during Friday prayers, according to the Associated Press.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The weekly gathering typically draws more than 200 people for a sermon and congregational prayer, according to Ahmed Quereshi, a board member of the Islamic Society of Milwaukee.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "An eyewitness told Al Jazeera that rapid gunfire interrupted his prayers and forced worshippers to crawl for cover.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The eyewitness saw the gunman wearing military-style body armor and a Kevlar helmet.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Police chief Norman said the assailant immediately began shooting after exiting his vehicle.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "President Donald Trump was briefed on the shooting, a White House official told Al Jazeera.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "U.S. Representative Gwen Moore said in a post on X that her office had been made aware of the attack and that she was praying for the victims and community.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Multiple cities and counties across the U.S. announced stepped-up security measures for Muslim communities in response.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "New York City Mayor Zohran Mamdani said police patrols would be increased around mosques and other locations.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Mamdani noted that the shooting followed suspected arson attacks at two mosques in Texas and threats against mosques nationwide.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Los Angeles Mayor Karen Bass directed police to deploy more patrols around mosques.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Virginia's Fairfax County police said they were closely monitoring the situation.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Dearborn, Michigan, Mayor Abdullah Hammoud said the city's police department remained on heightened alert.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Michigan senator-elect Abdul El-Sayed issued a statement saying he and his wife were sickened by the attack.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Abdul El-Sayed stated that the terrorist had been radicalized by online extremism and anti-Muslim hate speech.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Abdul El-Sayed stated that unchecked hatred can radicalize people to violence.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Advocacy groups have warned of a surge in threats against mosques.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "On Wednesday, the Council on American-Islamic Relations (CAIR) said mosques and Islamic institutions in at least 14 states had received identical bomb threats.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "It was not immediately clear if the Islamic Dawah Center was among those that received a threat.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Last week, two mosques in southern Texas were set ablaze in arson attacks, which federal and state authorities were still investigating.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [
+        {
+          "id": "markets-federal-reserve-officials-signal-rate-concerns-a",
+          "section": "markets",
+          "headline": "Fed officials signal inflation concerns and flag more rate hikes as central bank restarts reserve management purchases",
+          "beat_label": "Central Banks",
+          "byline": "Financial & Markets desk · anchored on Reuters",
+          "body": [
+            "Federal Reserve officials signaled deepening concern about inflation and indicated further interest rate increases are likely, while the central bank also restarted reserve management purchases for the first time since August. The Federal Open Market Committee voted unanimously this week to raise its key interest rate by a quarter percentage point to a target range of 4%-4.25%, the second such increase since September. Chicago Federal Reserve President Austan Goolsbee, who will become a voting member in 2027, said Friday he is worried that inflation is \"getting worse\" in critical areas, and Fed Governor Christopher Waller, a permanent voter, advocated for continued vigilance and more rate hikes.",
+            "\"At best inflation progress has stalled out,\" Goolsbee said at the Chicago Fed's 40th Annual Economic Outlook Symposium. \"In multiple measures, it's getting worse, and it's getting worse in borderline disturbing areas like services, like things which don't tend to go away quickly.\" Waller, who had pushed for a half-point hike before the meeting, said he was satisfied with the quarter-point move after the committee signaled that rates likely need to rise two to three more times in 2027. \"There was a general statement that we felt like rates had to be hiked two to three more times in 2027. That was a very hawkish signal, and for me, that was what I needed to see,\" Waller said in Miami. He added that market pricing for a January hike rose to about 75% from 70% before the meeting, and that \"25 [basis points] in December, 25 in January, it's the same as 50 in December.\"",
+            "Eight of 18 FOMC meeting participants pointed to the possibility of a third rate increase next year, and markets are pricing in a 73.5% probability of a move at the Jan. 26-27 meeting, according to CME Group's FedWatch gauge. Goolsbee specifically cited services inflation and items tied to the artificial intelligence buildout as worrying areas. Inflation for electronics is running at 15% after being -4% a year ago, and the consumer price index for November showed costs for computer software and accessories surged 25.4% over the past 12 months. \"Consumer electronics is adding more to core inflation right now than the oil price shock did at its peak,\" Goolsbee said, expressing concern that supply-shock inflation is transforming into demand-driven inflation.",
+            "The Fed's rate decision and hawkish signals rattled markets. The Dow Jones Industrial Average plunged more than 1,400 points Thursday as AI funding fears gripped Wall Street. Nvidia fell nearly 5%, while Microsoft and Amazon each dropped about 3%. Nvidia warned that its data center partners are struggling to secure financing, land and power, and Nvidia-backed Nscale paused construction on a West Virginia data center as it seeks financing. Morgan Stanley and Barclays now expect at least two more rate hikes next year. Separately, the Federal Reserve started reserve management buying for the first time since August, according to Bloomberg.",
+            "The rate vote also came with political intrigue. Natalie Harp, an aide to President Donald Trump, emailed Waller and other governors demanding lower rates, to no avail. \"I read it and deleted it,\" Waller said. In a separate development, Federal Reserve Chair Kevin Warsh warned that bad actors could exploit advanced artificial intelligence to disrupt the U.S. financial system, as AI-driven cyberattacks hit unemployment portals in at least 17 states and forced at least seven offline.",
+            "The combination of rate increases, reserve management purchases, and warnings about AI risks underscores the central bank's multifaceted approach to maintaining price stability and financial system resilience. With inflation showing signs of broadening into services and AI-related sectors, and with markets pricing in further tightening, the Fed's policy path appears set for continued hawkishness in the coming months."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.05,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 1,
+              "center": 5,
+              "conservative": 1
+            }
+          },
+          "covered_by": [
+            "CNBC",
+            "Washington Post",
+            "Bloomberg",
+            "MarketWatch",
+            "Fox News",
+            "Reuters",
+            "Atlantic Council"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+            },
+            {
+              "outlet": "Washington Post",
+              "url": "https://www.washingtonpost.com/business/2026/12/11/fed-governor-lisa-cook-fears-firing-hearing-is-setup-prosecution/",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "MarketWatch",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding/card/federal-reserve-officials-opinions-in-focus-C74sra6w2fP06IcaDc6k"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10",
+              "lean": 0.5,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Atlantic Council",
+              "url": "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Federal Reserve officials signaled deepening concern about inflation.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Federal Reserve officials indicated further interest rate increases are likely.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "The central bank restarted reserve management purchases for the first time since August.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "The Federal Open Market Committee voted unanimously this week to raise its key interest rate by a quarter percentage point to a target range of 4%-4.25%.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "The rate increase was the second such increase since September.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Chicago Federal Reserve President Austan Goolsbee will become a voting member in 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Austan Goolsbee said Friday he is worried that inflation is 'getting worse' in critical areas.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Fed Governor Christopher Waller is a permanent voter.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Christopher Waller advocated for continued vigilance and more rate hikes.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Goolsbee said 'At best inflation progress has stalled out.'",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Goolsbee said 'In multiple measures, it's getting worse, and it's getting worse in borderline disturbing areas like services, like things which don't tend to go away quickly.'",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Waller had pushed for a half-point hike before the meeting.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Waller said he was satisfied with the quarter-point move after the committee signaled that rates likely need to rise two to three more times in 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Waller said 'There was a general statement that we felt like rates had to be hiked two to three more times in 2027.'",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Waller said 'That was a very hawkish signal, and for me, that was what I needed to see.'",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Waller said market pricing for a January hike rose to about 75% from 70% before the meeting.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Waller said '25 [basis points] in December, 25 in January, it's the same as 50 in December.'",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Eight of 18 FOMC meeting participants pointed to the possibility of a third rate increase next year.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Markets are pricing in a 73.5% probability of a move at the Jan. 26-27 meeting, according to CME Group's FedWatch gauge.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg",
+                  "CME Group"
+                ]
+              },
+              {
+                "text": "Goolsbee specifically cited services inflation and items tied to the artificial intelligence buildout as worrying areas.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Inflation for electronics is running at 15% after being -4% a year ago.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "The consumer price index for November showed costs for computer software and accessories surged 25.4% over the past 12 months.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Goolsbee said 'Consumer electronics is adding more to core inflation right now than the oil price shock did at its peak.'",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Goolsbee expressed concern that supply-shock inflation is transforming into demand-driven inflation.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "The Dow Jones Industrial Average plunged more than 1,400 points Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Nvidia fell nearly 5%.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Microsoft and Amazon each dropped about 3%.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Nvidia warned that its data center partners are struggling to secure financing, land and power.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Nvidia-backed Nscale paused construction on a West Virginia data center as it seeks financing.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Morgan Stanley and Barclays now expect at least two more rate hikes next year.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "The Federal Reserve started reserve management buying for the first time since August.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Natalie Harp, an aide to President Donald Trump, emailed Waller and other governors demanding lower rates.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Waller said 'I read it and deleted it' regarding the email from Natalie Harp.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "Federal Reserve Chair Kevin Warsh warned that bad actors could exploit advanced artificial intelligence to disrupt the U.S. financial system.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "AI-driven cyberattacks hit unemployment portals in at least 17 states.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "AI-driven cyberattacks forced at least seven unemployment portals offline.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.85,
+          "significance": 0.7,
+          "image": {
+            "url": "static/img/2026-10-24/markets-federal-reserve-set-to-meet-wednesday-expected-t.jpg",
+            "alt": "Photograph of Federal Reserve building in Washington DC",
+            "credit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+            "license": "CC BY 4.0",
+            "width": 1000,
+            "height": 620
+          }
+        },
+        {
+          "id": "markets-nvidia-selloff-deepens-as-valuation-hits-multi-y",
+          "section": "markets",
+          "headline": "Nvidia scandal deepens as CEO testifies, raising fears of economic fallout",
+          "beat_label": "Tech",
+          "byline": "Financial & Markets desk",
+          "body": [
+            "Jensen Huang, the CEO of Nvidia, testified before Congress for the third time in two weeks on Thursday, this time in a closed-door hearing on Capitol Hill. The hearing is part of a widening scandal involving Huang's extramarital affair with an alleged Chinese spy and potential smuggling of advanced Nvidia chips to China. The turmoil has rattled financial markets, as Nvidia's central role in the artificial intelligence industry makes its stability critical to the broader economy.",
+            "During the hearing, Huang repeatedly said he could not recall details, answering 'I don't know' or 'I don't recall' 260 times, according to sources. His testimony contradicted that of Nvidia's general counsel, Tim Teter, who said Huang was more aware of geopolitical issues than he let on. Senator Elizabeth Warren has accused Huang of lying to Congress, calling it a felony. Nvidia has disclosed that Huang forfeited $189 million in unvested stock awards and cut his salary to $1. The company faces multiple state and federal investigations, as well as shareholder lawsuits, related to the scandal and export-control compliance.",
+            "The scandal has exposed Nvidia's deep entanglement with the Trump administration and its outsized influence on the tech industry. Nvidia, which grew to be the world's first $5 trillion company, has invested in at least 293 other companies, including SpaceX and Intel, with a portfolio worth over $110 billion. Its chips are essential to major cloud providers, AI developers, and even Tesla cars. The company has also committed $25 million to the White House ballroom project. Critics warn that Nvidia's practice of financing its own customers creates a circular dependency that could lead to a financial crash if the company falters.",
+            "The stakes extend beyond Nvidia. Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee on December 17 amid allegations that he failed to police Nvidia's chip sales to China. Lutnick could become a fall guy for the Trump administration, which has close ties to Huang. Political scientist David Karpf of George Washington University warned that the wrong development in the scandal could trigger a chain reaction that 'potentially shatters the US economy.' The scandal has also revived calls for regulation of the AI industry, including protections for children and rules governing data center construction.",
+            "The full impact of the scandal may take months or years to unfold. Huang has promised to overhaul Nvidia's overseas chip business, including renting access to chips abroad rather than selling them outright. But with investigations expanding and political pressure mounting, the company's future—and the stability of the AI industry it underpins—remains uncertain."
+          ],
+          "contested": false,
+          "covered_by": [
+            "Vox",
+            "Yahoo Finance",
+            "Barron's",
+            "24/7 Wall St."
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Vox",
+              "url": "https://www.vox.com/technology/514184/nvidia-jensen-huang-ai-stock-market-crash"
+            },
+            {
+              "outlet": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html"
+            },
+            {
+              "outlet": "Barron's",
+              "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-e3569b50"
+            },
+            {
+              "outlet": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Jensen Huang is the CEO of Nvidia.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Jensen Huang testified before Congress for the third time in two weeks on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "This testimony was in a closed-door hearing on Capitol Hill.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The hearing is part of a widening scandal.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The scandal involves Huang's extramarital affair with an alleged Chinese spy.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The scandal involves potential smuggling of advanced Nvidia chips to China.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The turmoil has rattled financial markets.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Nvidia's central role in the artificial intelligence industry makes its stability critical to the broader economy.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "During the hearing, Huang answered 'I don't know' or 'I don't recall' 260 times.",
+                "status": "supported",
+                "source_ids": [
+                  "sources"
+                ]
+              },
+              {
+                "text": "Huang's testimony contradicted that of Nvidia's general counsel, Tim Teter.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Tim Teter said Huang was more aware of geopolitical issues than he let on.",
+                "status": "supported",
+                "source_ids": [
+                  "Tim Teter"
+                ]
+              },
+              {
+                "text": "Senator Elizabeth Warren has accused Huang of lying to Congress.",
+                "status": "supported",
+                "source_ids": [
+                  "Elizabeth Warren"
+                ]
+              },
+              {
+                "text": "Senator Elizabeth Warren called Huang's lying a felony.",
+                "status": "supported",
+                "source_ids": [
+                  "Elizabeth Warren"
+                ]
+              },
+              {
+                "text": "Nvidia has disclosed that Huang forfeited $189 million in unvested stock awards.",
+                "status": "supported",
+                "source_ids": [
+                  "Nvidia"
+                ]
+              },
+              {
+                "text": "Nvidia has disclosed that Huang cut his salary to $1.",
+                "status": "supported",
+                "source_ids": [
+                  "Nvidia"
+                ]
+              },
+              {
+                "text": "The company faces multiple state and federal investigations related to the scandal and export-control compliance.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The company faces shareholder lawsuits related to the scandal and export-control compliance.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The scandal has exposed Nvidia's deep entanglement with the Trump administration.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The scandal has exposed Nvidia's outsized influence on the tech industry.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Nvidia grew to be the world's first $5 trillion company.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Nvidia has invested in at least 293 other companies.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Those companies include SpaceX and Intel.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Nvidia's portfolio is worth over $110 billion.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Nvidia's chips are essential to major cloud providers, AI developers, and even Tesla cars.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The company has committed $25 million to the White House ballroom project.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Critics warn that Nvidia's practice of financing its own customers creates a circular dependency.",
+                "status": "supported",
+                "source_ids": [
+                  "Critics"
+                ]
+              },
+              {
+                "text": "Critics warn that this circular dependency could lead to a financial crash if the company falters.",
+                "status": "supported",
+                "source_ids": [
+                  "Critics"
+                ]
+              },
+              {
+                "text": "Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee on December 17.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "There are allegations that Lutnick failed to police Nvidia's chip sales to China.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Lutnick could become a fall guy for the Trump administration.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Trump administration has close ties to Huang.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Political scientist David Karpf of George Washington University warned that the wrong development in the scandal could trigger a chain reaction.",
+                "status": "supported",
+                "source_ids": [
+                  "David Karpf"
+                ]
+              },
+              {
+                "text": "That chain reaction could potentially shatter the US economy.",
+                "status": "supported",
+                "source_ids": [
+                  "David Karpf"
+                ]
+              },
+              {
+                "text": "The scandal has revived calls for regulation of the AI industry.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Those calls include protections for children.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Those calls include rules governing data center construction.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The full impact of the scandal may take months or years to unfold.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Huang has promised to overhaul Nvidia's overseas chip business.",
+                "status": "supported",
+                "source_ids": [
+                  "Huang"
+                ]
+              },
+              {
+                "text": "The overhaul includes renting access to chips abroad rather than selling them outright.",
+                "status": "supported",
+                "source_ids": [
+                  "Huang"
+                ]
+              },
+              {
+                "text": "Investigations are expanding.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Political pressure is mounting.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The company's future remains uncertain.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The stability of the AI industry that Nvidia underpins remains uncertain.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8
+        },
+        {
+          "id": "markets-wall-street-rebounds-after-turbulent-week-as-tec",
+          "section": "markets",
+          "headline": "Wall Street rebounds after turbulent week as tech selling pauses and oil drops",
+          "beat_label": "Markets",
+          "byline": "Financial & Markets desk · anchored on Reuters",
+          "body": [
+            "U.S. stocks finished mixed Friday, with a sharp rebound in semiconductor stocks and a steep drop in oil prices helping to dull some of the prior session's heavy losses, though major indexes still posted their worst week since November. The Dow Jones Industrial Average edged down 0.3%, while the S&P 500 gained 0.3% and the tech-heavy Nasdaq Composite rose 1.1%, aided by a 4.2% rebound in chip stocks. For the week, the Dow fell 3.5%, the S&P 500 shed 3.2%, and the Nasdaq lost 2.5%.",
+            "Oil prices tumbled to their lowest level in four months, providing a tailwind for airline and transport stocks. Brent crude futures dropped nearly 6% to around $83 per barrel, while West Texas Intermediate fell nearly 6% to $77. The decline came as the House voted to curb the Iran war and after Benjamin Netanyahu was ousted as Israel's prime minister, along with broader optimism about rising global oil supply next year. Airline shares surged: Delta Air Lines gained 8%, United Airlines 11%, and American Airlines 10%, while smaller carriers such as JetBlue and Frontier each rose more than 15%.",
+            "The relief rally followed Thursday's rout, which pushed the S&P 500 within a whisker of correction territory after investors grappled with a hawkish Federal Reserve, sticky inflation, and renewed concerns about the artificial-intelligence build-out. Fed Chairman Kevin Warsh said Wednesday that 'inflation is a problem not confined to our shores, so a synchronous tightening is to be expected.' Fed Governor Christopher Waller said Friday that the central bank's signal of two to three additional rate increases next year effectively achieved the same tightening impact as a half-point move, and that market pricing for a January hike has risen to about 75%. Chicago Fed President Austan Goolsbee warned that the central bank may need to hike more aggressively if inflation worsens, calling progress on inflation 'borderline disturbing' in services and noting that consumer electronics prices, which typically fall, have surged 15% annually.",
+            "AI-related jitters persisted after Texas delayed data-center developments and Nvidia continued to face scrutiny over CEO Jensen Huang and chip exports. Nvidia shares rose Friday but have nearly halved from their October record. The stock slipped below its Nov. 20 low earlier in the session and was on track for its first weekly close below its 200-week moving average since October 2022. Elsewhere, eight of the 10 largest U.S. banks have fallen into bear-market territory, with Bank of America down 30%, Goldman Sachs 31%, and Morgan Stanley 30%. The KBW Nasdaq Bank Index hit a nine-month low.",
+            "Principal Financial Group shares slid 8.8% Thursday as the retirement-plan provider remained in its ninth day of a system outage following a cybersecurity incident. The company said customers' savings remain secure and invested but has not provided a timeline for full restoration. American Express and McCormick disclosed they had restricted employees' ability to withdraw money or change investments in their retirement accounts. In corporate news, Nissan announced a $1.4 billion investment across two U.S. plants to build hybrids and new SUVs and trucks, expected to create about 1,500 jobs through 2030. Nissan Americas chairman Jérémie Meunier said the investment will 'fuel our momentum' as the automaker's U.S. sales have grown for 21 consecutive months.",
+            "Looking ahead, market participants remain focused on the Fed's policy path and the trajectory of inflation. Housing economists expect mortgage rates to stay near current levels through much of 2027, with Zillow seeing rates above 7% until at least September and the Mortgage Bankers Association not expecting them to fall below 7% at all next year."
+          ],
+          "contested": false,
+          "covered_by": [
+            "Yahoo Finance",
+            "CNN",
+            "Reuters",
+            "Eurasia Business News",
+            "Nasdaq",
+            "WSJ",
+            "Investor's Business Daily"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            },
+            {
+              "outlet": "CNN",
+              "url": "https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Eurasia Business News",
+              "url": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/"
+            },
+            {
+              "outlet": "Nasdaq",
+              "url": "https://www.nasdaq.com/articles/stock-market-today-dec-11-broadcom-jumps-nearly-9-nasdaq-bounces-dow-slips"
+            },
+            {
+              "outlet": "WSJ",
+              "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b",
+              "lean": 0.2,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Investor's Business Daily",
+              "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "U.S. stocks finished mixed Friday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "There was a sharp rebound in semiconductor stocks.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "There was a steep drop in oil prices.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "These helped dull some of the prior session's heavy losses.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Major indexes still posted their worst week since November.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Dow Jones Industrial Average edged down 0.3%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The S&P 500 gained 0.3%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The tech-heavy Nasdaq Composite rose 1.1%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The rebound in chip stocks was 4.2%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "For the week, the Dow fell 3.5%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "For the week, the S&P 500 shed 3.2%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "For the week, the Nasdaq lost 2.5%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Oil prices tumbled to their lowest level in four months.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "This provided a tailwind for airline and transport stocks.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Brent crude futures dropped nearly 6% to around $83 per barrel.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "West Texas Intermediate fell nearly 6% to $77.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The decline came as the House voted to curb the Iran war.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The decline came after Benjamin Netanyahu was ousted as Israel's prime minister.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The decline came along with broader optimism about rising global oil supply next year.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Airline shares surged.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Delta Air Lines gained 8%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "United Airlines gained 11%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "American Airlines gained 10%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "JetBlue rose more than 15%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Frontier rose more than 15%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The relief rally followed Thursday's rout.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Thursday's rout pushed the S&P 500 within a whisker of correction territory.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "This happened after investors grappled with a hawkish Fed, sticky inflation, and renewed concerns about the artificial-intelligence build-out.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Fed Chairman Kevin Warsh said Wednesday that 'inflation is a problem not confined to our shores, so a synchronous tightening is to be expected.'",
+                "status": "supported",
+                "source_ids": [
+                  "Fed Chairman Kevin Warsh"
+                ]
+              },
+              {
+                "text": "Fed Governor Christopher Waller said Friday that the central bank's signal of two to three additional rate increases next year effectively achieved the same tightening impact as a half-point move.",
+                "status": "supported",
+                "source_ids": [
+                  "Fed Governor Christopher Waller"
+                ]
+              },
+              {
+                "text": "Waller said that market pricing for a January hike has risen to about 75%.",
+                "status": "supported",
+                "source_ids": [
+                  "Fed Governor Christopher Waller"
+                ]
+              },
+              {
+                "text": "Chicago Fed President Austan Goolsbee warned that the central bank may need to hike more aggressively if inflation worsens.",
+                "status": "supported",
+                "source_ids": [
+                  "Chicago Fed President Austan Goolsbee"
+                ]
+              },
+              {
+                "text": "Goolsbee called progress on inflation 'borderline disturbing' in services.",
+                "status": "supported",
+                "source_ids": [
+                  "Chicago Fed President Austan Goolsbee"
+                ]
+              },
+              {
+                "text": "Goolsbee noted that consumer electronics prices, which typically fall, have surged 15% annually.",
+                "status": "supported",
+                "source_ids": [
+                  "Chicago Fed President Austan Goolsbee"
+                ]
+              },
+              {
+                "text": "AI-related jitters persisted after Texas delayed data-center developments.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia continued to face scrutiny over CEO Jensen Huang and chip exports.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia shares rose Friday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia shares have nearly halved from their October record.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The stock slipped below its Nov. 20 low earlier in the session.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The stock was on track for its first weekly close below its 200-week moving average since October 2022.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Eight of the 10 largest U.S. banks have fallen into bear-market territory.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Bank of America is down 30%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Goldman Sachs is down 31%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Morgan Stanley is down 30%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The KBW Nasdaq Bank Index hit a nine-month low.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Principal Financial Group shares slid 8.8% Thursday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The retirement-plan provider remained in its ninth day of a system outage following a cybersecurity incident.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The company said customers' savings remain secure and invested.",
+                "status": "supported",
+                "source_ids": [
+                  "Principal Financial Group"
+                ]
+              },
+              {
+                "text": "The company has not provided a timeline for full restoration.",
+                "status": "supported",
+                "source_ids": [
+                  "Principal Financial Group"
+                ]
+              },
+              {
+                "text": "American Express and McCormick disclosed they had restricted employees' ability to withdraw money or change investments in their retirement accounts.",
+                "status": "supported",
+                "source_ids": [
+                  "American Express",
+                  "McCormick"
+                ]
+              },
+              {
+                "text": "Nissan announced a $1.4 billion investment across two U.S. plants to build hybrids and new SUVs and trucks.",
+                "status": "supported",
+                "source_ids": [
+                  "Nissan"
+                ]
+              },
+              {
+                "text": "The investment is expected to create about 1,500 jobs through 2030.",
+                "status": "supported",
+                "source_ids": [
+                  "Nissan"
+                ]
+              },
+              {
+                "text": "Nissan Americas chairman Jérémie Meunier said the investment will 'fuel our momentum'.",
+                "status": "supported",
+                "source_ids": [
+                  "Jérémie Meunier"
+                ]
+              },
+              {
+                "text": "Meunier said the automaker's U.S. sales have grown for 21 consecutive months.",
+                "status": "supported",
+                "source_ids": [
+                  "Jérémie Meunier"
+                ]
+              },
+              {
+                "text": "Market participants remain focused on the Fed's policy path and the trajectory of inflation.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Housing economists expect mortgage rates to stay near current levels through much of 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "Housing economists"
+                ]
+              },
+              {
+                "text": "Zillow sees rates above 7% until at least September.",
+                "status": "supported",
+                "source_ids": [
+                  "Zillow"
+                ]
+              },
+              {
+                "text": "The Mortgage Bankers Association does not expect them to fall below 7% at all next year.",
+                "status": "supported",
+                "source_ids": [
+                  "Mortgage Bankers Association"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.75
+        },
+        {
+          "id": "markets-u-s-consumer-prices-dip-in-november-annual-rate-",
+          "section": "markets",
+          "headline": "U.S. consumer prices fall 0.1% in November, annual inflation at 3.7%",
+          "beat_label": "Economy",
+          "byline": "Financial & Markets desk",
+          "body": [
+            "U.S. consumer prices edged lower in November, with the headline consumer price index (CPI) declining 0.1% from the previous month, the Bureau of Labor Statistics reported Thursday. The annual inflation rate stood at 3.7%, matching the Dow Jones consensus estimate. Excluding volatile food and energy, core CPI rose 0.2% month over month, bringing the 12-month rate to 2.9%, also in line with forecasts.",
+            "The decline in November's headline CPI was driven largely by falling energy costs, which dropped 4.6% overall, including an 8.6% slide in gasoline prices. Food prices, however, continued to climb, rising 0.5% for the month, with tomatoes surging 11.5% (up 24% from a year earlier). Shelter costs increased 0.4%, keeping the annual shelter inflation rate at 3.7%. New vehicle prices rose 0.2%, while used cars and trucks fell 1.6%.",
+            "The inflation data came one day after the Federal Reserve approved a quarter-percentage-point increase in its benchmark interest rate, citing the need to bring inflation back to its 2% target. Officials voted unanimously for the hike and indicated they expect at least two more rate increases in 2027, even as they anticipate inflation will continue to drift lower. Markets were pricing in roughly an 80% chance of another rate hike in January, according to CME's FedWatch gauge.",
+            "Stocks tumbled following the release, and Treasury yields were mixed. \"Inflation may have come in as expected, but there is little reason for the Fed to feel comfortable,\" said George Brown, senior economist at Schroders. \"While the White House may be calling for rate cuts, the economy is crying out for hikes.\"",
+            "The report showed mixed signals on underlying price pressures. Household furnishings and operations, a sector sensitive to tariffs, rose 0.7%. Prices for toys, which had been rising, fell 0.4% in November but remained 8.7% higher than a year ago. In AI-sensitive sectors, information technology commodity prices dipped 0.1%, while computer software and accessories edged up 0.1% but posted a 12-month surge of 25.4%.",
+            "Although the Fed primarily uses the personal consumption expenditures (PCE) price index for its inflation forecasting, the CPI is part of the central bank's dashboard for evaluating conditions. The BLS did not release annual figures for October due to a government shutdown a year earlier that limited data collection. Falling energy prices, strong productivity growth, and declining labor costs have provided some easing, but strong consumer buying and costs tied to the artificial intelligence buildout have raised concerns about underlying inflationary pressure."
+          ],
+          "contested": false,
+          "covered_by": [
+            "CNBC"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "U.S. consumer prices edged lower in November, with the headline consumer price index (CPI) declining 0.1% from the previous month.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "The Bureau of Labor Statistics reported the CPI data on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "The annual inflation rate stood at 3.7% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "The annual inflation rate of 3.7% matched the Dow Jones consensus estimate.",
+                "status": "supported",
+                "source_ids": [
+                  "Dow Jones"
+                ]
+              },
+              {
+                "text": "Excluding volatile food and energy, core CPI rose 0.2% month over month in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "The 12-month core CPI rate was 2.9% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "The 12-month core CPI rate of 2.9% was in line with forecasts.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The decline in November's headline CPI was driven largely by falling energy costs.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Energy costs dropped 4.6% overall in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Gasoline prices slid 8.6% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Food prices rose 0.5% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Tomato prices surged 11.5% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Tomato prices were up 24% from a year earlier in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Shelter costs increased 0.4% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "The annual shelter inflation rate was 3.7% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "New vehicle prices rose 0.2% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Used cars and trucks prices fell 1.6% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "The Federal Reserve approved a quarter-percentage-point increase in its benchmark interest rate one day before the CPI report.",
+                "status": "supported",
+                "source_ids": [
+                  "Federal Reserve"
+                ]
+              },
+              {
+                "text": "The Federal Reserve cited the need to bring inflation back to its 2% target for the rate hike.",
+                "status": "supported",
+                "source_ids": [
+                  "Federal Reserve"
+                ]
+              },
+              {
+                "text": "Federal Reserve officials voted unanimously for the rate hike.",
+                "status": "supported",
+                "source_ids": [
+                  "Federal Reserve"
+                ]
+              },
+              {
+                "text": "Federal Reserve officials indicated they expect at least two more rate increases in 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "Federal Reserve"
+                ]
+              },
+              {
+                "text": "Federal Reserve officials anticipate inflation will continue to drift lower.",
+                "status": "supported",
+                "source_ids": [
+                  "Federal Reserve"
+                ]
+              },
+              {
+                "text": "Markets were pricing in roughly an 80% chance of another rate hike in January, according to CME's FedWatch gauge.",
+                "status": "supported",
+                "source_ids": [
+                  "CME"
+                ]
+              },
+              {
+                "text": "Stocks tumbled following the release of the CPI data.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Treasury yields were mixed following the release of the CPI data.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "George Brown is a senior economist at Schroders.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "George Brown said: 'Inflation may have come in as expected, but there is little reason for the Fed to feel comfortable.'",
+                "status": "supported",
+                "source_ids": [
+                  "George Brown"
+                ]
+              },
+              {
+                "text": "George Brown said: 'While the White House may be calling for rate cuts, the economy is crying out for hikes.'",
+                "status": "supported",
+                "source_ids": [
+                  "George Brown"
+                ]
+              },
+              {
+                "text": "Household furnishings and operations rose 0.7% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Prices for toys fell 0.4% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Prices for toys remained 8.7% higher than a year ago in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Information technology commodity prices dipped 0.1% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Computer software and accessories edged up 0.1% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Computer software and accessories posted a 12-month surge of 25.4% in November.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "The Fed primarily uses the personal consumption expenditures (PCE) price index for its inflation forecasting.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The CPI is part of the central bank's dashboard for evaluating conditions.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The BLS did not release annual figures for October due to a government shutdown a year earlier that limited data collection.",
+                "status": "supported",
+                "source_ids": [
+                  "Bureau of Labor Statistics"
+                ]
+              },
+              {
+                "text": "Falling energy prices have provided some easing of inflationary pressure.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Strong productivity growth has provided some easing of inflationary pressure.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Declining labor costs have provided some easing of inflationary pressure.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Strong consumer buying has raised concerns about underlying inflationary pressure.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Costs tied to the artificial intelligence buildout have raised concerns about underlying inflationary pressure.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "interestingness": 0.65
+        }
+      ],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,066.17",
+            "chg": "−4.53%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,4.8 15.2,7.1 22.0,6.1 28.8,6.0 35.7,12.5 42.5,11.9"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "23,587.96",
+            "chg": "−4.46%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,6.0 15.2,8.7 22.0,7.2 28.8,6.9 35.7,12.5 42.5,10.6"
+          },
+          {
+            "sym": "Dow",
+            "val": "48,993.88",
+            "chg": "−4.42%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,3.5 15.2,5.2 22.0,3.6 28.8,3.6 35.7,11.7 42.5,12.5"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,646.16",
+            "chg": "−4.86%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,2.0 15.2,5.9 22.0,6.7 28.8,5.1 35.7,11.9 42.5,12.5"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "4.88%",
+            "chg": "-19 bp",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,4.6 15.2,5.6 22.0,5.6 28.8,9.4 35.7,9.9 42.5,12.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$76.95",
+            "chg": "−7.46%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,4.3 17.9,3.0 26.1,3.5 34.3,3.7 42.5,12.5"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,753.40",
+            "chg": "−0.79%",
+            "dir": "down",
+            "spark": "1.5,5.1 9.7,4.8 17.9,2.4 26.1,1.5 34.3,12.5 42.5,11.0"
+          },
+          {
+            "sym": "BTC",
+            "val": "$47,416",
+            "chg": "+2.17%",
+            "dir": "up",
+            "spark": "1.5,12.5 9.7,9.8 17.9,10.1 26.1,1.5 34.3,11.2 42.5,9.7"
+          },
+          {
+            "sym": "VIX",
+            "val": "23.2",
+            "chg": "+26.5%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,8.0 15.2,5.7 22.0,7.7 28.8,9.3 35.7,1.5 42.5,5.7"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "TSLA",
+            "chg": "−17.8%",
+            "dir": "down"
+          },
+          {
+            "sym": "NVDA",
+            "chg": "−15.9%",
+            "dir": "down"
+          },
+          {
+            "sym": "AMD",
+            "chg": "−8.19%",
+            "dir": "down"
+          },
+          {
+            "sym": "GOOGL",
+            "chg": "−7.81%",
+            "dir": "down"
+          },
+          {
+            "sym": "MSFT",
+            "chg": "−7.69%",
+            "dir": "down"
+          },
+          {
+            "sym": "BA",
+            "chg": "−7.54%",
+            "dir": "down"
+          }
+        ],
+        "as_of": "10:33 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-joshua-outpoints-fury-to-win-heavyweight-title-i",
+          "section": "sports",
+          "headline": "Joshua outpoints Fury to win heavyweight title in Cardiff",
+          "beat_label": "Boxing",
+          "byline": "Sports desk",
+          "body": [
+            "Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers. The 37-year-old claimed the vacant WBA 'super' title in front of 74,075 increasingly frustrated fans at the Principality Stadium in the early hours of Saturday as a fight a decade in the making fell well short of expectations.",
+            "A disciplined Joshua outworked Fury, who lacked fluidity and any discernible gameplan, edging rounds through his superior work-rate and well-timed single shots. Despite one judge surprisingly scoring the contest a draw, Joshua was awarded a deserved majority decision with scores of 114-114, 116-112 and 116-112. The referee repeatedly implored the pair to liven up a contest largely spoiled by Fury's reluctance to engage and insistence on tying Joshua up in the clinches. Joshua landed a neat uppercut and a smart right hook on the inside in the fourth, while Fury drew boos for repeatedly tying him up. The boos grew louder in the sixth, with referee Howard Foster bringing the fighters together to tell them it was 'boring' and to 'liven up'. 'Listen to this, they're booing you,' Foster added. Joshua landed a stinging uppercut in the eighth and left hooks in the ninth. Fury looked increasingly vacant, wincing from a body shot in the 10th. Some fans headed for the exits before the final round.",
+            "\"This is what we do. This is for the people. I love fighting,\" Joshua said. \"This isn't a big deal for me. I was a better man tonight. I am gloating a bit, but I respect Tyson and his team.\" Fury said: \"He was the better man on the night. He held me and I couldn't get him off. Fair play to his team, congratulations. He did what I thought he would do, but I thought I would be able to push him off on the inside.\"",
+            "For more than a decade, their careers had run in parallel as two fighters who transcended boxing to become household names, filling stadiums while repeatedly failing to agree terms to meet. They eventually did so well beyond their physical peaks. The closest they came was in 2021, when a deal was agreed for an undisputed heavyweight title fight in Saudi Arabia, but those plans collapsed when an arbitration ruling forced Fury into a third meeting with Deontay Wilder. Fury went on to defeat Wilder, while Joshua lost his world titles to Oleksandr Usyk. Joshua suffered a second defeat by Usyk in 2022, while Fury lost twice to the Ukrainian in 2024. Fury subsequently announced his retirement, but his return in 2026 reignited the possibility. Both men came through comeback bouts, contracts were signed and, after another dispute over the location, Cardiff was finally confirmed as the host.",
+            "Joshua extends his record to 31 wins and four defeats, opening the door to potential world-title unifications in 2027. There was no contractual rematch clause and, on the evidence of this contest, there will be little clamour for another meeting. For Fury, beaten for a third time as a professional, stark questions now hang over his future. At 38, Father Time appears to have caught up with the Gypsy King."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Yahoo Sports",
+            "CBS Sports"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/boxing/articles/anthony-joshua-dominates-tyson-fury-030611302.html"
+            },
+            {
+              "outlet": "CBS Sports",
+              "url": "https://www.cbssports.com/boxing/news/martin-bakole-knockout-deontay-wilder-on-tyson-fury-vs-anthony-joshua-undercard/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Anthony Joshua outpointed Tyson Fury.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Anthony Joshua became a three-time heavyweight world champion.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The fight was in Cardiff.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The fight was at the Principality Stadium.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The fight took place in the early hours of Saturday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The fight was a decade in the making.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The crowd was 74,075.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The crowd was increasingly frustrated.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua claimed the vacant WBA 'super' title.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua was 37 years old at the time of the fight.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "One judge scored the contest a draw.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua was awarded a majority decision.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The scores were 114-114, 116-112, and 116-112.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The referee repeatedly implored the pair to liven up the contest.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The contest was largely spoiled by Fury's reluctance to engage.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury insisted on tying Joshua up in the clinches.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua landed a neat uppercut in the fourth.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua landed a smart right hook on the inside in the fourth.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury drew boos for repeatedly tying Joshua up.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The boos grew louder in the sixth.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Referee Howard Foster brought the fighters together in the sixth.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Foster told the fighters it was 'boring' and to 'liven up'.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Foster said 'Listen to this, they're booing you.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua landed a stinging uppercut in the eighth.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua landed left hooks in the ninth.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury looked increasingly vacant.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury winced from a body shot in the 10th.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Some fans headed for the exits before the final round.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua said 'This is what we do. This is for the people. I love fighting.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua said 'This isn't a big deal for me. I was a better man tonight. I am gloating a bit, but I respect Tyson and his team.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury said 'He was the better man on the night. He held me and I couldn't get him off. Fair play to his team, congratulations. He did what I thought he would do, but I thought I would be able to push him off on the inside.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Their careers had run in parallel for more than a decade.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "They were two fighters who transcended boxing to become household names.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "They filled stadiums.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "They repeatedly failed to agree terms to meet.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "They eventually met well beyond their physical peaks.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The closest they came to a fight before this was in 2021.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "In 2021, a deal was agreed for an undisputed heavyweight title fight in Saudi Arabia.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Those plans collapsed when an arbitration ruling forced Fury into a third meeting with Deontay Wilder.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury went on to defeat Wilder.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua lost his world titles to Oleksandr Usyk.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua suffered a second defeat by Usyk in 2022.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury lost twice to Usyk in 2024.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury subsequently announced his retirement.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury's return in 2026 reignited the possibility of a fight with Joshua.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Both men came through comeback bouts.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Contracts were signed.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "After another dispute over the location, Cardiff was finally confirmed as the host.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua extends his record to 31 wins and four defeats.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "There was no contractual rematch clause.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury was beaten for a third time as a professional.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Fury was 38 at the time of the fight.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.9,
+          "significance": 0.664,
+          "image": {
+            "url": "static/img/2026-12-11/sports-joshua-outpoints-fury-to-win-heavyweight-title-i.jpg",
+            "alt": "Photograph of Principality Stadium in Cardiff",
+            "credit": "Photo: Chris Morgan / Wikimedia Commons (CC BY-SA 2.0)",
+            "license": "CC BY-SA 2.0",
+            "width": 1000,
+            "height": 563
+          }
+        },
+        {
+          "id": "sports-spurs-face-celtics-in-nba-cup-final-at-hinkle-fi",
+          "section": "sports",
+          "headline": "Spurs face Celtics in NBA Cup final at historic Hinkle Fieldhouse",
+          "beat_label": "NBA",
+          "byline": "Sports desk",
+          "body": [
+            "The San Antonio Spurs and Boston Celtics will meet in the 2026 NBA Cup championship game on Friday night at 8 p.m. ET at Hinkle Fieldhouse in Indianapolis, marking the first NBA game ever held at the historic venue. The game will be broadcast on Prime. The Spurs are making their second consecutive NBA Cup final appearance after losing to the New York Knicks last year, a series that previewed the actual NBA Finals, which the Knicks won 4-1.",
+            "The NBA moved the championship game from Las Vegas, where the first three Cup finals were held, to Hinkle Fieldhouse, the home of Butler University's basketball team since 1928 and the site of the final scenes of the film 'Hoosiers.' The venue has a listed capacity of 9,100. Kelly Flatow, NBA Executive Vice President and Head of Global Events, told CBS Sports the league wanted to 'bring this unique winner-takes-all game to distinctive environments that would honor basketball legacy.' Flatow said the league 'designed the event around this concept of championship moments on historic hardwood' and that Hinkle 'really hit the mark on that vision.'",
+            "Tickets for the game sold out within hours of going on sale to the general public on Oct. 1, and an initial pre-sale for Butler students and alumni sold out 'immediately,' according to Flatow. To create atmosphere, the league established a super fan program inspired by Spurs star Victor Wembanyama, who started a Spurs fan group called the Jackals. Each team assembled a group of 100 fans who received an all-expenses-paid trip to sit behind each basket, alongside 100 Butler students from the Dog Pound. The league also incorporated Butler's pep band and cheerleaders along with the Spurs' and Celtics' in-game entertainment.",
+            "The Spurs enter the game with several injuries. Star center Victor Wembanyama is dealing with a knee injury, second-year guard Dylan Harper is managing an ankle injury suffered in Tuesday's semifinal, and Sixth Man of the Year Keldon Johnson is out with a right hamstring injury. All three were listed as questionable ahead of Friday night. At halftime, the Celtics led 53-40. Wembanyama led the Spurs with 18 points and 8 rebounds on 7-of-11 shooting, but no other Spurs starter shot 50% from the field. De'Aaron Fox was scoreless on 0-of-6 shooting. For the Celtics, Jayson Tatum had 12 points, 7 rebounds and 4 assists, and Baylor Scheierman added 11 points off the bench. Boston shot 43.8% from the field and committed only two turnovers in the first half.",
+            "During the third quarter, Fox went to the locker room and was later ruled out with a hamstring injury. He finished the game shooting 1 of 8 from the field with 3 points. The Celtics extended their lead to 82-72 with five minutes remaining in the fourth quarter after a Paul George 3-pointer. The Spurs cut the lead to 73-70 with 7:40 left, but Boston led 71-59 at the end of the third quarter. The Spurs, who average 117.4 points per game, had 59 points through three quarters. Flatow said the league intends to continue hosting the Cup final at historic venues, telling CBS Sports: 'We do intend to continue along the lines of championship moments on historic hardwood. So we'll look for those unique storylines and how do we deliver that in distinctive venues.'"
+          ],
+          "contested": false,
+          "covered_by": [
+            "CBS Sports",
+            "NYT",
+            "Yahoo Sports"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "CBS Sports",
+              "url": "https://www.cbssports.com/nba/news/nba-cup-final-hinkle-fieldhouse-indianapolis-indiana-celtics-spurs/"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/athletic/live-blogs/spurs-vs-celtics-live-updates-score-nba-cup-2026-final-championship-result/5QGufchn5jvO/",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/nba/live/spurs-celtics-score-live-updates-2026-nba-cup-championship-victor-wembanyama-jayson-tatum-000745756.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The San Antonio Spurs and Boston Celtics will meet in the 2026 NBA Cup championship game.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The game is on Friday night at 8 p.m. ET.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The game is at Hinkle Fieldhouse in Indianapolis.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "This is the first NBA game ever held at Hinkle Fieldhouse.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The game will be broadcast on Prime.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The Spurs are making their second consecutive NBA Cup final appearance.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The Spurs lost to the New York Knicks in the NBA Cup final last year.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The NBA Cup final last year previewed the actual NBA Finals.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The Knicks won the NBA Finals 4-1.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The NBA moved the championship game from Las Vegas.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The first three Cup finals were held in Las Vegas.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The championship game was moved to Hinkle Fieldhouse.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Hinkle Fieldhouse is the home of Butler University's basketball team since 1928.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Hinkle Fieldhouse is the site of the final scenes of the film 'Hoosiers'.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The venue has a listed capacity of 9,100.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Kelly Flatow is NBA Executive Vice President and Head of Global Events.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Flatow told CBS Sports the league wanted to 'bring this unique winner-takes-all game to distinctive environments that would honor basketball legacy.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Flatow said the league 'designed the event around this concept of championship moments on historic hardwood'.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Flatow said Hinkle 'really hit the mark on that vision.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Tickets for the game sold out within hours of going on sale to the general public on Oct. 1.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "An initial pre-sale for Butler students and alumni sold out 'immediately,' according to Flatow.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The league established a super fan program inspired by Spurs star Victor Wembanyama.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Victor Wembanyama started a Spurs fan group called the Jackals.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Each team assembled a group of 100 fans who received an all-expenses-paid trip to sit behind each basket.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Alongside the 100 fans, there are 100 Butler students from the Dog Pound.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The league incorporated Butler's pep band and cheerleaders along with the Spurs' and Celtics' in-game entertainment.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The Spurs enter the game with several injuries.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Victor Wembanyama is dealing with a knee injury.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Dylan Harper is managing an ankle injury suffered in Tuesday's semifinal.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Keldon Johnson is out with a right hamstring injury.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "All three were listed as questionable ahead of Friday night.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "At halftime, the Celtics led 53-40.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Wembanyama led the Spurs with 18 points and 8 rebounds on 7-of-11 shooting.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "No other Spurs starter shot 50% from the field.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "De'Aaron Fox was scoreless on 0-of-6 shooting.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Jayson Tatum had 12 points, 7 rebounds and 4 assists.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Baylor Scheierman added 11 points off the bench.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Boston shot 43.8% from the field.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Boston committed only two turnovers in the first half.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "During the third quarter, Fox went to the locker room.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Fox was later ruled out with a hamstring injury.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "He finished the game shooting 1 of 8 from the field with 3 points.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The Celtics extended their lead to 82-72 with five minutes remaining in the fourth quarter after a Paul George 3-pointer.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The Spurs cut the lead to 73-70 with 7:40 left.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Boston led 71-59 at the end of the third quarter.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The Spurs average 117.4 points per game.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "The Spurs had 59 points through three quarters.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Flatow said the league intends to continue hosting the Cup final at historic venues.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              },
+              {
+                "text": "Flatow told CBS Sports: 'We do intend to continue along the lines of championship moments on historic hardwood. So we'll look for those unique storylines and how do we deliver that in distinctive venues.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS Sports"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": [
+        {
+          "id": "health-science-cdc-updates-measles-death-tally-to-17-ending-feu",
+          "section": "health-science",
+          "headline": "CDC Updates Measles Death Tally to 17, Ending Feud With States",
+          "beat_label": "Public Health",
+          "byline": "Health & Science desk",
+          "body": [
+            "The Centers for Disease Control and Prevention on Friday updated its measles dashboard to report more than 7,800 confirmed cases and 17 measles-associated deaths in 2026, aligning the federal tally with cumulative totals reported by state health departments and ending a months-long conflict over how to count such deaths.",
+            "The change came after the Council of State and Territorial Epidemiologists (CSTE) approved a new federal definition for a measles-associated death on Monday and asked the CDC to adopt it. The CDC had earlier this year broken from its longstanding practice of relying on state-reported data, instead using only death certificate information, a policy that experts said undercounted the toll. The CSTE definition, approved unanimously by the full council representing all 50 states and U.S. territories, is generally in sync with how states have been counting. CDC Director Dr. Erica Schwartz said she requested the formal definition, which had not previously existed, to provide a common and transparent standard. “I thank the epidemiologists who did the work to develop it,” Schwartz said in a statement. “Secretary Kennedy and I remain committed to stopping these outbreaks, protecting families, and restoring U.S. measles elimination status.”",
+            "The updated count of 17 deaths includes nine in Pennsylvania, four in Wisconsin, two in New York, one in Indiana, and one in Virginia. The update is a tacit acknowledgment by the agency that the first two measles-associated deaths reported in Pennsylvania are real, despite an accusation in August by U.S. Health and Human Services Secretary Robert F. Kennedy Jr. that staff of Pennsylvania Gov. Josh Shapiro possibly fabricated reports of two deaths. “This is an important step toward acknowledging the severity of the national outbreak and the work underway to contain it,” Pennsylvania Department of Health spokesman Neil Ruhland said. The vast majority of measles cases this year — 97% — have been among people who have not received a dose of the MMR vaccine or whose vaccination status is unknown.",
+            "Despite the new agreement, the outbreak continues. The national total now stands at 7,828 confirmed cases, though some experts say the real number likely exceeds 20,000. Wisconsin reported 925 new cases in a single week, the most of any state in the past two years, bringing its total to 2,388. Pennsylvania reported 111 new cases, for a total of 1,901. Indiana has 367 cases, Minnesota 310, and New York 365. “There's no signs this has peaked,” said Dr. Amesh Adalja, an infectious disease physician at the Johns Hopkins Center for Health Security. “This is such a contagious disease that it will continue to spread for some time.” Last month, the Pan American Health Organization declared that the U.S. had lost its measles elimination status.",
+            "Epidemiologists and infectious disease physicians have criticized the CDC's earlier approach, saying it confused Americans during a severe outbreak. Dr. Paul Offit, an infectious disease specialist at Children's Hospital of Philadelphia, said he remains disappointed with the agency's communication. “I think it still very much reflects Robert F. Kennedy Jr.'s interest in not allowing us to know just how bad this outbreak is,” Offit said. In a column published Friday in USA Today, Schwartz defended her and Kennedy's commitment to stopping the spread, blaming the Biden administration for falling vaccination rates and stating that the U.S. “has been more effective in containing the disease compared with the rest of North America.” She and Kennedy “continue to recommend the measles vaccine as the most effective way to prevent measles,” she wrote, but stopped short of calling the vaccine safe, saying informed consent requires an honest conversation about benefits and risks. CSTE executive director Janet Hamilton said an accurate national accounting of the human toll helps communities understand the severity of the threat and mobilize prevention efforts."
+          ],
+          "contested": false,
+          "covered_by": [
+            "STAT",
+            "CNN",
+            "CIDRAP",
+            "NYT"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "STAT",
+              "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss"
+            },
+            {
+              "outlet": "CNN",
+              "url": "https://www.cnn.com/2026/12/11/health/cdc-measles-death-count",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "CIDRAP",
+              "url": "https://www.cidrap.umn.edu/measles/cdc-updates-measles-death-toll-tacitly-acknowledges-pennsylvanias-first-measles-deaths-were"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The Centers for Disease Control and Prevention on Friday updated its measles dashboard to report more than 7,800 confirmed cases and 17 measles-associated deaths in 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The federal tally aligned with cumulative totals reported by state health departments.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The update ended a months-long conflict over how to count such deaths.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The Council of State and Territorial Epidemiologists approved a new federal definition for a measles-associated death on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "CSTE asked the CDC to adopt the new definition.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The CDC earlier this year broke from its longstanding practice of relying on state-reported data.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The CDC instead used only death certificate information.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Experts said the policy of using only death certificate information undercounted the toll.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The CSTE definition was approved unanimously by the full council representing all 50 states and U.S. territories.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The CSTE definition is generally in sync with how states have been counting.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "CDC Director Dr. Erica Schwartz said she requested the formal definition.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The formal definition had not previously existed.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Schwartz said she requested the definition to provide a common and transparent standard.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Schwartz thanked the epidemiologists who did the work to develop it.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Schwartz said she and Secretary Kennedy remain committed to stopping these outbreaks, protecting families, and restoring U.S. measles elimination status.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The updated count of 17 deaths includes nine in Pennsylvania, four in Wisconsin, two in New York, one in Indiana, and one in Virginia.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The update is a tacit acknowledgment by the agency that the first two measles-associated deaths reported in Pennsylvania are real.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "In August, U.S. Health and Human Services Secretary Robert F. Kennedy Jr. accused that staff of Pennsylvania Gov. Josh Shapiro possibly fabricated reports of two deaths.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Pennsylvania Department of Health spokesman Neil Ruhland said the update is an important step toward acknowledging the severity of the national outbreak and the work underway to contain it.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "97% of measles cases this year have been among people who have not received a dose of the MMR vaccine or whose vaccination status is unknown.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The outbreak continues.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The national total now stands at 7,828 confirmed cases.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Some experts say the real number likely exceeds 20,000.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Wisconsin reported 925 new cases in a single week.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "That is the most of any state in the past two years.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Wisconsin's total is 2,388.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Pennsylvania reported 111 new cases, for a total of 1,901.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Indiana has 367 cases.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Minnesota has 310 cases.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "New York has 365 cases.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Dr. Amesh Adalja said there are no signs this has peaked.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Dr. Amesh Adalja said this is such a contagious disease that it will continue to spread for some time.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Last month, the Pan American Health Organization declared that the U.S. had lost its measles elimination status.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Epidemiologists and infectious disease physicians have criticized the CDC's earlier approach.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Epidemiologists and infectious disease physicians said the earlier approach confused Americans during a severe outbreak.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Dr. Paul Offit said he remains disappointed with the agency's communication.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Dr. Paul Offit said the agency's communication reflects Robert F. Kennedy Jr.'s interest in not allowing us to know how bad the outbreak is.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Schwartz published a column in USA Today on Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "In the column, Schwartz defended her and Kennedy's commitment to stopping the spread.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "In the column, Schwartz blamed the Biden administration for falling vaccination rates.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "In the column, Schwartz stated that the U.S. has been more effective in containing the disease compared with the rest of North America.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Schwartz wrote that she and Kennedy continue to recommend the measles vaccine as the most effective way to prevent measles.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Schwartz stopped short of calling the vaccine safe.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Schwartz said informed consent requires an honest conversation about benefits and risks.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "CSTE executive director Janet Hamilton said an accurate national accounting of the human toll helps communities understand the severity of the threat and mobilize prevention efforts.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.65,
+          "image": {
+            "url": "static/img/2026-10-17/health-science-cdc-sends-disease-detective-to-pennsylvania-as-m.jpg",
+            "alt": "Photograph of Centers for Disease Control and Prevention headquarters",
+            "credit": "Photo: U.S. Department of State / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1000,
+            "height": 667
+          }
+        }
+      ]
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": []
+    }
+  },
+  "front_page": [
+    {
+      "section": "politics",
+      "story_id": "politics-milwaukee-mosque-shooting-leaves-two-dead-includ"
+    },
+    {
+      "section": "world",
+      "story_id": "world-russian-strike-on-bus-in-zaporizhzhia-kills-at-l"
+    },
+    {
+      "section": "markets",
+      "story_id": "markets-federal-reserve-officials-signal-rate-concerns-a"
+    },
+    {
+      "section": "sports",
+      "story_id": "sports-joshua-outpoints-fury-to-win-heavyweight-title-i"
+    },
+    {
+      "section": "health-science",
+      "story_id": "health-science-cdc-updates-measles-death-tally-to-17-ending-feu"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "Eisenkot becomes Israel's new PM; Trump invites him to White House as Netanyahu vows to fight on",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Huang testimony angers lawmakers; new details on security clearance uncertainty and Trump advisor's delay in blacklisting Chinese firm",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "Putin and Zelensky Signal Support for Trump-Backed Christmas and New Year Ceasefires",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "UN court finds Myanmar guilty of genocide against Rohingya",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "Principal Financial cyber incident locks 401(k) accounts for ninth day",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Jensen Huang grilled in Congress as Nvidia stock loses gains",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    }
+  ]
+}
