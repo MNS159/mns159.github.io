@@ -1,0 +1,3935 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-14T01:58:45+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-republicans-race-against-clock-in-final-week-of-",
+          "section": "politics",
+          "headline": "Republicans race against clock in final week of power; Johnson mulls leaving Congress",
+          "beat_label": "Congress",
+          "byline": "Politics desk · anchored on AP",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "The Hill",
+            "NYT",
+            "AP",
+            "ABC News - Breaking News, Latest News and Videos"
+          ],
+          "anchored_on": [
+            "AP"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/newsletters/this-week-on-the-hill/6276787-republicans-congress-majority-last-minute-priorities/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "AP",
+              "url": "https://apnews.com/article/house-speaker-johnson-full-term-congress-democrats-3f84ad321d91d0f7a9156dbda584ce09",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/Politics/raskin-democrats-reassert-congressional-power-immediately-taking-majority/story?id=138883959"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Congress is in its final week of session before the holiday recess.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Republicans are working to pass priorities before Democrats take control of both chambers in January.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "GOP leaders are seeking to pass the National Defense Authorization Act (NDAA).",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "GOP leaders are seeking to pass the Protect College Sports Act.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "GOP leaders are seeking to pass other legislation before the session ends.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Rep. Johnson is set to leave his leadership post.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Rep. Johnson said he is assessing whether he could have 'a bigger influence on things' from outside Congress.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Rep. Johnson suggested he may also leave Congress altogether.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Rep. Jamie Raskin (D-Md.) is set to become chair of the House Judiciary Committee in January.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Democrats will take control of the House in the new Congress on Jan. 3.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Democrats will have 260 seats.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Republicans will have 175 seats.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "This is the largest House majority for either party since 1990.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Raskin told ABC News' 'This Week' that Democrats will 'reassert congressional power immediately.'",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Raskin cited Congress's powers over spending, taxation, tariffs, declaring war, and governing the federal district.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Raskin cited White House beautification projects, including a new ballroom and Kennedy Center work.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Raskin cited the use of TikTok settlement funds for those projects.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Raskin says these actions exceed presidential authority.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "White House counsel Will Scharf sent a letter to the incoming House Oversight Committee chair.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The letter warned that threatened Democratic investigations could amount to criminal harassment.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "A White House spokesperson said the TikTok settlement funds' use was reviewed and found legal by the Justice Department.",
+                "status": "supported",
+                "source_ids": [
+                  "White House"
+                ]
+              },
+              {
+                "text": "A lame-duck Republican Congress is racing to finish legislative business before Democrats assume control of both chambers in January.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "A senior Republican is weighing whether to remain in government at all.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Incoming Democratic committee leaders are previewing an assertive oversight posture once they take power.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "They are signaling likely clashes over executive spending and transparency.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "There are unfinished legislative priorities.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "There is personnel uncertainty in GOP leadership.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "There are early signals of how the incoming Democratic majority intends to use its investigative and legislative authority.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Both parties are operating under the shared reality of an imminent power shift.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Republicans are rushing to lock in priorities while they still can.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Democrats are publicly preparing to use their incoming authority aggressively.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The coming weeks will determine how much of the GOP's legislative agenda is finalized before Democrats take control.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Johnson's decision on his future could reshape House Republican leadership.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Democrats' promised investigations and funding scrutiny are likely to trigger early confrontations with the White House.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "This will set the tone for divided-government dynamics in the new Congress.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "Congress is in its final week of session before the holiday recess, with Republicans working to pass priorities before Democrats take control of both chambers in January.",
+              "GOP leaders are seeking to pass the National Defense Authorization Act (NDAA), the Protect College Sports Act, and other legislation before the session ends.",
+              "Rep. Johnson, who is set to leave his leadership post, said he is assessing whether he could have \"a bigger influence on things\" from outside Congress, suggesting he may also leave Congress altogether.",
+              "Rep. Jamie Raskin (D-Md.) is set to become chair of the House Judiciary Committee in January.",
+              "Democrats will take control of the House in the new Congress on Jan. 3 with 260 seats to Republicans' 175, the largest House majority for either party since 1990.",
+              "Raskin told ABC News' \"This Week\" that Democrats will \"reassert congressional power immediately,\" citing Congress's powers over spending, taxation, tariffs, declaring war, and governing the federal district.",
+              "Raskin cited White House beautification projects, including a new ballroom and Kennedy Center work, and the use of TikTok settlement funds for those projects as examples of actions he says exceed presidential authority.",
+              "White House counsel Will Scharf sent a letter to the incoming House Oversight Committee chair warning that threatened Democratic investigations could amount to criminal harassment; a White House spokesperson said the TikTok settlement funds' use was reviewed and found legal by the Justice Department."
+            ],
+            "analysis": "This story captures a moment of transition in Washington: a lame-duck Republican Congress racing to finish legislative business before Democrats assume control of both chambers in January, while a senior Republican weighs whether to remain in government at all. Simultaneously, incoming Democratic committee leaders are previewing an assertive oversight posture once they take power, signaling likely clashes over executive spending and transparency. Together these threads describe the mechanics of a power transition — unfinished legislative priorities, personnel uncertainty in GOP leadership, and early signals of how the incoming Democratic majority intends to use its investigative and legislative authority.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Both parties are operating under the shared reality of an imminent power shift — Republicans rushing to lock in priorities while they still can, and Democrats publicly preparing to use their incoming authority aggressively — making this fundamentally a story about the mechanics and anticipation of a transfer of power rather than a dispute over facts.",
+            "implications": "The coming weeks will determine how much of the GOP's legislative agenda is finalized before Democrats take control, while Johnson's decision on his future could reshape House Republican leadership. Once in power, Democrats' promised investigations and funding scrutiny are likely to trigger early confrontations with the White House, setting the tone for divided-government dynamics in the new Congress."
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-ukraine-war-zelenskyy-warns-g20-against-welcomin",
+          "section": "world",
+          "headline": "Zelenskyy warns G20 against welcoming Putin as UK military chief predicts intensified Russian attacks on Europe",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "Ukrainian President Volodymyr Zelenskyy on Sunday urged world leaders not to welcome Russia back onto the international stage while it pounds Ukraine’s power grid, as the Group of 20 summit began in Miami. “We have responded positively to every constructive diplomatic proposal, but Russia has always delayed decisions and prevented a peaceful process from succeeding,” Zelenskyy said in a Telegram post, adding that leaders should remember this when they “readily welcome Russia back on to the international stage, while it is trying to cause a blackout in Ukraine during the freezing winter.” Zelenskyy, who was not invited to the summit, has coordinated with European allies including Norway and Finland to ensure Ukraine’s positions are represented. Russian President Vladimir Putin is expected to join the meeting via video link, while Foreign Minister Sergei Lavrov arrived in Florida on Sunday.",
+            "The summit is fraught with diplomatic tension. British Prime Minister Andy Burnham, en route to Miami, said he would “stay in the room and unequivocally call out Russia’s illegal invasion of Ukraine” and call for an immediate ceasefire, intending to confront Putin directly. Burnham also said he would draw attention to Russia’s “hundreds of thousands” of casualties, hoping the message reaches the Russian public. U.S. President Donald Trump on Sunday said he expected world leaders to be “respectful” when Putin joins by video, and told reporters that Zelenskyy is “not a member of the G20.” Trump spoke to Zelenskyy on December 11 in a tense 50-minute call, during which he reportedly raised his voice, pressed Zelenskyy to “go to Moscow” to strike a deal with Putin, and questioned whether Ukraine was truly committed to ending the war. Zelenskyy has said he believes the U.S. does not want Ukraine to win.",
+            "The summit comes as Britain’s chief of the defence staff, Air Chief Marshal Richard Knighton, is due to warn on Monday that Russia will “highly likely intensify his pressure on Ukraine and probably undertake increasingly assertive ‘sub-threshold’ activity against Nato states as he seeks to weaken and divide us” in 2027. The assessment, declassified by the Joint Intelligence Committee, represents the collective view of UK intelligence agencies. Meanwhile, independent Russian media outlet Mediazona and the BBC Russian Service have confirmed the identities of 291,929 Russian military personnel killed in Ukraine from Feb. 24, 2022, through Dec. 7, 2026, with journalists noting the actual figure is likely significantly higher. Zelenskyy previously stated in July that 50,000 Ukrainian service members had been killed and approximately 400,000 wounded.",
+            "Despite Russian airstrikes, Ukraine’s armed forces are entering winter in their strongest battlefield position in years. According to Finland-based conflict-analysis group Black Bird, Russia captured a net total of 562 square kilometres of territory between January and November 2026, far less than the 4,232 square kilometres it took in the same period of 2025. The Ukrainian operations reflect Kyiv’s bet on technology and creative tactics, but the country’s power grid and civilian infrastructure remain more vulnerable than ever to Russian strikes.",
+            "The G20 summit also marks a pivotal moment for Burnham, who will receive the G20 presidency from Trump on Tuesday. Burnham is planning a UK-hosted summit in Manchester next year, where he aims to forge an international consensus on AI safety. He said he would not invite Putin or Lavrov to that meeting. The prime minister described Britain’s upcoming presidency as “a big moment for our country,” adding that “Britain is back in a big way.” He is scheduled to hold three bilateral meetings in Miami, including one with Indian Prime Minister Narendra Modi, but no one-on-one meeting with Trump.",
+            "Tensions between Kyiv and Washington have flared again over gratitude. U.S. Secretary of State Marco Rubio on December 9 called Zelenskyy’s assertion that the Trump administration does not want Ukraine to win “an ungrateful statement.” Zelenskyy responded to Sky News on December 12, saying “I am always grateful” and that “Ukrainians pay with their lives” while defending Europe, the U.S., and NATO from being drawn into the war. “Those who lost their loved ones don’t have to say ‘thank you’ to anyone,” he said. Zelenskyy has repeatedly expressed gratitude publicly; a review found at least 94 occasions on which he thanked the United States between the start of the full-scale invasion and March 2025."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.16,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 2,
+              "center": 10,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "The Guardian",
+            "Reuters",
+            "Sky News",
+            "NYT",
+            "The Times",
+            "Politico",
+            "Institute for the Study of War",
+            "The Kyiv Independent",
+            "UNITED24 Media",
+            "Lowy Institute",
+            "Bloomberg",
+            "Al Jazeera"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/ukraine-hits-back-battlefield-while-suffering-under-russian-strikes-2026-12-13/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Sky News",
+              "url": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Times",
+              "url": "https://www.thetimes.com/world/russia-ukraine-war/article/ai-battlefield-spectr-ukraine-russia-war-nc0dh8st8"
+            },
+            {
+              "outlet": "Politico",
+              "url": "https://www.politico.com/news/2026/12/13/russia-joint-fund-ukraine-rebuild-us-01209118",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Institute for the Study of War",
+              "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-12-2026/"
+            },
+            {
+              "outlet": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/media-investigation-identifies-nearly-292-000-russian-soldiers-killed-in-ukraine/"
+            },
+            {
+              "outlet": "UNITED24 Media",
+              "url": "https://united24media.com/war-in-ukraine/zelenskyy-pushes-back-at-us-criticism-over-ukraines-gratitude-ukrainians-pay-with-their-lives-25183"
+            },
+            {
+              "outlet": "Lowy Institute",
+              "url": "https://www.lowyinstitute.org/the-interpreter/a-referendum-on-peace-could-deepen-ukraine-s-divisions-not-heal-them"
+            },
+            {
+              "outlet": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-13/putin-set-out-to-capture-ukraine-now-he-s-trying-to-destroy-it",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Ukrainian President Volodymyr Zelenskyy on Sunday urged world leaders not to welcome Russia back onto the international stage while it pounds Ukraine’s power grid.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Group of 20 summit began in Miami.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Zelenskyy said in a Telegram post: 'We have responded positively to every constructive diplomatic proposal, but Russia has always delayed decisions and prevented a peaceful process from succeeding.'",
+                "status": "supported",
+                "source_ids": [
+                  "Telegram"
+                ]
+              },
+              {
+                "text": "Zelenskyy said leaders should remember this when they 'readily welcome Russia back on to the international stage, while it is trying to cause a blackout in Ukraine during the freezing winter.'",
+                "status": "supported",
+                "source_ids": [
+                  "Telegram"
+                ]
+              },
+              {
+                "text": "Zelenskyy was not invited to the summit.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Zelenskyy has coordinated with European allies including Norway and Finland to ensure Ukraine’s positions are represented.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Russian President Vladimir Putin is expected to join the meeting via video link.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Russian Foreign Minister Sergei Lavrov arrived in Florida on Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "British Prime Minister Andy Burnham said he would 'stay in the room and unequivocally call out Russia’s illegal invasion of Ukraine' and call for an immediate ceasefire.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham intended to confront Putin directly.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham said he would draw attention to Russia’s 'hundreds of thousands' of casualties.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham hoped the message reaches the Russian public.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "U.S. President Donald Trump said he expected world leaders to be 'respectful' when Putin joins by video.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump told reporters that Zelenskyy is 'not a member of the G20.'",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump spoke to Zelenskyy on December 11 in a tense 50-minute call.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "During the call, Trump reportedly raised his voice.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump pressed Zelenskyy to 'go to Moscow' to strike a deal with Putin.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump questioned whether Ukraine was truly committed to ending the war.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Zelenskyy has said he believes the U.S. does not want Ukraine to win.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Britain’s chief of the defence staff, Air Chief Marshal Richard Knighton, is due to warn on Monday that Russia will 'highly likely intensify his pressure on Ukraine and probably undertake increasingly assertive ‘sub-threshold’ activity against Nato states as he seeks to weaken and divide us' in 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The assessment was declassified by the Joint Intelligence Committee.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The assessment represents the collective view of UK intelligence agencies.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Mediazona and the BBC Russian Service have confirmed the identities of 291,929 Russian military personnel killed in Ukraine from Feb. 24, 2022, through Dec. 7, 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Mediazona",
+                  "BBC Russian Service"
+                ]
+              },
+              {
+                "text": "Journalists noted the actual figure is likely significantly higher.",
+                "status": "supported",
+                "source_ids": [
+                  "Mediazona",
+                  "BBC Russian Service"
+                ]
+              },
+              {
+                "text": "Zelenskyy previously stated in July that 50,000 Ukrainian service members had been killed and approximately 400,000 wounded.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Ukraine’s armed forces are entering winter in their strongest battlefield position in years.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "According to Finland-based conflict-analysis group Black Bird, Russia captured a net total of 562 square kilometres of territory between January and November 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Black Bird"
+                ]
+              },
+              {
+                "text": "According to Black Bird, Russia captured 4,232 square kilometres in the same period of 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Black Bird"
+                ]
+              },
+              {
+                "text": "The Ukrainian operations reflect Kyiv’s bet on technology and creative tactics.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Ukraine’s power grid and civilian infrastructure remain more vulnerable than ever to Russian strikes.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham will receive the G20 presidency from Trump on Tuesday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham is planning a UK-hosted summit in Manchester next year.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham aims to forge an international consensus on AI safety at that summit.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham said he would not invite Putin or Lavrov to that meeting.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham described Britain’s upcoming presidency as 'a big moment for our country.'",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham said 'Britain is back in a big way.'",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham is scheduled to hold three bilateral meetings in Miami.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "One of those meetings is with Indian Prime Minister Narendra Modi.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Burnham has no one-on-one meeting with Trump.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "U.S. Secretary of State Marco Rubio on December 9 called Zelenskyy’s assertion that the Trump administration does not want Ukraine to win 'an ungrateful statement.'",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Zelenskyy responded to Sky News on December 12.",
+                "status": "supported",
+                "source_ids": [
+                  "Sky News"
+                ]
+              },
+              {
+                "text": "Zelenskyy said 'I am always grateful.'",
+                "status": "supported",
+                "source_ids": [
+                  "Sky News"
+                ]
+              },
+              {
+                "text": "Zelenskyy said 'Ukrainians pay with their lives' while defending Europe, the U.S., and NATO from being drawn into the war.",
+                "status": "supported",
+                "source_ids": [
+                  "Sky News"
+                ]
+              },
+              {
+                "text": "Zelenskyy said 'Those who lost their loved ones don’t have to say ‘thank you’ to anyone.'",
+                "status": "supported",
+                "source_ids": [
+                  "Sky News"
+                ]
+              },
+              {
+                "text": "A review found at least 94 occasions on which Zelenskyy thanked the United States between the start of the full-scale invasion and March 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Tensions between Kyiv and Washington have flared again over gratitude.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.9,
+          "significance": 0.95,
+          "image": {
+            "url": "static/img/2026-12-13/world-ukraine-war-zelenskyy-warns-g20-against-welcomin.jpg",
+            "alt": "Photograph of G20 summit in Miami",
+            "credit": "Photo: Presidential Secretariat of Indonesia / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1000,
+            "height": 562
+          }
+        },
+        {
+          "id": "world-iran-war-live-araghchi-says-tehran-will-never-su",
+          "section": "world",
+          "headline": "Iran vows no surrender as US threatens offensive; Houthis claim Saudi strikes; IRGC says tankers hit by mines",
+          "beat_label": "Middle East Conflict",
+          "byline": "International & World desk",
+          "body": [
+            "Iranian Foreign Minister Abbas Araghchi said on December 14 that Tehran will never surrender to US economic pressure and called for dialogue based on justice and fairness, as US President Donald Trump threatened to \"go offensive and just finish it all off\" against Iran. Trump said he would veto any defence bill that restricts operations against Iran, according to Al Jazeera.",
+            "The Houthi group claimed new strikes in Saudi Arabia following a deadly attack in Yemen, France 24 reported. Separately, the Saudi-led coalition said it shot down a Houthi drone heading toward Riyadh, according to The National.",
+            "Iran's Islamic Revolutionary Guard Corps (IRGC) claimed that five tankers were hit by naval mines in the Strait of Hormuz, The National reported. An Indian tanker carrying 19 crew members was struck by a projectile in the same waterway.",
+            "In related developments, Araghchi visited Libya to boost ties amid mounting economic pressure. The US warned its citizens of Houthi and Iran-linked attacks in the region. Turkish President and Saudi defence minister discussed cooperation, The National added.",
+            "Meanwhile, Israel killed at least nine Palestinians in Gaza, Al Jazeera reported. Trump also commented on Israeli military chief Gadi Eisenkot, saying he will be \"much better with the outside world.\""
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.0,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 4,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "Al Jazeera",
+            "Institute for the Study of War",
+            "France 24",
+            "The National"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
+            },
+            {
+              "outlet": "Institute for the Study of War",
+              "url": "https://understandingwar.org/research/middle-east/iran-update-december-13-2026/"
+            },
+            {
+              "outlet": "France 24",
+              "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+            },
+            {
+              "outlet": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/13/live-latest-iran-war-economy/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Iranian Foreign Minister Abbas Araghchi said on December 14 that Tehran will never surrender to US economic pressure.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Iranian Foreign Minister Abbas Araghchi called for dialogue based on justice and fairness.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "US President Donald Trump threatened to 'go offensive and just finish it all off' against Iran.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump said he would veto any defence bill that restricts operations against Iran.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The Houthi group claimed new strikes in Saudi Arabia following a deadly attack in Yemen.",
+                "status": "supported",
+                "source_ids": [
+                  "France 24"
+                ]
+              },
+              {
+                "text": "The Saudi-led coalition said it shot down a Houthi drone heading toward Riyadh.",
+                "status": "supported",
+                "source_ids": [
+                  "The National"
+                ]
+              },
+              {
+                "text": "Iran's Islamic Revolutionary Guard Corps (IRGC) claimed that five tankers were hit by naval mines in the Strait of Hormuz.",
+                "status": "supported",
+                "source_ids": [
+                  "The National"
+                ]
+              },
+              {
+                "text": "An Indian tanker carrying 19 crew members was struck by a projectile in the Strait of Hormuz.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Araghchi visited Libya to boost ties amid mounting economic pressure.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The US warned its citizens of Houthi and Iran-linked attacks in the region.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Turkish President and Saudi defence minister discussed cooperation.",
+                "status": "supported",
+                "source_ids": [
+                  "The National"
+                ]
+              },
+              {
+                "text": "Israel killed at least nine Palestinians in Gaza.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Trump commented on Israeli military chief Gadi Eisenkot, saying he will be 'much better with the outside world'.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8
+        },
+        {
+          "id": "world-g20-summit-trump-says-era-of-globalism-over-puti",
+          "section": "world",
+          "headline": "G20 summit: Trump declares end of 'era of globalism,' invites Putin, floats Ivanka as UN envoy",
+          "beat_label": "G20 Summit",
+          "byline": "International & World desk",
+          "body": [
+            "The Trump administration has declared the era of globalism over as it hosts the G20 summit at the president's own golf course in Miami from Dec. 14 to 15, convening world leaders under an America First agenda that includes tariffs against rivals and allies.",
+            "The US prioritized three core themes: unleashing economic prosperity by limiting regulatory burdens, unlocking affordable and secure energy supply chains, and pioneering innovations in AI and other emerging technologies. Under pressure from the other G20 members, a fourth working group on trade, including tariffs and nontariff barriers, was established. The US also excluded South Africa from this year's meetings after boycotting the G20 South Africa summit in November 2025, and invited Russian President Vladimir Putin to Miami despite Russia's continued aggression in Ukraine, contravening the UN Charter.",
+            "According to Bloomberg, President Trump has floated his daughter Ivanka Trump as a possible nominee for UN ambassador.",
+            "The summit risks failing to produce a leaders' declaration, possibly settling for a statement as in recent G20 foreign and finance ministers' meetings. The Think20 (T20) network, organized by the Stimson Center, the Quincy Institute for Responsible Statecraft, and the Brookings Institution, released a communiqué urging energy diversification, AI safeguards, multilateral development bank reform, and a biennial UN-G20+ summit. UN Deputy Secretary-General Amina Mohammed told the T20 summit in November that the UN remains irreplaceable and central to delivering G20 policy goals.",
+            "The T20 communiqué emphasizes that the G20 and broader multilateral system can still deliver, but continued progress requires diverse coalitions, a focus on meaningful results, and continuity from previous ambitious summits. This year's US presidency marks a shift from preceding global South presidencies—South Africa, Brazil, India, and Indonesia (2022–2025)—which focused on inequality, hunger, climate action, and financial architecture reform. The next G20 UK presidency in 2027 has signaled commitment to debt restructuring and mobilizing more international finance for emerging economies."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.15,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 2,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "NPR",
+            "Bloomberg",
+            "PassBlue"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-floats-ivanka-trump-as-possible-un-ambassador-nominee",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "PassBlue",
+              "url": "https://passblue.com/2026/12/13/what-the-g20-summit-means-for-the-un/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "The Trump administration has declared the era of globalism over.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Trump administration hosted the G20 summit at the president's own golf course in Miami.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The G20 summit was held from Dec. 14 to 15.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The summit convened world leaders under an America First agenda.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The America First agenda includes tariffs against rivals and allies.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The US prioritized three core themes: unleashing economic prosperity by limiting regulatory burdens, unlocking affordable and secure energy supply chains, and pioneering innovations in AI and other emerging technologies.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Under pressure from the other G20 members, a fourth working group on trade, including tariffs and nontariff barriers, was established.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The US excluded South Africa from this year's meetings.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The US boycotted the G20 South Africa summit in November 2025.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The US invited Russian President Vladimir Putin to Miami.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Russia's continued aggression in Ukraine contravenes the UN Charter.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "According to Bloomberg, President Trump has floated his daughter Ivanka Trump as a possible nominee for UN ambassador.",
+                "status": "supported",
+                "source_ids": [
+                  "Bloomberg"
+                ]
+              },
+              {
+                "text": "The summit risks failing to produce a leaders' declaration.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The summit may settle for a statement as in recent G20 foreign and finance ministers' meetings.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Think20 (T20) network was organized by the Stimson Center, the Quincy Institute for Responsible Statecraft, and the Brookings Institution.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The T20 network released a communiqué urging energy diversification, AI safeguards, multilateral development bank reform, and a biennial UN-G20+ summit.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "UN Deputy Secretary-General Amina Mohammed told the T20 summit in November that the UN remains irreplaceable and central to delivering G20 policy goals.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The T20 communiqué emphasizes that the G20 and broader multilateral system can still deliver.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The T20 communiqué states that continued progress requires diverse coalitions, a focus on meaningful results, and continuity from previous ambitious summits.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "This year's US presidency marks a shift from preceding global South presidencies—South Africa, Brazil, India, and Indonesia (2022–2025).",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The preceding global South presidencies focused on inequality, hunger, climate action, and financial architecture reform.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The next G20 UK presidency in 2027 has signaled commitment to debt restructuring and mobilizing more international finance for emerging economies.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8,
+          "significance": 0.9,
+          "image": {
+            "url": "static/img/2026-12-13/world-g20-summit-trump-says-era-of-globalism-over-puti.jpg",
+            "alt": "Photograph of Trump National Doral Miami golf course hosting G20 summit",
+            "credit": "Photo: Cfmyers / Wikimedia Commons (CC0)",
+            "license": "CC0",
+            "width": 1000,
+            "height": 602
+          }
+        },
+        {
+          "id": "world-serbia-explosives-factory-blast-death-toll-rises",
+          "section": "world",
+          "headline": "Serbia explosives factory blast death toll rises to 14; thousands displaced",
+          "beat_label": "International Disaster",
+          "byline": "International & World desk",
+          "body": [
+            "The death toll from a series of explosions at an explosives factory in Serbia has risen to 14, with more than 1,700 people injured and over 6,000 residents still displaced from their homes, officials said. The blasts occurred in the early hours of Saturday at the state-owned Prva Iskra factory in Barič, about 30 kilometers southwest of Belgrade. The country's seismological institute recorded more than 10 detonations in 15 minutes, registering as a 2.8-magnitude tremor. The cause remains unclear, and officials have warned against speculation, though acting defense minister has not ruled out the possibility of sabotage.",
+            "The factory's director, Stanoje Biocanin, told state broadcaster RTS that an initial explosion occurred in a building where explosives were dried using an automated process that \"should have been absolutely safe.\" That blast may have sent equipment flying, triggering subsequent explosions in other parts of the facility. Two sources cited by the Financial Times said the plant was holding more explosives than was safe, leading to complaints from unions, though the quantity was not specified. The fire had not been extinguished as of Sunday evening, and some detonations of \"remaining matter\" were still occurring, according to Interim President Aleksandar Čupić.",
+            "Among those caught in the blast was Jovo Starčrvić, whose home was near the factory. He told the BBC he heard glass shatter, saw the factory in flames, and was knocked flat by a second explosion as he tried to warn his mother. He extracted himself from rubble, left the house in his underpants carrying his mother—who suffered broken ribs and a hematoma—and later went back for his clothes. His mother is among more than 200 people still hospitalized. Serbia's Interior Minister Ivica Dačić said the situation was relatively under control but the fire had not yet been extinguished.",
+            "The disaster has drawn attention to Serbia's arms industry, which it inherited from Yugoslavia. Prva Iskra, founded in 1938, manufactures explosive materials for military and civilian use. The factory has experienced previous fatal explosions: in 1996 killing two workers, in 2006 killing three, and it was severely damaged during NATO bombing in 1999. Serbia's arms exports have grown significantly since the war in Ukraine, with the United States as the top destination in 2023–2024, followed by Israel, Slovakia, and Uganda. The Financial Times estimated that about 800 million euros of Serbian ammunition reached Ukraine through third countries since 2022.",
+            "Prime Minister Djuro Macut declared three days of mourning from Sunday. The special prosecutions service leading the investigation has been told they may visit the immediate surroundings but not the factory itself for safety reasons. Residents are banned from entering the evacuation zone, and an exhibition venue in Belgrade is housing displaced families. Public health officials continue to monitor air quality in Barič and advise that tap water is not yet safe to drink. In Obrenovac, the closest municipality, a sports center has become a donation hub; provisions worth more than 2 million euros were donated by citizens and businesses on Saturday. Russia has offered \"fraternal solidarity\" and help."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "NPR",
+            "NYT"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The death toll from a series of explosions at an explosives factory in Serbia has risen to 14.",
+                "status": "supported",
+                "source_ids": [
+                  "officials"
+                ]
+              },
+              {
+                "text": "More than 1,700 people were injured.",
+                "status": "supported",
+                "source_ids": [
+                  "officials"
+                ]
+              },
+              {
+                "text": "Over 6,000 residents are still displaced from their homes.",
+                "status": "supported",
+                "source_ids": [
+                  "officials"
+                ]
+              },
+              {
+                "text": "The blasts occurred in the early hours of Saturday at the state-owned Prva Iskra factory in Barič.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Barič is about 30 kilometers southwest of Belgrade.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The country's seismological institute recorded more than 10 detonations in 15 minutes.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The detonations registered as a 2.8-magnitude tremor.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The cause remains unclear.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Officials have warned against speculation.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The acting defense minister has not ruled out the possibility of sabotage.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The factory's director, Stanoje Biocanin, told state broadcaster RTS that an initial explosion occurred in a building where explosives were dried using an automated process.",
+                "status": "supported",
+                "source_ids": [
+                  "RTS"
+                ]
+              },
+              {
+                "text": "Biocanin said the automated process 'should have been absolutely safe.'",
+                "status": "supported",
+                "source_ids": [
+                  "RTS"
+                ]
+              },
+              {
+                "text": "That blast may have sent equipment flying, triggering subsequent explosions in other parts of the facility.",
+                "status": "supported",
+                "source_ids": [
+                  "RTS"
+                ]
+              },
+              {
+                "text": "Two sources cited by the Financial Times said the plant was holding more explosives than was safe.",
+                "status": "supported",
+                "source_ids": [
+                  "Financial Times"
+                ]
+              },
+              {
+                "text": "The quantity of explosives was not specified.",
+                "status": "supported",
+                "source_ids": [
+                  "Financial Times"
+                ]
+              },
+              {
+                "text": "Unions complained about the quantity of explosives.",
+                "status": "supported",
+                "source_ids": [
+                  "Financial Times"
+                ]
+              },
+              {
+                "text": "The fire had not been extinguished as of Sunday evening.",
+                "status": "supported",
+                "source_ids": [
+                  "Interim President Aleksandar Čupić"
+                ]
+              },
+              {
+                "text": "Some detonations of 'remaining matter' were still occurring as of Sunday evening.",
+                "status": "supported",
+                "source_ids": [
+                  "Interim President Aleksandar Čupić"
+                ]
+              },
+              {
+                "text": "Jovo Starčrvić's home was near the factory.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Starčrvić told the BBC he heard glass shatter.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Starčrvić told the BBC he saw the factory in flames.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Starčrvić told the BBC he was knocked flat by a second explosion as he tried to warn his mother.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Starčrvić extracted himself from rubble.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Starčrvić left the house in his underpants carrying his mother.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "His mother suffered broken ribs and a hematoma.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Starčrvić later went back for his clothes.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "His mother is among more than 200 people still hospitalized.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Serbia's Interior Minister Ivica Dačić said the situation was relatively under control.",
+                "status": "supported",
+                "source_ids": [
+                  "Ivica Dačić"
+                ]
+              },
+              {
+                "text": "Dačić said the fire had not yet been extinguished.",
+                "status": "supported",
+                "source_ids": [
+                  "Ivica Dačić"
+                ]
+              },
+              {
+                "text": "Prva Iskra was founded in 1938.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Prva Iskra manufactures explosive materials for military and civilian use.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The factory experienced a fatal explosion in 1996 killing two workers.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The factory experienced a fatal explosion in 2006 killing three workers.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The factory was severely damaged during NATO bombing in 1999.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Serbia's arms exports have grown significantly since the war in Ukraine.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The United States was the top destination for Serbia's arms exports in 2023–2024.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Israel was a destination for Serbia's arms exports in 2023–2024.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Slovakia was a destination for Serbia's arms exports in 2023–2024.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Uganda was a destination for Serbia's arms exports in 2023–2024.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The Financial Times estimated that about 800 million euros of Serbian ammunition reached Ukraine through third countries since 2022.",
+                "status": "supported",
+                "source_ids": [
+                  "Financial Times"
+                ]
+              },
+              {
+                "text": "Prime Minister Djuro Macut declared three days of mourning from Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The special prosecutions service leading the investigation has been told they may visit the immediate surroundings but not the factory itself for safety reasons.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Residents are banned from entering the evacuation zone.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "An exhibition venue in Belgrade is housing displaced families.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Public health officials continue to monitor air quality in Barič.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Public health officials advise that tap water is not yet safe to drink.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "In Obrenovac, a sports center has become a donation hub.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Provisions worth more than 2 million euros were donated by citizens and businesses on Saturday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Russia has offered 'fraternal solidarity' and help.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "world-israel-s-new-government-faces-protests-new-forei",
+          "section": "world",
+          "headline": "Israel's new government faces protests, foreign minister signals shift on Palestinians",
+          "beat_label": "Israel Politics",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "Israel's new government, led by Prime Minister Gadi Eisenkot, faced its first major protests over the weekend as thousands of right-wing demonstrators took to the streets of Tel Aviv, blocking highways and clashing with police, while a separate rally expressed support for the new administration. The protests came as the country's new foreign minister signaled a potential departure from the policies of the previous government, stating that relations with the Palestinians are not a \"zero-sum game.\"",
+            "Police arrested protesters after they blocked the Ayalon Highway, threw stones, fired pyrotechnics, and burned tires, according to authorities. Four officers were injured. Demonstrators chanted \"death to Arabs\" and smashed car windows, targeting individuals they believed to be Arab. Former Prime Minister Benjamin Netanyahu, who now leads the opposition, called for the protest but did not attend, citing security reasons. His allies, including former national security minister Itamar Ben Gvir, joined the demonstration, with Ben Gvir vowing to \"paralyse the country.\"",
+            "In contrast, thousands of pro-government demonstrators gathered in a separate rally, with one attendee saying, \"Most of the people that are here are praying for peace.\" Eisenkot became prime minister on Thursday after Israel's October legislative elections failed to produce a majority. He formed a minority government with 58 lawmakers voting in favor, 50 against, and 11 abstentions, relying on the support of Arab-led parties. Netanyahu, who led Israel's most far-right government, faces an International Criminal Court arrest warrant for alleged war crimes in Gaza and a corruption trial in Israel.",
+            "The new government has already moved to reverse some of Netanyahu's policies, announcing a state commission of inquiry into the security failures surrounding the Hamas-led attack on October 7, 2023. The new foreign minister's comment that relations with the Palestinians are not a \"zero-sum game\" signals a potential shift. Meanwhile, U.S. President Donald Trump is set to host Eisenkot at his Mar-a-Lago resort next week to discuss Gaza and the ongoing war with Iran. Trump has emphasized continuity, saying Eisenkot has a \"very similar attitude on Iran\" as Netanyahu, but he has also cut the annual $4 billion in military aid to Israel, a move that critics say may not represent a fundamental change in the partnership. Tensions had emerged under Netanyahu, with Trump calling him \"f***ing crazy\" over military actions in Lebanon and Biden accusing him of broken promises. Bipartisan backlash in Washington also led to the removal of language from the 2027 defense budget that would have deepened military cooperation.",
+            "Netanyahu, in a video message played at the protest, called Eisenkot's government \"the most dangerous government\" in Israeli history and accused it of being controlled by Palestinian lawmakers. He claimed the government would make concessions, including allowing Palestinian family reunions and pursuing a Palestinian state, and warned that \"our very existence is at stake.\" He also repeated the claim that the government was formed without a Jewish majority, referring to the support from Arab-led parties.",
+            "Incoming national security minister Yair Golan warned that \"freedom of protest is a fundamental value of Israeli democracy\" but is \"not a licence to incite violence,\" adding that chants like \"death to Arabs\" and threats against elected officials are a red line. The protests underscore the deep divisions in Israeli society as Eisenkot's fragile government navigates domestic challenges and international scrutiny."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.15,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 3,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "Al Jazeera",
+            "NPR",
+            "Reuters",
+            "Middle East Eye"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israels-new-foreign-minister-says-relations-with-palestinians-not-zero-sum-game-2026-12-13/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Israel has a new government led by Prime Minister Gadi Eisenkot.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The government faced its first major protests over the weekend.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Thousands of right-wing demonstrators took to the streets of Tel Aviv.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The demonstrators blocked highways.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The demonstrators clashed with police.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "A separate rally expressed support for the new administration.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The country's new foreign minister signaled a potential departure from the policies of the previous government.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The new foreign minister stated that relations with the Palestinians are not a \"zero-sum game.\"",
+                "status": "supported",
+                "source_ids": [
+                  "the new foreign minister"
+                ]
+              },
+              {
+                "text": "Police arrested protesters.",
+                "status": "supported",
+                "source_ids": [
+                  "authorities"
+                ]
+              },
+              {
+                "text": "The protesters blocked the Ayalon Highway.",
+                "status": "supported",
+                "source_ids": [
+                  "authorities"
+                ]
+              },
+              {
+                "text": "The protesters threw stones.",
+                "status": "supported",
+                "source_ids": [
+                  "authorities"
+                ]
+              },
+              {
+                "text": "The protesters fired pyrotechnics.",
+                "status": "supported",
+                "source_ids": [
+                  "authorities"
+                ]
+              },
+              {
+                "text": "The protesters burned tires.",
+                "status": "supported",
+                "source_ids": [
+                  "authorities"
+                ]
+              },
+              {
+                "text": "Four officers were injured.",
+                "status": "supported",
+                "source_ids": [
+                  "authorities"
+                ]
+              },
+              {
+                "text": "Demonstrators chanted \"death to Arabs\".",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Demonstrators smashed car windows.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Demonstrators targeted individuals they believed to be Arab.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Former Prime Minister Benjamin Netanyahu now leads the opposition.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Netanyahu called for the protest.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Netanyahu did not attend the protest.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Netanyahu cited security reasons for not attending.",
+                "status": "supported",
+                "source_ids": [
+                  "Netanyahu"
+                ]
+              },
+              {
+                "text": "Netanyahu's allies, including former national security minister Itamar Ben Gvir, joined the demonstration.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Itamar Ben Gvir vowed to \"paralyse the country.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Itamar Ben Gvir"
+                ]
+              },
+              {
+                "text": "Thousands of pro-government demonstrators gathered in a separate rally.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "One attendee said, \"Most of the people that are here are praying for peace.\"",
+                "status": "supported",
+                "source_ids": [
+                  "an attendee"
+                ]
+              },
+              {
+                "text": "Eisenkot became prime minister on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Israel's October legislative elections failed to produce a majority.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Eisenkot formed a minority government.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "58 lawmakers voted in favor of the government.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "50 lawmakers voted against.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "11 lawmakers abstained.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The government relies on the support of Arab-led parties.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Netanyahu led Israel's most far-right government.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Netanyahu faces an International Criminal Court arrest warrant for alleged war crimes in Gaza.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Netanyahu faces a corruption trial in Israel.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The new government has moved to reverse some of Netanyahu's policies.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The new government announced a state commission of inquiry into the security failures surrounding the Hamas-led attack on October 7, 2023.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The new foreign minister's comment signals a potential shift.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "U.S. President Donald Trump is set to host Eisenkot at his Mar-a-Lago resort next week.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The meeting will discuss Gaza and the ongoing war with Iran.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump has emphasized continuity.",
+                "status": "supported",
+                "source_ids": [
+                  "Trump"
+                ]
+              },
+              {
+                "text": "Trump said Eisenkot has a \"very similar attitude on Iran\" as Netanyahu.",
+                "status": "supported",
+                "source_ids": [
+                  "Trump"
+                ]
+              },
+              {
+                "text": "Trump cut the annual $4 billion in military aid to Israel.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Critics say the cut may not represent a fundamental change in the partnership.",
+                "status": "supported",
+                "source_ids": [
+                  "critics"
+                ]
+              },
+              {
+                "text": "Tensions had emerged under Netanyahu.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump called Netanyahu \"f***ing crazy\" over military actions in Lebanon.",
+                "status": "supported",
+                "source_ids": [
+                  "Trump"
+                ]
+              },
+              {
+                "text": "Biden accused Netanyahu of broken promises.",
+                "status": "supported",
+                "source_ids": [
+                  "Biden"
+                ]
+              },
+              {
+                "text": "Bipartisan backlash in Washington led to the removal of language from the 2027 defense budget that would have deepened military cooperation.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Netanyahu called Eisenkot's government \"the most dangerous government\" in Israeli history.",
+                "status": "supported",
+                "source_ids": [
+                  "Netanyahu"
+                ]
+              },
+              {
+                "text": "Netanyahu accused the government of being controlled by Palestinian lawmakers.",
+                "status": "supported",
+                "source_ids": [
+                  "Netanyahu"
+                ]
+              },
+              {
+                "text": "Netanyahu claimed the government would make concessions.",
+                "status": "supported",
+                "source_ids": [
+                  "Netanyahu"
+                ]
+              },
+              {
+                "text": "The concessions include allowing Palestinian family reunions.",
+                "status": "supported",
+                "source_ids": [
+                  "Netanyahu"
+                ]
+              },
+              {
+                "text": "The concessions include pursuing a Palestinian state.",
+                "status": "supported",
+                "source_ids": [
+                  "Netanyahu"
+                ]
+              },
+              {
+                "text": "Netanyahu warned that \"our very existence is at stake.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Netanyahu"
+                ]
+              },
+              {
+                "text": "Netanyahu repeated the claim that the government was formed without a Jewish majority.",
+                "status": "supported",
+                "source_ids": [
+                  "Netanyahu"
+                ]
+              },
+              {
+                "text": "The claim refers to the support from Arab-led parties.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Incoming national security minister Yair Golan warned that \"freedom of protest is a fundamental value of Israeli democracy\" but is \"not a licence to incite violence.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Yair Golan"
+                ]
+              },
+              {
+                "text": "Yair Golan added that chants like \"death to Arabs\" and threats against elected officials are a red line.",
+                "status": "supported",
+                "source_ids": [
+                  "Yair Golan"
+                ]
+              },
+              {
+                "text": "The protests underscore the deep divisions in Israeli society.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Eisenkot's government is fragile.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [
+        {
+          "id": "markets-nvidia-scandal-fallout-deepens-investors-warned-",
+          "section": "markets",
+          "headline": "Nvidia faces deepening risks as open-model ban threat looms; analysts warn of trap",
+          "beat_label": "Tech",
+          "byline": "Financial & Markets desk",
+          "body": [
+            "Nvidia investors are confronting a confluence of risks that extend beyond the stock's recent 26% monthly decline, as a new House bill targeting open AI models threatens to disrupt a fast-growing segment of the company's data center business. The TRACE Act, introduced Dec. 9 by Reps. Josh Gottheimer and John Moolenaar, would require platforms such as Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models built by foreign adversaries, putting Chinese open models like Alibaba's Qwen family first in line. Social Capital CEO Chamath Palihapitiya said on the All-In podcast that a law restricting open models would 'crater the stock market,' warning of ransomware attacks if companies are forced to rely on a handful of AI providers. Nvidia, which agreed in September to buy Hugging Face for about $11.9 billion plus up to $1 billion in retention equity, and Meta Platforms, which posts its own open models there, have the most to lose, according to Yahoo Finance. Former White House AI czar David Sacks said an outright ban won't pass but expects a new regulator with know-your-customer checks for open models, which would still hit both companies.",
+            "The regulatory threat lands on the faster-growing part of Nvidia's data center business. In the quarter ended Oct. 25, Nvidia's revenue from AI clouds, industrial and enterprise buyers rose 195% to $47.5 billion, representing 44.1% of data center revenue and growing far faster than sales to hyperscalers, which rose 71%. Many of these buyers lack frontier models of their own and rely on open ones; Nvidia's February 2026 earnings release named inference providers Baseten, DeepInfra, Fireworks AI and Together AI as running open-source models on its Blackwell chips. Rules that make those models harder to get would directly pressure that segment.",
+            "Nvidia's latest 10-Q filing has also spotlighted financial control weaknesses, investigations, potential export control issues, and risks building around its customers and data center partners, according to Yahoo Finance. The stock has lost roughly $2.6 trillion since early October, according to The Motley Fool, and is now trading at 7.4 times forward earnings, a record-low P/E for the company. Yahoo Finance's Brian Sozzi wrote that he would rather own Broadcom, which trades at about 17 times estimated forward earnings but delivered an AI semiconductor revenue explosion of 245%, adjusted earnings per share growth of 101%, $13.3 billion in free cash flow in the quarter, and a $20 billion stock buyback authorization through 2027 with an 11% dividend increase. Sozzi noted that Broadcom supplies custom AI accelerators and networking infrastructure, has no regulatory drama, and that CEO Hock Tan is 'damn good at his job.' He added, 'I am not convinced [Jensen Huang] will be the CEO of Nvidia two years from today.'",
+            "Despite the mounting pressures, analysts at The Motley Fool argue that a total collapse to zero is highly unlikely. Nvidia reported operating cash flow of about $48 billion in its latest quarter, with almost $44 billion left after capital spending, and ended the quarter with $53.5 billion in cash, cash equivalents, and marketable debt securities against $32.4 billion in debt. The company has committed about $390 billion to secure supplies and manufacturing as of Oct. 25, but any changes carry costs. For Nvidia to go to zero, its cash would have to evaporate quickly, profits would have to completely collapse, its technological lead would have to weaken, and its other businesses—gaming, robotics, automotive, networking, edge computing, and software—would have to become nearly worthless, a scenario the outlet described as 'unprecedented in the history of corporate America.'"
+          ],
+          "contested": false,
+          "covered_by": [
+            "Yahoo Finance",
+            "The Motley Fool"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html"
+            },
+            {
+              "outlet": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/13/could-nvidia-really-go-to-usd0-my-honest-answer/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Nvidia's stock recently declined 26% monthly.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "The TRACE Act targets open AI models and threatens to disrupt a fast-growing segment of Nvidia's data center business.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "The TRACE Act was introduced on Dec. 9 by Reps. Josh Gottheimer and John Moolenaar.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "The TRACE Act would require platforms such as Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models built by foreign adversaries.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "The TRACE Act would put Chinese open models like Alibaba's Qwen family first in line.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Social Capital CEO Chamath Palihapitiya said on the All-In podcast that a law restricting open models would 'crater the stock market'.",
+                "status": "supported",
+                "source_ids": [
+                  "All-In podcast",
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Chamath Palihapitiya warned of ransomware attacks if companies are forced to rely on a handful of AI providers.",
+                "status": "supported",
+                "source_ids": [
+                  "All-In podcast",
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Nvidia agreed in September to buy Hugging Face for about $11.9 billion plus up to $1 billion in retention equity.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Meta Platforms posts its own open models on Hugging Face.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Yahoo Finance reported that Nvidia and Meta Platforms have the most to lose from the TRACE Act.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Former White House AI czar David Sacks said an outright ban of open models won't pass but expects a new regulator with know-your-customer checks.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "In the quarter ended Oct. 25, Nvidia's revenue from AI clouds, industrial and enterprise buyers rose 195% to $47.5 billion.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "That revenue represented 44.1% of Nvidia's data center revenue.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sales to hyperscalers rose 71% in the quarter.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Many of these buyers lack frontier models of their own and rely on open ones.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Nvidia's February 2026 earnings release named inference providers Baseten, DeepInfra, Fireworks AI and Together AI as running open-source models on its Blackwell chips.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Rules that make those models harder to get would directly pressure that segment.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Yahoo Finance reported that Nvidia's latest 10-Q filing spotlighted financial control weaknesses, investigations, potential export control issues, and risks around customers and data center partners.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "The Motley Fool reported that Nvidia stock has lost roughly $2.6 trillion since early October.",
+                "status": "supported",
+                "source_ids": [
+                  "The Motley Fool"
+                ]
+              },
+              {
+                "text": "Nvidia is now trading at 7.4 times forward earnings, a record-low P/E for the company.",
+                "status": "supported",
+                "source_ids": [
+                  "The Motley Fool"
+                ]
+              },
+              {
+                "text": "Yahoo Finance's Brian Sozzi wrote that he would rather own Broadcom.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi stated that Broadcom trades at about 17 times estimated forward earnings.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi stated that Broadcom delivered an AI semiconductor revenue explosion of 245%.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi stated that Broadcom delivered adjusted earnings per share growth of 101%.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi stated that Broadcom delivered $13.3 billion in free cash flow in the quarter.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi stated that Broadcom has a $20 billion stock buyback authorization through 2027 with an 11% dividend increase.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi noted that Broadcom supplies custom AI accelerators and networking infrastructure.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi noted that Broadcom has no regulatory drama.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi wrote that CEO Hock Tan is 'damn good at his job'.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Sozzi added that he is not convinced Jensen Huang will be the CEO of Nvidia two years from today.",
+                "status": "supported",
+                "source_ids": [
+                  "Yahoo Finance"
+                ]
+              },
+              {
+                "text": "Analysts at The Motley Fool argue that a total collapse of Nvidia to zero is highly unlikely.",
+                "status": "supported",
+                "source_ids": [
+                  "The Motley Fool"
+                ]
+              },
+              {
+                "text": "Nvidia reported operating cash flow of about $48 billion in its latest quarter.",
+                "status": "supported",
+                "source_ids": [
+                  "The Motley Fool"
+                ]
+              },
+              {
+                "text": "Nvidia had almost $44 billion left after capital spending in the latest quarter.",
+                "status": "supported",
+                "source_ids": [
+                  "The Motley Fool"
+                ]
+              },
+              {
+                "text": "Nvidia ended the quarter with $53.5 billion in cash, cash equivalents, and marketable debt securities against $32.4 billion in debt.",
+                "status": "supported",
+                "source_ids": [
+                  "The Motley Fool"
+                ]
+              },
+              {
+                "text": "Nvidia committed about $390 billion to secure supplies and manufacturing as of Oct. 25.",
+                "status": "supported",
+                "source_ids": [
+                  "The Motley Fool"
+                ]
+              },
+              {
+                "text": "The Motley Fool described a scenario for Nvidia going to zero requiring its cash to evaporate quickly, profits to collapse, technological lead to weaken, and other businesses to become nearly worthless, calling it 'unprecedented in the history of corporate America'.",
+                "status": "supported",
+                "source_ids": [
+                  "The Motley Fool"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8,
+          "significance": 0.711,
+          "image": {
+            "url": "static/img/2026-12-02/politics-nvidia-ceo-huang-testifies-before-congress-over.jpg",
+            "alt": "Photograph of Nvidia corporate headquarters building",
+            "credit": "Photo: VQTCS / Wikimedia Commons (CC BY 4.0)",
+            "license": "CC BY 4.0",
+            "width": 1000,
+            "height": 562
+          }
+        }
+      ],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,066.17",
+            "chg": "−4.53%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,4.8 15.2,7.1 22.0,6.1 28.8,6.0 35.7,12.5 42.5,11.9"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "23,587.96",
+            "chg": "−4.46%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,6.0 15.2,8.7 22.0,7.2 28.8,6.9 35.7,12.5 42.5,10.6"
+          },
+          {
+            "sym": "Dow",
+            "val": "48,993.88",
+            "chg": "−4.42%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,3.5 15.2,5.2 22.0,3.6 28.8,3.6 35.7,11.7 42.5,12.5"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,646.16",
+            "chg": "−4.86%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,2.0 15.2,5.9 22.0,6.7 28.8,5.1 35.7,11.9 42.5,12.5"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "4.88%",
+            "chg": "-19 bp",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,4.6 15.2,5.6 22.0,5.6 28.8,9.4 35.7,9.9 42.5,12.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$77.50",
+            "chg": "−5.01%",
+            "dir": "down",
+            "spark": "1.5,3.0 9.7,1.5 17.9,2.1 26.1,2.3 34.3,12.5 42.5,11.9"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,734.30",
+            "chg": "−1.33%",
+            "dir": "down",
+            "spark": "1.5,4.3 9.7,2.3 17.9,1.5 26.1,10.6 34.3,11.0 42.5,12.5"
+          },
+          {
+            "sym": "BTC",
+            "val": "$47,170",
+            "chg": "−0.27%",
+            "dir": "down",
+            "spark": "1.5,11.2 9.7,1.5 17.9,12.5 26.1,12.3 34.3,10.2 42.5,11.6"
+          },
+          {
+            "sym": "VIX",
+            "val": "23.2",
+            "chg": "+25.9%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,8.0 15.2,5.7 22.0,7.7 28.8,9.3 35.7,1.5 42.5,5.7"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "TSLA",
+            "chg": "−17.8%",
+            "dir": "down"
+          },
+          {
+            "sym": "NVDA",
+            "chg": "−15.9%",
+            "dir": "down"
+          },
+          {
+            "sym": "AMD",
+            "chg": "−8.19%",
+            "dir": "down"
+          },
+          {
+            "sym": "GOOGL",
+            "chg": "−7.81%",
+            "dir": "down"
+          },
+          {
+            "sym": "MSFT",
+            "chg": "−7.69%",
+            "dir": "down"
+          },
+          {
+            "sym": "BA",
+            "chg": "−7.54%",
+            "dir": "down"
+          }
+        ],
+        "as_of": "8:59 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-manchester-united-in-relegation-zone-after-defea",
+          "section": "sports",
+          "headline": "Manchester United in relegation zone after defeat to Crystal Palace",
+          "beat_label": "Premier League",
+          "byline": "Sports desk",
+          "body": [
+            "Manchester United remain in the Premier League relegation zone after a 2-1 defeat at bottom club Crystal Palace on Sunday, leaving them level on points with the Eagles and deepening fears of relegation. Jean-Philippe Mateta scored twice for Palace, while Bryan Mbeumo pulled one back for United, but the visitors’ defensive frailties and missed chances continued a pattern that has seen them take just 11 points from 15 matches.",
+            "The match encapsulated a shambolic season, with United’s only fit senior centre-backs, Harry Maguire and 20-year-old Ayden Heaven, colliding with each other early in the second half. Heaven then dawdled on a loose ball, gifting Palace a second goal, and was substituted four minutes later. United have now conceded in 18 consecutive matches across all competitions, their longest run without a clean sheet since February 1964, and have the joint-worst conversion rate in the Premier League at 6.5%.",
+            "Manager Mauricio Pochettino, who has lost four of his first five league games in charge—matching the club’s worst start by a manager since 1921—insisted his side were the better team but acknowledged the need to improve collectively. “I think we have enough quality to be in a different place,” he said. “Now it’s not to denounce, it’s about working hard and try to keep believing. We cannot give up.” He defended Heaven and striker Joshua Zirkzee, who missed a gilt-edged chance in the first half.",
+            "Former United striker Wayne Rooney told BBC Sport: “The manager has changed but it is the same problems, the same old mistakes – conceding way too many goals and not scoring enough. A lot of them just aren’t good enough.” Former midfielder Owen Hargreaves added on TNT Sports: “At some point you have to stop conceding goals. They can’t win if they let two goals in every time.” Danny Murphy, speaking on BBC Match of the Day, said: “The basics just aren’t being done. They have got a hell of a fight on their hands.”",
+            "United face a daunting trip to current champions Arsenal on 20 December, followed by home matches against Nottingham Forest and Sunderland. With no new signings possible until January, Pochettino must rely on his current squad to avoid the ignominy of being bottom of the table on Christmas Day—a position from which only four of 34 Premier League clubs have survived. The prospect of relegation, once unthinkable, is now very real."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "CBS Sports"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "CBS Sports",
+              "url": "https://www.cbssports.com/soccer/news/mauricio-pochettinos-manchester-united-look-frozen-in-the-face-of-relegation-after-crystal-palace-defeat/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Manchester United remain in the Premier League relegation zone after a 2-1 defeat at bottom club Crystal Palace on Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Manchester United are level on points with Crystal Palace.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Jean-Philippe Mateta scored twice for Crystal Palace.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bryan Mbeumo pulled one back for Manchester United.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Manchester United have taken just 11 points from 15 matches.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Manchester United's only fit senior centre-backs are Harry Maguire and 20-year-old Ayden Heaven.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Harry Maguire and Ayden Heaven collided with each other early in the second half.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Ayden Heaven dawdled on a loose ball, gifting Crystal Palace a second goal.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Ayden Heaven was substituted four minutes after the incident.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Manchester United have conceded in 18 consecutive matches across all competitions.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Manchester United's run without a clean sheet is their longest since February 1964.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Manchester United have the joint-worst conversion rate in the Premier League at 6.5%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Mauricio Pochettino has lost four of his first five league games in charge of Manchester United.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Pochettino's start matches the club's worst start by a manager since 1921.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Mauricio Pochettino insisted his side were the better team.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Pochettino acknowledged the need to improve collectively.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Pochettino said: 'I think we have enough quality to be in a different place.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Pochettino said: 'Now it’s not to denounce, it’s about working hard and try to keep believing.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Pochettino said: 'We cannot give up.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Pochettino defended Heaven and striker Joshua Zirkzee.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joshua Zirkzee missed a gilt-edged chance in the first half.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Wayne Rooney told BBC Sport: 'The manager has changed but it is the same problems, the same old mistakes – conceding way too many goals and not scoring enough.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC Sport"
+                ]
+              },
+              {
+                "text": "Wayne Rooney told BBC Sport: 'A lot of them just aren’t good enough.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC Sport"
+                ]
+              },
+              {
+                "text": "Owen Hargreaves added on TNT Sports: 'At some point you have to stop conceding goals.'",
+                "status": "supported",
+                "source_ids": [
+                  "TNT Sports"
+                ]
+              },
+              {
+                "text": "Owen Hargreaves added on TNT Sports: 'They can’t win if they let two goals in every time.'",
+                "status": "supported",
+                "source_ids": [
+                  "TNT Sports"
+                ]
+              },
+              {
+                "text": "Danny Murphy, speaking on BBC Match of the Day, said: 'The basics just aren’t being done.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC Match of the Day"
+                ]
+              },
+              {
+                "text": "Danny Murphy, speaking on BBC Match of the Day, said: 'They have got a hell of a fight on their hands.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC Match of the Day"
+                ]
+              },
+              {
+                "text": "Manchester United face a trip to current champions Arsenal on 20 December.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Manchester United have home matches against Nottingham Forest and Sunderland after the Arsenal game.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "No new signings are possible for Manchester United until January.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Only four of 34 Premier League clubs have survived from being bottom of the table on Christmas Day.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8,
+          "significance": 0.65,
+          "image": {
+            "url": "static/img/2026-12-13/sports-manchester-united-in-relegation-zone-after-defea.jpg",
+            "alt": "Photograph of Manchester United football team during Premier League match",
+            "credit": "Photo: Own work / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1000,
+            "height": 750
+          }
+        },
+        {
+          "id": "sports-harry-kane-wins-bbc-sports-personality-of-the-ye",
+          "section": "sports",
+          "headline": "Harry Kane wins BBC Sports Personality of the Year 2026",
+          "beat_label": "Sports Awards",
+          "byline": "Sports desk",
+          "body": [
+            "England captain Harry Kane has been named BBC Sports Personality of the Year 2026. The 33-year-old Bayern Munich striker became only the fifth Englishman in history to win the Ballon d'Or in October, following a prolific year for club and country. He joins Bobby Moore, Paul Gascoigne, Michael Owen, David Beckham and Ryan Giggs as the sixth male footballer to win the main Sports Personality of the Year award.",
+            "Kane led England to a third-place finish at the World Cup in the summer, scoring six goals as Thomas Tuchel's side reached the semi-finals in the United States. He also scored in wins against Croatia and Spain in November to help England top their Nations League group, becoming the men's team's all-time leading appearance-maker in the process. For Bayern Munich last season, Kane scored 61 goals in 51 club matches — the most a player has ever scored for the German giants in one campaign, 19 more than any other player in Europe's top five leagues, and equalling Cristiano Ronaldo's record scoring campaign for Real Madrid in 2014-15. Including England matches, Kane scored 73 goals and provided eight assists in 65 matches during the 2025-26 season. He won the German double with Bayern, who were beaten by eventual winners Paris St-Germain in the Champions League semi-finals.",
+            "Accepting the award via videolink from Munich, Kane said: \"Thank you so much. I have got the kids here celebrating. A big thank you to both my teams - Bayern Munich and England - and all my team-mates. It wouldn't be possible without them. I'm extremely proud to be a part of their teams. My coaches, Vincent Kompany and Thomas Tuchel, all play a big role in my success. To be captain of the England team is my biggest dream. I am so proud to do it every time.\" He dedicated the award \"to my family, my parents, my brother who is there tonight, my wife Kate, who is my biggest supporter and all the people behind the scenes who make my career what it is. I am extremely proud to share this moment with them.\" Earlier in the evening, Kane was also named BBC Men's Footballer of the Year, winning a public vote from a five-player shortlist that also included Jude Bellingham, Kylian Mbappe, Rodri and Lamine Yamal.",
+            "Kane made a fast start to the current campaign, scoring eight goals and registering 11 assists in 14 games in all competitions, but will be out for \"the next few months\" after undergoing surgery on tearing his ankle ligaments during a match for Bayern in November. Next year, he will hope to lead England at the Nations League Finals before they bid to end a 62-year wait for a major trophy at the home European Championships in 2028. Athlete Amy Hunt was runner-up in the public vote, with skeleton racer Matt Weston third.",
+            "In other awards, Scottish swimmer Archie Goodburn received the Helen Rollason Award for outstanding achievement in the face of adversity. Goodburn, 25, was diagnosed with three inoperable brain tumours in 2024. His impassioned plea on BBC Breakfast in August for more resources for brain cancer research led to a meeting with Prime Minister Andy Burnham, who subsequently announced a new national brain cancer clinical lead and a review of progress in the sector. Former boxer Katie Taylor, 40, was honoured with the Lifetime Achievement award. The two-weight undisputed world champion retired in September after beating Flora Pili in front of 83,000 people at Dublin's Croke Park, ending a career that began when women's boxing was illegal in Ireland."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Harry Kane has been named BBC Sports Personality of the Year 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Harry Kane is 33 years old.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Harry Kane is a Bayern Munich striker.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Harry Kane became the fifth Englishman in history to win the Ballon d'Or in October.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Harry Kane is the sixth male footballer to win the main Sports Personality of the Year award.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Bobby Moore, Paul Gascoigne, Michael Owen, David Beckham and Ryan Giggs are the other male footballers to have won the main Sports Personality of the Year award.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane led England to a third-place finish at the World Cup in the summer.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane scored six goals at the World Cup.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Thomas Tuchel's side reached the semi-finals in the United States.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane scored in wins against Croatia and Spain in November.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Those wins helped England top their Nations League group.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane became the men's team's all-time leading appearance-maker.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "For Bayern Munich last season, Kane scored 61 goals in 51 club matches.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "61 goals is the most a player has ever scored for Bayern Munich in one campaign.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane scored 19 more goals than any other player in Europe's top five leagues.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane equalled Cristiano Ronaldo's record scoring campaign for Real Madrid in 2014-15.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Including England matches, Kane scored 73 goals and provided eight assists in 65 matches during the 2025-26 season.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane won the German double with Bayern.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Bayern were beaten by eventual winners Paris St-Germain in the Champions League semi-finals.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane accepted the award via videolink from Munich.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane said: 'Thank you so much. I have got the kids here celebrating. A big thank you to both my teams - Bayern Munich and England - and all my team-mates. It wouldn't be possible without them. I'm extremely proud to be a part of their teams. My coaches, Vincent Kompany and Thomas Tuchel, all play a big role in my success. To be captain of the England team is my biggest dream. I am so proud to do it every time.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane dedicated the award 'to my family, my parents, my brother who is there tonight, my wife Kate, who is my biggest supporter and all the people behind the scenes who make my career what it is. I am extremely proud to share this moment with them.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Earlier in the evening, Kane was also named BBC Men's Footballer of the Year.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane won a public vote from a five-player shortlist that also included Jude Bellingham, Kylian Mbappe, Rodri and Lamine Yamal.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane made a fast start to the current campaign, scoring eight goals and registering 11 assists in 14 games in all competitions.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kane will be out for 'the next few months' after undergoing surgery on tearing his ankle ligaments during a match for Bayern in November.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Next year, he will hope to lead England at the Nations League Finals.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "England will bid to end a 62-year wait for a major trophy at the home European Championships in 2028.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Athlete Amy Hunt was runner-up in the public vote.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Skeleton racer Matt Weston was third.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Scottish swimmer Archie Goodburn received the Helen Rollason Award for outstanding achievement in the face of adversity.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Archie Goodburn is 25 years old.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Goodburn was diagnosed with three inoperable brain tumours in 2024.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "His impassioned plea on BBC Breakfast in August for more resources for brain cancer research led to a meeting with Prime Minister Andy Burnham.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Andy Burnham subsequently announced a new national brain cancer clinical lead and a review of progress in the sector.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Former boxer Katie Taylor, 40, was honoured with the Lifetime Achievement award.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Katie Taylor is a two-weight undisputed world champion.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Katie Taylor retired in September after beating Flora Pili in front of 83,000 people at Dublin's Croke Park.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Katie Taylor's career began when women's boxing was illegal in Ireland.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": [
+        {
+          "id": "health-science-ash-2026-promising-data-on-myeloma-sickle-cell-a",
+          "section": "health-science",
+          "headline": "ASH 2026: Myeloma Quadruplet Shows 65% Risk Reduction, FMT Capsules Cut GVHD, Leaders Warn of Funding Threats",
+          "beat_label": "Medical Conference",
+          "byline": "Health & Science desk",
+          "body": [
+            "The 2026 American Society of Hematology (ASH) Annual Meeting in New Orleans featured promising clinical data on multiple myeloma, sickle cell disease, and fecal microbiota transplantation, while leaders including former NIH director Francis Collins warned that federal grant cuts and political pressures threaten the future of biomedical research.",
+            "In multiple myeloma, the randomized ADVANCE trial led by the University of Miami Sylvester Comprehensive Cancer Center found that adding daratumumab to the three-drug KRd regimen (carfilzomib, lenalidomide, dexamethasone) was associated with a 65% lower relative hazard of disease progression or death at a median follow-up of 26.7 months. Among 288 newly diagnosed patients, 54.7% receiving the quadruplet achieved minimal residual disease (MRD) negativity with a very good partial response or better, compared with 27.9% on three drugs. The four-drug combination also maintained 81% progression-free survival at six years in a separate DARZALEX FASPRO quadruplet study. A short-course immunotherapy regimen eliminated detectable multiple myeloma in 92% of patients in another trial. However, Clinical Trials Arena reported that a diversity gap in myeloma trial enrollment clouds the interpretation of major progression-free survival gains.",
+            "In sickle cell disease, excitement surrounded Beam Therapeutics’ investigational base-editing candidate, presented at the meeting. No further efficacy or safety details were available from the source material.",
+            "A randomized trial from Fred Hutch Cancer Center tested fecal microbiota transplant (FMT) capsules in patients undergoing allogeneic stem cell transplantation. Those who received three FMT capsules daily for seven days were roughly half as likely to develop high-grade or severe graft versus host disease (GVHD) compared with placebo recipients. Dr. Mikkael Sekeres, chief of hematology at the University of Miami, called the reduction major but said the finding requires confirmation in larger trials.",
+            "Incyte’s pipeline drug ‘989 showed strong results in an early-stage study for previously untreated myelofibrosis, a bone marrow cancer, boosting its chances as a potential new treatment.",
+            "ASH leaders and Francis Collins spoke about the impact of federal grant cuts and political interference on scientific progress, warning that the current climate represents the worst of times for research funding. The meeting also included a virtual recap scheduled for Thursday."
+          ],
+          "contested": false,
+          "covered_by": [
+            "STAT",
+            "Google News",
+            "Clinical Trials Arena",
+            "University of Miami",
+            "The American Journal of Managed Care"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "STAT",
+              "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss"
+            },
+            {
+              "outlet": "Google News",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtaXRhVUxhZzA1NnpHS3FhNkRQeDhZbzhJdEVPRFFKTTJhdXM2TjMtWDNoRmJ5UmR0SGNQWEhsM080WWwwS2ZkRTVyWlQwdkNhekFReG9ROXF0Wk1lTXQzRjBnOHdyQTQ5Z1lBTjNydENDcmpvMHZDMUJZMzNkSmJid1k2cF9XWndfVWhEV0xqYk0?oc=5"
+            },
+            {
+              "outlet": "Clinical Trials Arena",
+              "url": "https://www.clinicaltrialsarena.com/news/ash-2026-myeloma-trial-diversity-gap-clouds-major-pfs-gains/"
+            },
+            {
+              "outlet": "University of Miami",
+              "url": "https://news.med.miami.edu/four-drug-multiple-myeloma-treatment-advance-trial/"
+            },
+            {
+              "outlet": "The American Journal of Managed Care",
+              "url": "https://www.ajmc.com/view/worst-of-times-collins-ash-leaders-say-grant-cuts-politics-threaten-science"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The 2026 American Society of Hematology (ASH) Annual Meeting was held in New Orleans.",
+                "status": "supported",
+                "source_ids": [
+                  "ASH Annual Meeting"
+                ]
+              },
+              {
+                "text": "The 2026 ASH Annual Meeting featured clinical data on multiple myeloma, sickle cell disease, and fecal microbiota transplantation.",
+                "status": "supported",
+                "source_ids": [
+                  "ASH Annual Meeting"
+                ]
+              },
+              {
+                "text": "Leaders including former NIH director Francis Collins warned that federal grant cuts and political pressures threaten the future of biomedical research.",
+                "status": "supported",
+                "source_ids": [
+                  "ASH leaders and Francis Collins"
+                ]
+              },
+              {
+                "text": "The randomized ADVANCE trial was led by the University of Miami Sylvester Comprehensive Cancer Center.",
+                "status": "supported",
+                "source_ids": [
+                  "University of Miami Sylvester Comprehensive Cancer Center"
+                ]
+              },
+              {
+                "text": "Adding daratumumab to the three-drug KRd regimen (carfilzomib, lenalidomide, dexamethasone) was associated with a 65% lower relative hazard of disease progression or death at a median follow-up of 26.7 months.",
+                "status": "supported",
+                "source_ids": [
+                  "ADVANCE trial"
+                ]
+              },
+              {
+                "text": "Among 288 newly diagnosed patients, 54.7% receiving the quadruplet achieved minimal residual disease (MRD) negativity with a very good partial response or better.",
+                "status": "supported",
+                "source_ids": [
+                  "ADVANCE trial"
+                ]
+              },
+              {
+                "text": "Among 288 newly diagnosed patients, 27.9% on three drugs achieved MRD negativity with a very good partial response or better.",
+                "status": "supported",
+                "source_ids": [
+                  "ADVANCE trial"
+                ]
+              },
+              {
+                "text": "In a separate DARZALEX FASPRO quadruplet study, the four-drug combination maintained 81% progression-free survival at six years.",
+                "status": "supported",
+                "source_ids": [
+                  "DARZALEX FASPRO quadruplet study"
+                ]
+              },
+              {
+                "text": "A short-course immunotherapy regimen eliminated detectable multiple myeloma in 92% of patients in another trial.",
+                "status": "supported",
+                "source_ids": [
+                  "Another trial presented at ASH"
+                ]
+              },
+              {
+                "text": "Clinical Trials Arena reported that a diversity gap in myeloma trial enrollment clouds the interpretation of major progression-free survival gains.",
+                "status": "supported",
+                "source_ids": [
+                  "Clinical Trials Arena"
+                ]
+              },
+              {
+                "text": "Beam Therapeutics’ investigational base-editing candidate was presented at the meeting.",
+                "status": "supported",
+                "source_ids": [
+                  "ASH Annual Meeting"
+                ]
+              },
+              {
+                "text": "No further efficacy or safety details were available from the source material regarding Beam’s base-editing candidate.",
+                "status": "supported",
+                "source_ids": [
+                  "Source material (article)"
+                ]
+              },
+              {
+                "text": "A randomized trial from Fred Hutch Cancer Center tested fecal microbiota transplant (FMT) capsules in patients undergoing allogeneic stem cell transplantation.",
+                "status": "supported",
+                "source_ids": [
+                  "Fred Hutch Cancer Center"
+                ]
+              },
+              {
+                "text": "Those who received three FMT capsules daily for seven days were roughly half as likely to develop high-grade or severe graft versus host disease (GVHD) compared with placebo recipients.",
+                "status": "supported",
+                "source_ids": [
+                  "Fred Hutch Cancer Center trial"
+                ]
+              },
+              {
+                "text": "Dr. Mikkael Sekeres is chief of hematology at the University of Miami.",
+                "status": "supported",
+                "source_ids": [
+                  "Dr. Mikkael Sekeres"
+                ]
+              },
+              {
+                "text": "Dr. Mikkael Sekeres called the reduction major but said the finding requires confirmation in larger trials.",
+                "status": "supported",
+                "source_ids": [
+                  "Dr. Mikkael Sekeres"
+                ]
+              },
+              {
+                "text": "Incyte’s pipeline drug ‘989 showed strong results in an early-stage study for previously untreated myelofibrosis.",
+                "status": "supported",
+                "source_ids": [
+                  "Incyte"
+                ]
+              },
+              {
+                "text": "Myelofibrosis is a bone marrow cancer.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "ASH leaders and Francis Collins spoke about the impact of federal grant cuts and political interference on scientific progress.",
+                "status": "supported",
+                "source_ids": [
+                  "ASH leaders and Francis Collins"
+                ]
+              },
+              {
+                "text": "They warned that the current climate represents the worst of times for research funding.",
+                "status": "supported",
+                "source_ids": [
+                  "ASH leaders and Francis Collins"
+                ]
+              },
+              {
+                "text": "The meeting included a virtual recap scheduled for Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "ASH Annual Meeting"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8,
+          "significance": 0.7,
+          "image": {
+            "url": "static/img/2026-12-13/health-science-ash-2026-promising-data-on-myeloma-sickle-cell-a.jpg",
+            "alt": "Photograph of Ernest N. Morial Convention Center in New Orleans",
+            "credit": "Photo: Collision Conf / Wikimedia Commons (CC BY 2.0)",
+            "license": "CC BY 2.0",
+            "width": 1000,
+            "height": 666
+          }
+        },
+        {
+          "id": "health-science-scientists-unlock-recipe-for-cancer-drug-taxol-p",
+          "section": "health-science",
+          "headline": "Scientists unlock complete biological recipe for cancer drug taxol, produce it in tobacco plants",
+          "beat_label": "Biotechnology",
+          "byline": "Health & Science desk",
+          "body": [
+            "Researchers at the University of Copenhagen have identified the complete biological pathway for producing the cancer drug taxol (paclitaxel) and successfully engineered tobacco plants to manufacture the compound, according to a study published December 12, 2026, in Nature Chemical Biology. The breakthrough could lead to more efficient and affordable production methods for the drug, which is used to treat breast, ovarian, and lung cancer.",
+            "Taxol was originally discovered in yew trees, which naturally produce the compound in their bark. Current manufacturing methods involve extracting related compounds from plants and transforming them into the finished drug through a lengthy series of complex chemical reactions, a process that contributes to the drug's high cost. Until now, the precise sequence of biological reactions enabling yew trees to manufacture taxol had never been fully established.",
+            "The research team, led by Professor Sotirios Kampranis from the Department of Plant and Environmental Sciences, identified genes in yew trees thought to be involved in making taxol and transferred more than 20 of them into a tobacco species known as Nicotiana benthamiana. The genetically engineered tobacco plants generated taxol at levels comparable to those occurring naturally in yew bark. \"The tobacco plant is an effective platform for growing taxol because it provides the same cellular environment as the yew tree but is a lot faster to grow and easier to engineer,\" Kampranis said.",
+            "Before tobacco plants can become a practical commercial source of taxol, researchers must find a way to permanently integrate the necessary yew tree genes into the plants' genetic makeup, eliminating the need to repeatedly introduce the genes. \"That is the next major challenge. Large-scale production, for example in greenhouses, requires stable plants that permanently contain the yew genes, so that we do not have to introduce them every time,\" Kampranis said. The complete pathway also opens the door to alternative production systems, including yeast fermentation. \"Now that we have the crucial blueprint for biosynthetic taxol production, there is potential to produce it in many different ways. We also see fermented yeast cells as a promising solution,\" Kampranis added.",
+            "The discovery could help reduce production costs and improve access to taxol, particularly in low-income countries where treatment affordability remains a major barrier. \"In Denmark, hospitals and patients are not as dependent on low-cost taxol. But in many other parts of the world, affordable taxol treatment is crucial. Our discovery could ultimately contribute to cheaper taxol, making treatment more accessible in low-income countries,\" Kampranis concluded."
+          ],
+          "contested": false,
+          "covered_by": [
+            "ScienceDaily"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Researchers at the University of Copenhagen have identified the complete biological pathway for producing the cancer drug taxol (paclitaxel).",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Researchers at the University of Copenhagen successfully engineered tobacco plants to manufacture taxol.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "The study was published December 12, 2026, in Nature Chemical Biology.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Taxol is used to treat breast, ovarian, and lung cancer.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Taxol was originally discovered in yew trees.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Yew trees naturally produce taxol in their bark.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Current manufacturing methods involve extracting related compounds from plants and transforming them into the finished drug through a lengthy series of complex chemical reactions.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "The current manufacturing process contributes to the drug's high cost.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Until now, the precise sequence of biological reactions enabling yew trees to manufacture taxol had never been fully established.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "The research team was led by Professor Sotirios Kampranis from the Department of Plant and Environmental Sciences.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "The research team identified genes in yew trees thought to be involved in making taxol.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "The research team transferred more than 20 of those genes into a tobacco species known as Nicotiana benthamiana.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "The genetically engineered tobacco plants generated taxol at levels comparable to those occurring naturally in yew bark.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Professor Sotirios Kampranis said: 'The tobacco plant is an effective platform for growing taxol because it provides the same cellular environment as the yew tree but is a lot faster to grow and easier to engineer.'",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Before tobacco plants can become a practical commercial source of taxol, researchers must find a way to permanently integrate the necessary yew tree genes into the plants' genetic makeup.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Permanent integration would eliminate the need to repeatedly introduce the genes.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Professor Sotirios Kampranis said: 'That is the next major challenge. Large-scale production, for example in greenhouses, requires stable plants that permanently contain the yew genes, so that we do not have to introduce them every time.'",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "The complete pathway also opens the door to alternative production systems, including yeast fermentation.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Professor Sotirios Kampranis said: 'Now that we have the crucial blueprint for biosynthetic taxol production, there is potential to produce it in many different ways. We also see fermented yeast cells as a promising solution.'",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "The discovery could help reduce production costs and improve access to taxol.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Treatment affordability remains a major barrier in low-income countries.",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              },
+              {
+                "text": "Professor Sotirios Kampranis said: 'In Denmark, hospitals and patients are not as dependent on low-cost taxol. But in many other parts of the world, affordable taxol treatment is crucial. Our discovery could ultimately contribute to cheaper taxol, making treatment more accessible in low-income countries.'",
+                "status": "supported",
+                "source_ids": [
+                  "Nature Chemical Biology"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.65
+        }
+      ]
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": [
+        {
+          "id": "tech-ai-efforts-to-prevent-nvidia-ai-chips-from-reaching",
+          "section": "tech-ai",
+          "headline": "Efforts to prevent Nvidia AI chips from reaching China intensify",
+          "beat_label": "Chip Export Controls",
+          "byline": "Tech / AI desk",
+          "body": [
+            "Efforts to prevent Nvidia's advanced AI chips from reaching China are intensifying, with new evidence emerging of alleged smuggling and diversion networks. A Washington, D.C.-based nonprofit, C4ADS (Center for Advanced Defense Studies), has released a report mapping three pathways for restricted Nvidia chips to reach China, calling the publicly known cases \"the tip of the iceberg.\" Separately, a deleted GitHub bug report suggests that Chinese tech giant Baidu trained an AI model on an estimated 6,144 banned Nvidia B300 Blackwell Ultra GPUs, using the alias \"B30Z\" to disguise the hardware.",
+            "C4ADS's September report details three routes for restricted chips. The first involves direct purchases by universities and research institutions, with records showing at least 56 restricted chips worth $1.7 million bought between July 2025 and January 2026, often bundled into larger contracts. The second route is transshipment through third countries: C4ADS identified 50 export shipments worth about $13.4 million moving through Vietnam, India, and Malaysia to Hong Kong and China between 2023 and 2025. The third route disguises the buyer through shell companies in friendly jurisdictions, with C4ADS citing Megaspeed, a Singapore-based company that imported $4.6 billion in Nvidia chips from 2022 to 2025, as an example. Megaspeed has denied wrongdoing, and Nvidia has said it has not found evidence of illicit transfers. C4ADS executive director Varun Vira described Megaspeed as a company \"pretending not to be a Chinese company\" and serving as a conduit to Chinese state services. He expects such cutouts to spread beyond Singapore and Malaysia, possibly to Kenya.",
+            "The Baidu incident came to light when an OpenAI researcher noticed that a developer working on Baidu's PaddlePaddle AI framework had posted bug reports on GitHub mentioning a \"B30Z\" cluster of 768 servers, then deleted those lines minutes later. At eight GPUs per node, the total is 6,144 GPUs, three times the 2,048 Nvidia H800s used by Chinese AI firm DeepSeek to train its V3 model. B30Z is not an official Nvidia name; Chinese companies often use aliases for restricted chips, such as Alibaba's \"L20D\" for B300s. Additional clues include a compute feature version number (SM 10.3) that Nvidia only assigns to the B300 and its sibling GB300, and memory capacity of 275GB per chip, close to the B300's 288GB. The chips were used to train Baidu's ERNIE-5.5-Omni-Flash model, a sibling of the ERNIE 5.5 Flash model released in November.",
+            "Current U.S. export controls bar Nvidia from selling data-center Blackwell chips, including the B300, to China. The only legal way for a Chinese company to use such chips is by renting servers abroad, though the U.S. recently moved to restrict even that access. Smuggling is known to occur: black-market B300 racks have reached $2.8 million, Taiwan indicted individuals earlier this year for attempting to route 64 B300 servers through Japan to China, and B300s were reported inside state-owned China Telecom's network in October. Nvidia has said chip smuggling is \"a drop in the bucket,\" but the true volume is difficult to quantify. C4ADS's report says its figures \"almost certainly understate\" the actual volume of diverted chips.",
+            "C4ADS, which employs 60 to 70 people and had revenue of about $15.2 million in 2024, routinely briefs law enforcement, regulators, banks, and journalists. Vira said the organization works across U.S. and allied governments and would never work for authoritarian ones. He also said he is wary of scaling too fast, stating, \"I never want to be Blackwater.\" Looking ahead, C4ADS said in a note that entities linked to Foxconn appear among intermediaries in the transshipment pathway and \"merit a closer look,\" adding that there are \"plenty of threads we could pull.\""
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.2,
+            "tilt_pill": "Coverage tilts slightly center-right",
+            "spread": {
+              "liberal": 0,
+              "center": 2,
+              "conservative": 1
+            }
+          },
+          "covered_by": [
+            "TechCrunch",
+            "WSJ",
+            "Tom's Hardware"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+            },
+            {
+              "outlet": "WSJ",
+              "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+              "lean": 0.2,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "C4ADS released a report mapping three pathways for restricted Nvidia chips to reach China.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "C4ADS called the publicly known cases 'the tip of the iceberg.'",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "A deleted GitHub bug report suggests that Chinese tech giant Baidu trained an AI model on an estimated 6,144 banned Nvidia B300 Blackwell Ultra GPUs, using the alias 'B30Z' to disguise the hardware.",
+                "status": "supported",
+                "source_ids": [
+                  "GitHub bug report",
+                  "OpenAI researcher"
+                ]
+              },
+              {
+                "text": "C4ADS's September report details three routes for restricted chips: direct purchases, transshipment, and shell companies.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "Records show at least 56 restricted chips worth $1.7 million bought between July 2025 and January 2026, often bundled into larger contracts.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "C4ADS identified 50 export shipments worth about $13.4 million moving through Vietnam, India, and Malaysia to Hong Kong and China between 2023 and 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "C4ADS cites Megaspeed, a Singapore-based company that imported $4.6 billion in Nvidia chips from 2022 to 2025, as an example of disguising the buyer through shell companies.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "Megaspeed has denied wrongdoing.",
+                "status": "supported",
+                "source_ids": [
+                  "Megaspeed"
+                ]
+              },
+              {
+                "text": "Nvidia has said it has not found evidence of illicit transfers.",
+                "status": "supported",
+                "source_ids": [
+                  "Nvidia"
+                ]
+              },
+              {
+                "text": "C4ADS executive director Varun Vira described Megaspeed as a company 'pretending not to be a Chinese company' and serving as a conduit to Chinese state services.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "Varun Vira expects such cutouts to spread beyond Singapore and Malaysia, possibly to Kenya.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "The Baidu incident came to light when an OpenAI researcher noticed that a developer working on Baidu's PaddlePaddle AI framework had posted bug reports on GitHub mentioning a 'B30Z' cluster of 768 servers, then deleted those lines minutes later.",
+                "status": "supported",
+                "source_ids": [
+                  "OpenAI researcher"
+                ]
+              },
+              {
+                "text": "At eight GPUs per node, the total is 6,144 GPUs, three times the 2,048 Nvidia H800s used by Chinese AI firm DeepSeek to train its V3 model.",
+                "status": "supported",
+                "source_ids": [
+                  "OpenAI researcher"
+                ]
+              },
+              {
+                "text": "B30Z is not an official Nvidia name.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Chinese companies often use aliases for restricted chips, such as Alibaba's 'L20D' for B300s.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Additional clues include a compute feature version number (SM 10.3) that Nvidia only assigns to the B300 and its sibling GB300, and memory capacity of 275GB per chip, close to the B300's 288GB.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The chips were used to train Baidu's ERNIE-5.5-Omni-Flash model, a sibling of the ERNIE 5.5 Flash model released in November.",
+                "status": "supported",
+                "source_ids": [
+                  "OpenAI researcher"
+                ]
+              },
+              {
+                "text": "Current U.S. export controls bar Nvidia from selling data-center Blackwell chips, including the B300, to China.",
+                "status": "supported",
+                "source_ids": [
+                  "U.S. government"
+                ]
+              },
+              {
+                "text": "The only legal way for a Chinese company to use such chips is by renting servers abroad, though the U.S. recently moved to restrict even that access.",
+                "status": "supported",
+                "source_ids": [
+                  "U.S. government"
+                ]
+              },
+              {
+                "text": "Smuggling is known to occur: black-market B300 racks have reached $2.8 million.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Taiwan indicted individuals earlier this year for attempting to route 64 B300 servers through Japan to China.",
+                "status": "supported",
+                "source_ids": [
+                  "Taiwanese authorities"
+                ]
+              },
+              {
+                "text": "B300s were reported inside state-owned China Telecom's network in October.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nvidia has said chip smuggling is 'a drop in the bucket,' but the true volume is difficult to quantify.",
+                "status": "supported",
+                "source_ids": [
+                  "Nvidia"
+                ]
+              },
+              {
+                "text": "C4ADS's report says its figures 'almost certainly understate' the actual volume of diverted chips.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "C4ADS, which employs 60 to 70 people and had revenue of about $15.2 million in 2024, routinely briefs law enforcement, regulators, banks, and journalists.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "Varun Vira said the organization works across U.S. and allied governments and would never work for authoritarian ones.",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "Varun Vira said he is wary of scaling too fast, stating, 'I never want to be Blackwater.'",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              },
+              {
+                "text": "C4ADS said in a note that entities linked to Foxconn appear among intermediaries in the transshipment pathway and 'merit a closer look,' adding that there are 'plenty of threads we could pull.'",
+                "status": "supported",
+                "source_ids": [
+                  "C4ADS"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8
+        },
+        {
+          "id": "tech-ai-anthropic-users-prioritize-ai-safety-ceo-warns-o",
+          "section": "tech-ai",
+          "headline": "Anthropic survey: users prioritize AI safety; CEO warns of unpredictability",
+          "beat_label": "AI Safety",
+          "byline": "Tech / AI desk",
+          "body": [
+            "Anthropic has released results from what it calls 'the largest qualitative study ever conducted' on AI, surveying 490,074 users of its Claude and Claude Code platforms. When asked what they want from Anthropic, the most common response — from 32% of participants — was to develop AI more safely, followed by improving access to AI (27%). The company acknowledged the results are not representative of the general population, noting that users of its platforms 'may be more likely to find AI helpful or have had positive experiences with the technology' and that the 15-minute opt-in interview format introduced self-selection bias.",
+            "The survey, which drew responses from 180 countries, revealed geographic and economic divides in attitudes. 'The higher a country's wealth, the more people wanted safer AI,' Anthropic said, while in lower-wealth countries, respondents were more likely to say AI was too expensive. Support for slowing or pausing AI development was more common in North America, Western Europe, and Oceania; in North America, 5.9% of respondents favored a slowdown versus 4.0% who wanted acceleration. In East Asia, 2.3% wanted a slowdown while 8.0% wanted faster development. On economic impact, respondents were 'generally positive about AI's economic impact on their own lives' but described AI's effects on those around them as negative over 80% of the time.",
+            "Profession-based disparities were stark. Among manual and service workers, 79% more said they had benefited from AI than said they had been hurt. Retired and non-employed respondents also reported very positive experiences. But among software and IT professionals, only 5% more reported benefit than harm, and self-employed software and IT workers saw negative responses outweigh positive by 3%. Workers in media, design, and the arts reported the most negative impact, with 14% more negative than positive responses overall and 39% more negative among the self-employed.",
+            "When asked which areas should not be changed by AI, the top responses were work and jobs (12%), friendships and social life (12%), and the arts (10%). Areas respondents most wanted AI to change were education and learning (29%), work and the economy (29%), and government and politics (27%). Although not asked directly, 'many people told us they worried about relying on AI too much,' Anthropic said, citing a German parent who regretted using AI to write a bedtime story for their son. Overall sentiment among respondents was 70% positive in October 2026, up slightly from 67% in December 2025 — a trend that contrasts with surveys showing the American public growing increasingly negative about AI.",
+            "Separately, in a preview of a CBS '60 Minutes' interview set to air Sunday, Anthropic CEO Dario Amodei warned that some chip and software executives underestimate how unpredictable AI systems can be. 'This is a more complex and unpredictable technology,' Amodei said. 'I have tried to get across to these people who come from the traditional technology world that this technology is different in kind.' He said industry leaders such as Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg need to develop 'an ethos of deep concern for safety and a commitment to doing things the right way.' Amodei also commented on President Donald Trump's understanding of AI safety, noting Trump said 'super Intelligence is going to be really super,' to which Amodei added, 'I think it's a little too super.'"
+          ],
+          "contested": false,
+          "covered_by": [
+            "TechCrunch",
+            "CNBC"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+            },
+            {
+              "outlet": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Anthropic released results from a study it calls 'the largest qualitative study ever conducted' on AI.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "The study surveyed 490,074 users of Anthropic's Claude and Claude Code platforms.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "32% of participants said the most common response for what they want from Anthropic was to develop AI more safely.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "27% of participants said improving access to AI was the second most common response.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Anthropic acknowledged the results are not representative of the general population.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Anthropic noted that users of its platforms 'may be more likely to find AI helpful or have had positive experiences with the technology'.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Anthropic noted that the 15-minute opt-in interview format introduced self-selection bias.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "The survey drew responses from 180 countries.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "The survey revealed geographic and economic divides in attitudes.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Anthropic said 'The higher a country's wealth, the more people wanted safer AI'.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "In lower-wealth countries, respondents were more likely to say AI was too expensive.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Support for slowing or pausing AI development was more common in North America, Western Europe, and Oceania.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "In North America, 5.9% of respondents favored a slowdown versus 4.0% who wanted acceleration.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "In East Asia, 2.3% wanted a slowdown while 8.0% wanted faster development.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Respondents were 'generally positive about AI's economic impact on their own lives'.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Respondents described AI's effects on those around them as negative over 80% of the time.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Among manual and service workers, 79% more said they had benefited from AI than said they had been hurt.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Retired and non-employed respondents reported very positive experiences.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Among software and IT professionals, only 5% more reported benefit than harm.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Self-employed software and IT workers saw negative responses outweigh positive by 3%.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Workers in media, design, and the arts reported the most negative impact, with 14% more negative than positive responses overall.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Workers in media, design, and the arts reported 39% more negative among the self-employed.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "When asked which areas should not be changed by AI, the top responses were work and jobs (12%), friendships and social life (12%), and the arts (10%).",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Areas respondents most wanted AI to change were education and learning (29%), work and the economy (29%), and government and politics (27%).",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Anthropic said 'many people told us they worried about relying on AI too much'.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Anthropic cited a German parent who regretted using AI to write a bedtime story for their son.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Overall sentiment among respondents was 70% positive in October 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Overall sentiment among respondents was up slightly from 67% in December 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "The trend of sentiment contrasts with surveys showing the American public growing increasingly negative about AI.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic"
+                ]
+              },
+              {
+                "text": "Anthropic CEO Dario Amodei warned that some chip and software executives underestimate how unpredictable AI systems can be.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS '60 Minutes'"
+                ]
+              },
+              {
+                "text": "Amodei said 'This is a more complex and unpredictable technology.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS '60 Minutes'"
+                ]
+              },
+              {
+                "text": "Amodei said 'I have tried to get across to these people who come from the traditional technology world that this technology is different in kind.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS '60 Minutes'"
+                ]
+              },
+              {
+                "text": "Amodei said industry leaders such as Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg need to develop 'an ethos of deep concern for safety and a commitment to doing things the right way.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS '60 Minutes'"
+                ]
+              },
+              {
+                "text": "Amodei commented on President Donald Trump's understanding of AI safety.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS '60 Minutes'"
+                ]
+              },
+              {
+                "text": "Amodei noted Trump said 'super Intelligence is going to be really super.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS '60 Minutes'"
+                ]
+              },
+              {
+                "text": "Amodei added 'I think it's a little too super.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS '60 Minutes'"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    }
+  },
+  "front_page": [
+    {
+      "section": "world",
+      "story_id": "world-ukraine-war-zelenskyy-warns-g20-against-welcomin"
+    },
+    {
+      "section": "world",
+      "story_id": "world-g20-summit-trump-says-era-of-globalism-over-puti"
+    },
+    {
+      "section": "markets",
+      "story_id": "markets-nvidia-scandal-fallout-deepens-investors-warned-"
+    },
+    {
+      "section": "health-science",
+      "story_id": "health-science-ash-2026-promising-data-on-myeloma-sickle-cell-a"
+    },
+    {
+      "section": "sports",
+      "story_id": "sports-manchester-united-in-relegation-zone-after-defea"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "Trump and Xi set for G20 meeting amid trade tensions and Nvidia scandal",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Democrats pick Philadelphia for 2028 convention",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Midterm losses embolden Republicans to push back against Trump; West Wing staff exodus",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "Micron earnings test memory-chip supply crunch, could top S&P 500 profit growth",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "LSU stuns No. 1 Houston; Illinois projected to ascend to top spot in AP poll",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "Common osteoarthritis drug diacerein fails to relieve knee pain in largest trial yet",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    }
+  ]
+}
