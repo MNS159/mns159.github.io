@@ -1,0 +1,984 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-16T20:01:41+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-supreme-court-agrees-to-hear-trump-s-appeal-in-e",
+          "section": "politics",
+          "headline": "Supreme Court agrees to hear Trump's appeal in E. Jean Carroll defamation case",
+          "beat_label": "Supreme Court",
+          "byline": "Politics desk · anchored on AP",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "NPR",
+            "BBC",
+            "NYT",
+            "AP"
+          ],
+          "anchored_on": [
+            "AP"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "AP",
+              "url": "https://apnews.com/article/supreme-court-trump-e-jean-carroll-85555853c50ef52603ab13d1da4f9331",
+              "lean": 0.0,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The U.S. Supreme Court announced Wednesday it will hear President Trump's appeal of an $83 million defamation judgment won by writer E. Jean Carroll.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The appeal was brought on Trump's behalf by the U.S. Department of Justice.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Department of Justice argues the Westfall Act shields federal employees from personal liability for actions taken within the scope of their employment.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The $83 million judgment was awarded in 2024.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The $83 million judgment stemmed from Trump's 2019 statements that Carroll fabricated her sexual abuse allegations to boost book sales.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "In a separate 2023 trial, a New York jury unanimously found Trump liable for sexually abusing Carroll in the mid-1990s.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "In a separate 2023 trial, a New York jury unanimously found Trump liable for defaming Carroll via social media statements made when he was not president.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Supreme Court previously rejected Trump's appeal of the 2023 verdict, and it is now final.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Carroll says Trump assaulted her in a dressing room at Bergdorf Goodman department store in the mid-1990s.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump has denied the allegations and said he never met Carroll.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "A Justice Department spokesperson said the department was 'pleased' the Supreme Court granted review.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "A Justice Department spokesperson argued a lower court 'erred in refusing to consider the attorney general's certification that President Trump was acting within the scope of his employment.'",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump paid the $83 million judgment, plus interest, in July.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "The U.S. Supreme Court announced Wednesday it will hear President Trump's appeal of an $83 million defamation judgment won by writer E. Jean Carroll.",
+              "The appeal was brought on Trump's behalf by the U.S. Department of Justice, which argues the Westfall Act shields federal employees from personal liability for actions taken within the scope of their employment.",
+              "The $83 million judgment, awarded in 2024, stemmed from Trump's 2019 statements that Carroll fabricated her sexual abuse allegations to boost book sales.",
+              "In a separate 2023 trial, a New York jury unanimously found Trump liable for sexually abusing Carroll in the mid-1990s and for defaming her via social media statements made when he was not president; the Supreme Court previously rejected Trump's appeal of that verdict, and it is now final.",
+              "Carroll says Trump assaulted her in a dressing room at Bergdorf Goodman department store in the mid-1990s; Trump has denied the allegations and said he never met Carroll.",
+              "A Justice Department spokesperson said the department was 'pleased' the Supreme Court granted review, arguing a lower court 'erred in refusing to consider the attorney general's certification that President Trump was acting within the scope of his employment.'",
+              "Trump paid the $83 million judgment, plus interest, in July."
+            ],
+            "analysis": "The case the Supreme Court has agreed to hear concerns a narrow but consequential legal question: whether Trump's 2019 statements denying Carroll's abuse allegations were made in his capacity as a federal employee (then-president) and thus protected from personal liability under the Westfall Act, a law generally shielding government workers from being personally sued for job-related conduct. This appeal applies only to the $83 million defamation judgment from 2024, not the separate 2023 verdict finding Trump liable for sexually abusing Carroll and for earlier defamatory statements made while he was a private citizen — that verdict is final and unaffected by this case. The Justice Department, not Trump's personal legal team, is pursuing this appeal, reflecting the government's institutional interest in the scope of Westfall Act protections for federal officials, including presidents.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "The dispute before the Supreme Court is a technical legal question about the scope of federal-employee liability protections, not a re-litigation of the underlying abuse allegations, which remain settled by a final 2023 jury verdict.",
+            "implications": "The Supreme Court's ruling will determine whether the $83 million defamation judgment against Trump personally stands or whether such claims against a sitting president for official-capacity statements must instead be directed at the federal government, a decision that could also shape future Westfall Act disputes involving presidential conduct."
+          },
+          "interestingness": 0.8,
+          "significance": 0.83
+        },
+        {
+          "id": "politics-supreme-court-tosses-lower-court-ruling-that-fou",
+          "section": "politics",
+          "headline": "Supreme Court tosses lower court ruling that found Alabama congressional map discriminatory",
+          "beat_label": "Supreme Court",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.2,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 2,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "ABC News - Breaking News, Latest News and Videos",
+            "CBS News",
+            "13WHAM-TV"
+          ],
+          "anchored_on": [],
+          "reliability": "medium",
+          "sources": [
+            {
+              "outlet": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/Politics/wireStory/supreme-court-tosses-lower-court-finding-alabama-map-138975011"
+            },
+            {
+              "outlet": "CBS News",
+              "url": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/",
+              "lean": -0.2,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "13WHAM-TV",
+              "url": "https://13wham.com/news/nation-world/supreme-court-tosses-lower-court-ruling-permits-alabama-gop-congressional-map-voting-rights-act-ketanji-brown-jackson-louisiana-midterm-elections-rrt"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "The Supreme Court on Wednesday tossed out a federal district court ruling.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The order was brief and unexplained.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The district court ruling found that Alabama's 2023 congressional map intentionally discriminated against Black voters.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The district court had previously blocked Alabama from using the 2023 map for the midterms.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The district court ordered a special master to draft a remedial map.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The remedial map was used in the 2024 elections.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "In June, the Supreme Court separately allowed Alabama to use the 2023 GOP-favorable map for the midterm congressional elections.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "This was despite the lower court's discrimination finding.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Justice Ketanji Brown Jackson dissented from Wednesday's order.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "She called the vacatur 'plainly gratuitous'.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "She wrote that the Court 'inappropriately' moved to vacate an expired preliminary order.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "She wrote that this reflects 'distrust of the lower court's authority'.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Alabama's congressional delegation remains split 5 Republicans to 2 Democrats.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Democratic Rep. Shomari Figures won reelection in the redrawn 2nd Congressional District.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The ruling follows the Supreme Court's April decision in Louisiana v. Callais.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "That decision weakened Section 2 of the Voting Rights Act.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "That decision found a second majority-Black district in Louisiana's map to be an unconstitutional racial gerrymander.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Alabama's original 2021 map had one majority-Black district.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The Supreme Court ruled in 2023 that it likely violated Section 2 of the VRA.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "After that ruling, the state passed a new map.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The new map still contained only one majority-Black district.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "This prompted the current litigation.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "State lawmakers are set to next redraw Alabama's congressional districts after the 2030 Census.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The broader legal dispute is expected to continue in lower courts.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "This case is the latest chapter in a years-long legal fight over Alabama's congressional boundaries.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "It reflects a broader national shift in voting-rights law.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The April ruling curtailed states' ability to use race in redistricting.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Republican-led states moved to revert to maps favoring the GOP.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "Democrats retained both of their U.S. House seats in the midterms.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              },
+              {
+                "text": "The legal dispute over Alabama's congressional map remains unresolved.",
+                "status": "supported",
+                "source_ids": [
+                  "unknown"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "ladder": {
+            "facts": [
+              "The Supreme Court on Wednesday tossed out, in a brief unexplained order, a federal district court ruling that found Alabama's 2023 congressional map intentionally discriminated against Black voters.",
+              "The district court had previously blocked Alabama from using the 2023 map for the midterms and ordered a special master to draft a remedial map, which was used in the 2024 elections.",
+              "In June, the Supreme Court separately allowed Alabama to use the 2023 GOP-favorable map for the midterm congressional elections, despite the lower court's discrimination finding.",
+              "Justice Ketanji Brown Jackson dissented from Wednesday's order, calling the vacatur 'plainly gratuitous' and writing that the Court 'inappropriately' moved to vacate an expired preliminary order, reflecting 'distrust of the lower court's authority.'",
+              "Alabama's congressional delegation remains split 5 Republicans to 2 Democrats; Democratic Rep. Shomari Figures won reelection in the redrawn 2nd Congressional District.",
+              "The ruling follows the Supreme Court's April decision in Louisiana v. Callais, which weakened Section 2 of the Voting Rights Act and found a second majority-Black district in Louisiana's map to be an unconstitutional racial gerrymander.",
+              "Alabama's original 2021 map had one majority-Black district; after the Supreme Court ruled in 2023 that it likely violated Section 2 of the VRA, the state passed a new map that still contained only one majority-Black district, prompting the current litigation.",
+              "State lawmakers are set to next redraw Alabama's congressional districts after the 2030 Census; the broader legal dispute is expected to continue in lower courts."
+            ],
+            "analysis": "This case is the latest chapter in a years-long legal fight over Alabama's congressional boundaries and reflects a broader national shift in voting-rights law. After the Supreme Court's April ruling in Louisiana v. Callais weakened Section 2 of the Voting Rights Act and curtailed states' ability to use race in redistricting, Republican-led states moved to revert to maps favoring the GOP, including Alabama's 2023 plan with a single majority-Black district. Wednesday's order wipes away a district court's finding that Alabama intentionally discriminated against Black voters, though it does not resolve the underlying legal dispute, which continues in lower courts. The practical impact in Alabama has so far been limited: despite the contested map, Democrats retained both of their U.S. House seats in the midterms, preserving the state's 5-2 Republican-Democratic split.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "The ruling underscores a widening gap between the Supreme Court's narrowing interpretation of Voting Rights Act protections and lower courts' fact-based findings of discriminatory intent, raising questions about how much deference district courts retain in redistricting disputes even as electoral outcomes on the ground (Alabama Democrats holding their two seats) complicate claims that the map decisively altered political power.",
+            "implications": "With litigation set to continue in lower courts and Alabama's next full redistricting not due until after the 2030 Census, the legal dispute over Alabama's congressional map remains unresolved."
+          },
+          "interestingness": 0.8,
+          "significance": 0.84
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-iran-says-four-tankers-on-fire-in-strait-of-horm",
+          "section": "world",
+          "headline": "Four tankers ablaze in Strait of Hormuz as Iran claims operations to break US blockade",
+          "beat_label": "Energy",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "Four oil tankers are on fire in the Strait of Hormuz after explosions, Iran's Revolutionary Guards said in a statement carried by state media on Wednesday. Two of the tankers suffered explosions while conducting ship-to-ship crude oil transfers in the eastern part of the strait, while two other vessels in the western sector experienced massive explosions and intense fires caused by striking naval mines, the Guards said. Reuters could not independently verify the report.",
+            "The attacks follow a series of incidents in the region. On Tuesday, a drone struck the tanker Pure Point as it loaded fuel near Iraq's Basra port, causing minor damage, Iraqi officials told Reuters. On Wednesday, drone attacks hit two oil tankers near Basra, setting one ablaze and prompting the evacuation of both vessels' crews, security and port officials said. The Iraqi government described the attacks as a serious violation of sovereignty and an attempt to disrupt oil exports. Separately, a tanker was struck by an unidentified projectile 96 nautical miles east of Saudi Arabia's Ras Al Khafji, sparking a fire in its engine room, the United Kingdom Maritime Trade Operations agency said.",
+            "The escalation comes as Iran's Supreme National Security Council Secretary Mohsen Rezaei announced Tuesday that Iran has begun operations to break what it calls a US naval blockade in the Strait of Hormuz. In a post on X, Rezaei wrote that 'in addition to initiatives to neutralize the blockade, operations to break the blockade have also begun, and the necessary instructions have been conveyed to the armed forces.' He added that the initial phase and subsequent stages would be implemented sequentially according to a set timetable. In a Monday interview on Iranian state television, Rezaei threatened to attack US warships if they approach beyond a certain distance, saying, 'The General Staff of the Armed Forces has ordered: If American ships approach beyond a certain distance, attack.' He did not specify the distance threshold.",
+            "Oil prices rose more than 2% on Wednesday, buoyed by the tanker attacks and a surprise drop in US crude stockpiles. Brent crude futures rose 3.8% to $86.34 a barrel, while US West Texas Intermediate futures gained 3.2% to $78.48. US crude inventories fell by 1.43 million barrels in the week ended December 11, according to American Petroleum Institute data cited by sources, defying analyst expectations of an increase. However, market gains remained capped by the prospect of weak demand and a forecast supply surplus. The International Energy Agency projects global supply will surpass demand by 2.5 million barrels per day next year. India's crude oil imports in November fell about 16% from the previous month to their lowest since August, and China's November refinery throughput fell from a year earlier, adding to demand concerns.",
+            "Rezaei hardened his rhetoric toward Washington, saying that 'blockade is recognized as a form of warfare' and insisting that both sanctions and the naval blockade must end. He threatened that if US forces launch another attack, Iran would expand the war beyond the region, telling state television that US President Donald Trump 'should be sure that if he starts another war, we will bring destruction upon him.' Rezaei said the reopening of the Strait of Hormuz and the resumption of talks depend on Washington's response to seven conditions set by Tehran. According to US Central Command, dozens of commercial vessels have been diverted from their routes since the blockade was reinstated on July 14."
+          ],
+          "contested": false,
+          "covered_by": [
+            "CNBC",
+            "Reuters",
+            "WSJ",
+            "The Jerusalem Post"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "WSJ",
+              "url": "https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d",
+              "lean": 0.2,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Jerusalem Post",
+              "url": "https://www.jpost.com/middle-east/iran-news/article-918364"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Iran's Revolutionary Guards made a statement carried by state media on Wednesday that four oil tankers are on fire in the Strait of Hormuz after explosions.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters",
+                  "Iranian state media"
+                ]
+              },
+              {
+                "text": "The Guards said two tankers suffered explosions while conducting ship-to-ship crude oil transfers in the eastern part of the strait.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters",
+                  "Iranian state media"
+                ]
+              },
+              {
+                "text": "The Guards said two other vessels in the western sector experienced massive explosions and intense fires caused by striking naval mines.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters",
+                  "Iranian state media"
+                ]
+              },
+              {
+                "text": "Reuters could not independently verify the report.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "On Tuesday, a drone struck the tanker Pure Point as it loaded fuel near Iraq's Basra port, causing minor damage.",
+                "status": "supported",
+                "source_ids": [
+                  "Iraqi officials",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "On Wednesday, drone attacks hit two oil tankers near Basra, setting one ablaze and prompting evacuation of both vessels' crews.",
+                "status": "supported",
+                "source_ids": [
+                  "security and port officials",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The Iraqi government described the attacks as a serious violation of sovereignty and an attempt to disrupt oil exports.",
+                "status": "supported",
+                "source_ids": [
+                  "Iraqi government",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "A tanker was struck by an unidentified projectile 96 nautical miles east of Saudi Arabia's Ras Al Khafji, sparking a fire in its engine room.",
+                "status": "supported",
+                "source_ids": [
+                  "United Kingdom Maritime Trade Operations",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Iran's Supreme National Security Council Secretary Mohsen Rezaei announced on Tuesday that Iran has begun operations to break what it calls a US naval blockade in the Strait of Hormuz.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters",
+                  "X"
+                ]
+              },
+              {
+                "text": "Rezaei posted on X that in addition to initiatives to neutralise the blockade, operations to break the blockade have also begun, and necessary instructions have been conveyed to the armed forces.",
+                "status": "supported",
+                "source_ids": [
+                  "X",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Rezaei added that initial phase and subsequent stages would be implemented sequentially according a set timetable.",
+                "status": "supported",
+                "source_ids": [
+                  "X",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "In a Monday interview on Iranian state television, Rezaei threatened to attack US warships if they approach beyond a certain distance.",
+                "status": "supported",
+                "source_ids": [
+                  "Iranian state television",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Rezaei said 'The General Staff of the Armed Forces has ordered: If American ships approach beyond a certain distance, attack.'",
+                "status": "supported",
+                "source_ids": [
+                  "Iranian state television",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Rezaei did not specify the distance threshold.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Oil prices rose more than 2% on Wednesday.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The rise was buoyed by the tanker attacks and a surprise drop in US crude stockpiles.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Brent crude futures rose 3.8% to $86.34 a barrel.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "US West Texas Intermediate futures gained 3.2% to $78.48.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "US crude inventories fell by 1.43 million barrels in the week ended December 11, according to American Petroleum Institute data cited by sources.",
+                "status": "supported",
+                "source_ids": [
+                  "American Petroleum Institute",
+                  "sources",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "This defied analyst expectations of an increase.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Market gains remained capped by the prospect of weak demand and a forecast supply surplus.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The International Energy Agency projects global supply will surpass demand by 2.5 million barrels per day next year.",
+                "status": "supported",
+                "source_ids": [
+                  "International Energy Agency",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "India's crude oil imports in November fell about 16% from the previous month to their lowest since August.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "China's November refinery throughput fell from a year earlier.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Rezaei hardened his rhetoric toward Washington, saying that 'blockade is recognized as a form of warfare'.",
+                "status": "supported",
+                "source_ids": [
+                  "Iranian state television",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Rezaei insisted that both sanctions and the naval blockade must end.",
+                "status": "supported",
+                "source_ids": [
+                  "Iranian state television",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Rezaei threatened that if US forces launch another attack, Iran would expand the war beyond the region.",
+                "status": "supported",
+                "source_ids": [
+                  "Iranian state television",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Rezaei told state television that US President Donald Trump 'should be sure that if he starts another war, we will bring destruction upon him.'",
+                "status": "supported",
+                "source_ids": [
+                  "Iranian state television",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Rezaei said the reopening of the Strait of Hormuz and the resumption of talks depend on Washington's response to seven conditions set by Tehran.",
+                "status": "supported",
+                "source_ids": [
+                  "Iranian state television",
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "According to US Central Command, dozens of commercial vessels have been diverted from their routes since the blockade was reinstated on July 14.",
+                "status": "supported",
+                "source_ids": [
+                  "US Central Command",
+                  "Reuters"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.85,
+          "significance": 0.831,
+          "image": {
+            "url": "static/img/2026-08-22/world-iran-signals-readiness-to-end-war-as-us-imposes.jpg",
+            "alt": "ARABIAN GULF (Aug. 12, 2012) Guided-missile destroyer USS Porter (DDG 78) is damaged in a collision with the Japanese owned bulk oil tanker M/V Otowasan in the Strait of Hormuz, Aug., 12. No personnel",
+            "credit": "Photo: U.S. Navy photo by Mass Communication Specialist 3rd Class Jonathan Sunderman / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1400,
+            "height": 932
+          }
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "6,985.56",
+            "chg": "−3.28%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,1.5 15.2,7.9 22.0,7.3 28.8,9.8 35.7,12.5 42.5,9.7"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "23,503.53",
+            "chg": "−1.35%",
+            "dir": "down",
+            "spark": "1.5,1.9 8.3,1.5 15.2,9.9 22.0,7.0 28.8,10.2 35.7,12.5 42.5,7.9"
+          },
+          {
+            "sym": "Dow",
+            "val": "48,035.92",
+            "chg": "−4.73%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,1.5 15.2,7.3 22.0,7.8 28.8,9.6 35.7,12.5 42.5,11.3"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,607.66",
+            "chg": "−4.32%",
+            "dir": "down",
+            "spark": "1.5,2.9 8.3,1.5 15.2,7.5 22.0,8.0 28.8,9.9 35.7,12.5 42.5,10.9"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "4.89%",
+            "chg": "-11 bp",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,6.0 15.2,6.5 22.0,9.6 28.8,11.2 35.7,12.5 42.5,8.8"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$78.61",
+            "chg": "−4.15%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,1.7 17.9,10.4 26.1,9.8 34.3,12.5 42.5,7.8"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,660.60",
+            "chg": "−3.71%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,5.9 17.9,6.0 26.1,10.2 34.3,6.5 42.5,12.5"
+          },
+          {
+            "sym": "BTC",
+            "val": "$43,732",
+            "chg": "−6.71%",
+            "dir": "down",
+            "spark": "1.5,3.6 8.3,3.4 15.2,1.5 22.0,1.5 28.8,6.9 35.7,11.1 42.5,12.5"
+          },
+          {
+            "sym": "VIX",
+            "val": "23.6",
+            "chg": "+8.02%",
+            "dir": "up",
+            "spark": "1.5,10.3 8.3,12.5 15.2,1.5 22.0,7.5 28.8,4.7 35.7,3.2 42.5,6.8"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "AVGO",
+            "chg": "+17.1%",
+            "dir": "up"
+          },
+          {
+            "sym": "PFE",
+            "chg": "−11.4%",
+            "dir": "down"
+          },
+          {
+            "sym": "XOM",
+            "chg": "−9.46%",
+            "dir": "down"
+          },
+          {
+            "sym": "BA",
+            "chg": "−8.89%",
+            "dir": "down"
+          },
+          {
+            "sym": "COST",
+            "chg": "−7.45%",
+            "dir": "down"
+          },
+          {
+            "sym": "GOOGL",
+            "chg": "−7.45%",
+            "dir": "down"
+          }
+        ],
+        "as_of": "3:03 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": []
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": []
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": []
+    }
+  },
+  "front_page": [
+    {
+      "section": "politics",
+      "story_id": "politics-supreme-court-tosses-lower-court-ruling-that-fou"
+    },
+    {
+      "section": "world",
+      "story_id": "world-iran-says-four-tankers-on-fire-in-strait-of-horm"
+    },
+    {
+      "section": "politics",
+      "story_id": "politics-supreme-court-agrees-to-hear-trump-s-appeal-in-e"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "Border Patrol agent charged with murder in death of Alex Pretti",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "New York attorney general opens probe into Nvidia scandal; Lutnick faces questions",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "Israeli artillery strike on UN post in southern Syria kills Nepalese peacekeepers",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "Zelensky says he would step down if it would end Russia's war",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "Ukraine and Russia complete largest prisoner swap of war as US envoys observe",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "Cuba releases 700 prisoners as US weighs pressure and Guantanamo troop move",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "Wall Street bounces as tech leads recovery, but bank stocks enter bear market",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "NBA Board of Governors meets to review Seattle, Las Vegas expansion bids",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "MLB lockout continues; salary cap debate intensifies as fans weigh in",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "Superconductivity observed near 0°C in hydrogen-rich compounds under extreme pressures",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "Medicare obesity drug pilot sees 1.1M seniors, $900M in five months",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Google settles FTC suit for $1B, allows schools to disable AI in Search",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Four US states sue AI giants over high-risk models, demand safety oversight",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Google DeepMind launches Gemini Titanium cybersecurity AI, finds over 100 zero-days in 48 hours",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "China says Trump and Xi agreed to cooperate on chips; US offers more semiconductor exports",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Meta planned to scan and destroy books to train AI systems, documents show",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    }
+  ]
+}
