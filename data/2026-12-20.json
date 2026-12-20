@@ -1,0 +1,1515 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-20T15:44:42+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-senate-wraps-up-119th-congress-with-late-night-v",
+          "section": "politics",
+          "headline": "Senate wraps up 119th Congress with late-night votes, passes health and surveillance bills but NDAA fails",
+          "beat_label": "Congress",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "NPR",
+            "The Hill",
+            "Fox News",
+            "NYT",
+            "NOTUS"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump",
+              "lean": 0.5,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "NOTUS",
+              "url": "https://www.washingtonsun.com/congress/fisa-surveillance-section-702-senate-passage"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "The Senate worked through the night from Saturday into early Sunday morning.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The purpose was to finish business before the 119th Congress ends.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Republicans hand control to Democrats on Jan. 3.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Senators confirmed more than 100 (103) of President Trump's executive branch nominees via a group vote.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Senators cleared remaining judicial nominees.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Total confirmations this Congress is over 700.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Senate passed a bipartisan health care package.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The health care package addresses price transparency, physician pay, and pharmacy benefit manager practices.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The health care package was sponsored by Sens. Bill Cassidy, Mike Crapo, Ron Wyden, and Bernie Sanders.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The health care package was sent to President Trump's desk.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Senate passed the Protect College Sports Act.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Protect College Sports Act was sponsored by Sens. Ted Cruz and Maria Cantwell.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Protect College Sports Act was sent to President Trump.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Senate voted 73-25 to approve a short-term, House-passed reauthorization of Section 702 of the Foreign Intelligence Surveillance Act.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The reauthorization extends the surveillance authority until June 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The measure includes declassification of a FISA court opinion.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The measure includes disclosure of Justice Department settlement fund use.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "A procedural motion to advance the $1.15 trillion National Defense Authorization Act failed 56-42.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "This ends a 65-year streak of annual NDAA passage.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The impasse was over restrictions on Iran war funding.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Senate unanimously approved a rules change.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The rules change was led by Sens. Katie Britt and Adam Schiff.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The rules change prohibits sexual relationships between senators and Senate staff.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The House of Representatives is scheduled to return to Washington on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The House will vote on the Senate-passed bills.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "This is the final working session of the Republican-controlled 119th Congress Senate.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The defense authorization bill has passed in some form every year for 65 consecutive years.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Section 702 governs surveillance of non-Americans' communications.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Section 702 had lapsed earlier in the year.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Congress will need to revisit the FISA law before June 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The NDAA is unresolved.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Funding streams for the Pentagon remain stalled.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "A possible 6% troop pay raise is included in the stalled funding.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Military construction is included in the stalled funding.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "A new version of the NDAA will be negotiated, likely under a Senate that will soon be controlled by Democrats.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The House's Monday votes on the Senate-passed bills will determine which measures ultimately reach the president's desk.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "ladder": {
+            "facts": [
+              "The Senate worked through the night from Saturday into early Sunday morning to finish business before the 119th Congress ends and Republicans hand control to Democrats on Jan. 3.",
+              "Senators confirmed more than 100 (103) of President Trump's executive branch nominees via a group vote and cleared remaining judicial nominees, bringing total confirmations this Congress to over 700.",
+              "The Senate passed a bipartisan health care package addressing price transparency, physician pay and pharmacy benefit manager practices, sponsored by Sens. Bill Cassidy, Mike Crapo, Ron Wyden and Bernie Sanders, sending it to President Trump's desk.",
+              "The Senate passed the Protect College Sports Act, sponsored by Sens. Ted Cruz and Maria Cantwell, sending it to President Trump.",
+              "The Senate voted 73-25 to approve a short-term, House-passed reauthorization of Section 702 of the Foreign Intelligence Surveillance Act, extending the surveillance authority until June 2027; the measure includes declassification of a FISA court opinion and disclosure of Justice Department settlement fund use.",
+              "A procedural motion to advance the $1.15 trillion National Defense Authorization Act failed 56-42, ending a 65-year streak of annual NDAA passage amid an impasse over restrictions on Iran war funding.",
+              "The Senate unanimously approved a rules change, led by Sens. Katie Britt and Adam Schiff, prohibiting sexual relationships between senators and Senate staff.",
+              "The House of Representatives is scheduled to return to Washington on Monday to vote on the Senate-passed bills."
+            ],
+            "analysis": "This marks the final working session of the Republican-controlled 119th Congress Senate before Democrats assume majority control in January. The flurry of overnight votes reflects a typical end-of-session push to clear a backlog of nominations and must-pass or priority legislation before a change in chamber control. The failure to pass the NDAA is notable because the defense authorization bill has passed in some form every year for 65 consecutive years, making this an unusual break in legislative routine; the dispute centered on whether to attach restrictions on funding for military action against Iran. The FISA extension is a stopgap rather than a permanent fix — Section 702, which governs surveillance of non-Americans' communications, had lapsed earlier in the year and now gets only a short-term renewal until June 2027, meaning lawmakers will have to revisit the underlying law again before then.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "The session captured two simultaneous realities of divided, time-pressured governance: a burst of genuine bipartisan output (health care, FISA, college sports, Senate conduct rules) alongside the collapse of a 65-year-old bipartisan tradition (the NDAA), showing that even high-volume productivity doesn't guarantee resolution of the hardest disputes, like how to constrain war-funding authority.",
+            "implications": "With the NDAA unresolved, funding streams for the Pentagon — including a possible 6% troop pay raise and military construction — remain stalled until a new version can be negotiated, likely under a Senate that will soon be controlled by Democrats. The FISA reauthorization's June 2027 expiration means Congress will need to debate surveillance reforms again before then, and the House's Monday votes on the Senate-passed bills will determine which measures ultimately reach the president's desk."
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-ukraine-strikes-crimea-bridge-again-with-over-20",
+          "section": "world",
+          "headline": "Ukraine strikes Crimea bridge again with over 200 munitions, halting rail traffic",
+          "beat_label": "Ukraine war",
+          "byline": "International & World desk · anchored on AP",
+          "body": [
+            "Ukraine launched a fresh attack on the Kerch Bridge linking occupied Crimea to Russia overnight Saturday, firing more than 200 drones and missiles and halting railway traffic, according to the Moscow-installed head of Crimea, Sergei Aksyonov. The Ukrainian military confirmed the strike, saying it targeted the railway section of the bridge and rendered it unusable for transportation. Ukraine’s General Staff described the operation as “multi-stage” and aimed at the bridge’s arch and railway portion.",
+            "Russia’s Transport Ministry said train traffic on the railway section was temporarily suspended and that specialists were inspecting the structure’s components. Aksyonov stated on the Max messenger that the attack involved over 200 munitions. The Ukrainian military claimed more than 20 hits on the structure, including several Ukrainian-made FP-5 “Flamingo” missiles. Ukrainian Defense Minister Yevhenii Khmara said, “The only place where the Kerch Bridge truly belongs is at the bottom of the Black Sea. And we are steadily moving toward that goal.”",
+            "The 19-kilometer (12-mile) bridge, opened by President Vladimir Putin in 2018 after Russia’s annexation of Crimea in 2014, is a key supply route for Russian troops, fuel, and weapons moving between Crimea and southern Ukraine. It has been repeatedly targeted by Ukrainian forces as part of a broader strategy to isolate Crimea and make it militarily useless to Russia. In November, Ukraine destroyed a road section and one of the two arches of the bridge. Friday’s attack temporarily stopped rail crossings, and Sunday’s strike followed that pattern.",
+            "The Washington-based Institute for the Study of War said Ukraine’s ongoing strike campaign had “severely degraded Russia’s ground lines of communication… in southern occupied Ukraine that supply occupied Crimea via land and sea routes.” Since previous attacks, Russia had increasingly used a land route to Crimea through partially occupied southeastern Ukrainian regions of Donetsk and Zaporizhzhia, despite Ukrainian drone and missile attacks on Russian truck convoys.",
+            "Separately, Russian strikes on the southeastern Ukrainian city of Zaporizhzhia killed four people and wounded 65, President Volodymyr Zelenskyy said. He added that Russia struck targets in seven regions overnight, including a railway in Nikopol, mobile communications infrastructure in Rivne, and a substation in Zaporizhzhia. The Ukrainian state emergency service reported that more than 40,000 families were left without electricity after damage to the substation. Ukraine’s air force said Russia launched 311 drones overnight, of which 230 were shot down or suppressed, with impacts across 12 locations. Russia’s Defense Ministry said it downed 488 Ukrainian drones over six regions plus occupied Crimea, the Black Sea, and the Sea of Azov.",
+            "The attacks come as both sides have stepped up long-range strikes, with Russia hitting Ukraine’s energy network and Ukraine targeting Russian refineries and factories. Following US-mediated talks, Russia and Ukraine agreed to three-day ceasefires from December 24 to 26 for Christmas, over New Year, and from January 6 to 8 for Orthodox Christmas. The mayor of Sloviansk urged families with children to flee during the looming truce. Regional Governor Vadym Filashkin said two people were killed in 23 attacks over 24 hours across Donetsk, while 118 people, including 12 children, were evacuated from front-line areas."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "ABC News - Breaking News, Latest News and Videos",
+            "The Guardian",
+            "AP",
+            "Bloomberg"
+          ],
+          "anchored_on": [
+            "AP"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss"
+            },
+            {
+              "outlet": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/International/ukraine-targets-crimea-bridge-200-munitions-russia-aligned/story?id=139070452"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "AP",
+              "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-20/ukraine-forces-attack-crimea-bridge-for-the-second-time-in-days",
+              "lean": 0.0,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Ukraine launched a fresh attack on the Kerch Bridge linking occupied Crimea to Russia overnight Saturday.",
+                "status": "supported",
+                "source_ids": [
+                  "Sergei Aksyonov"
+                ]
+              },
+              {
+                "text": "The attack involved more than 200 drones and missiles.",
+                "status": "supported",
+                "source_ids": [
+                  "Sergei Aksyonov"
+                ]
+              },
+              {
+                "text": "The attack halted railway traffic on the Kerch Bridge.",
+                "status": "supported",
+                "source_ids": [
+                  "Sergei Aksyonov"
+                ]
+              },
+              {
+                "text": "The Ukrainian military confirmed the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian military"
+                ]
+              },
+              {
+                "text": "The Ukrainian military said it targeted the railway section of the bridge.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian military"
+                ]
+              },
+              {
+                "text": "The Ukrainian military said the strike rendered the railway section unusable for transportation.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian military"
+                ]
+              },
+              {
+                "text": "Ukraine’s General Staff described the operation as “multi-stage”.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukraine’s General Staff"
+                ]
+              },
+              {
+                "text": "Ukraine’s General Staff said the operation aimed at the bridge’s arch and railway portion.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukraine’s General Staff"
+                ]
+              },
+              {
+                "text": "Russia’s Transport Ministry said train traffic on the railway section was temporarily suspended.",
+                "status": "supported",
+                "source_ids": [
+                  "Russia’s Transport Ministry"
+                ]
+              },
+              {
+                "text": "Russia’s Transport Ministry said specialists were inspecting the structure’s components.",
+                "status": "supported",
+                "source_ids": [
+                  "Russia’s Transport Ministry"
+                ]
+              },
+              {
+                "text": "Aksyonov stated on the Max messenger that the attack involved over 200 munitions.",
+                "status": "supported",
+                "source_ids": [
+                  "Sergei Aksyonov"
+                ]
+              },
+              {
+                "text": "The Ukrainian military claimed more than 20 hits on the structure.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian military"
+                ]
+              },
+              {
+                "text": "The Ukrainian military claimed several Ukrainian-made FP-5 “Flamingo” missiles were among the hits.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian military"
+                ]
+              },
+              {
+                "text": "Ukrainian Defense Minister Yevhenii Khmara said, “The only place where the Kerch Bridge truly belongs is at the bottom of the Black Sea. And we are steadily moving toward that goal.”",
+                "status": "supported",
+                "source_ids": [
+                  "Yevhenii Khmara"
+                ]
+              },
+              {
+                "text": "The Kerch Bridge is 19 kilometers (12 miles) long.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Kerch Bridge was opened by President Vladimir Putin in 2018.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Kerch Bridge was opened after Russia’s annexation of Crimea in 2014.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Kerch Bridge is a key supply route for Russian troops, fuel, and weapons moving between Crimea and southern Ukraine.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Kerch Bridge has been repeatedly targeted by Ukrainian forces.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "In November, Ukraine destroyed a road section and one of the two arches of the bridge.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Friday’s attack temporarily stopped rail crossings.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Sunday’s strike followed that pattern.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Washington-based Institute for the Study of War said Ukraine’s ongoing strike campaign had “severely degraded Russia’s ground lines of communication… in southern occupied Ukraine that supply occupied Crimea via land and sea routes.”",
+                "status": "supported",
+                "source_ids": [
+                  "Institute for the Study of War"
+                ]
+              },
+              {
+                "text": "Since previous attacks, Russia had increasingly used a land route to Crimea through partially occupied southeastern Ukrainian regions of Donetsk and Zaporizhzhia.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Ukrainian drone and missile attacks on Russian truck convoys have occurred.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Russian strikes on the southeastern Ukrainian city of Zaporizhzhia killed four people.",
+                "status": "supported",
+                "source_ids": [
+                  "Volodymyr Zelenskyy"
+                ]
+              },
+              {
+                "text": "Russian strikes on Zaporizhzhia wounded 65 people.",
+                "status": "supported",
+                "source_ids": [
+                  "Volodymyr Zelenskyy"
+                ]
+              },
+              {
+                "text": "President Volodymyr Zelenskyy said Russia struck targets in seven regions overnight.",
+                "status": "supported",
+                "source_ids": [
+                  "Volodymyr Zelenskyy"
+                ]
+              },
+              {
+                "text": "Russia struck a railway in Nikopol overnight.",
+                "status": "supported",
+                "source_ids": [
+                  "Volodymyr Zelenskyy"
+                ]
+              },
+              {
+                "text": "Russia struck mobile communications infrastructure in Rivne overnight.",
+                "status": "supported",
+                "source_ids": [
+                  "Volodymyr Zelenskyy"
+                ]
+              },
+              {
+                "text": "Russia struck a substation in Zaporizhzhia overnight.",
+                "status": "supported",
+                "source_ids": [
+                  "Volodymyr Zelenskyy"
+                ]
+              },
+              {
+                "text": "The Ukrainian state emergency service reported that more than 40,000 families were left without electricity after damage to the substation.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian state emergency service"
+                ]
+              },
+              {
+                "text": "Ukraine’s air force said Russia launched 311 drones overnight.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukraine’s air force"
+                ]
+              },
+              {
+                "text": "Ukraine’s air force said 230 of the 311 drones were shot down or suppressed.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukraine’s air force"
+                ]
+              },
+              {
+                "text": "Ukraine’s air force said impacts occurred across 12 locations.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukraine’s air force"
+                ]
+              },
+              {
+                "text": "Russia’s Defense Ministry said it downed 488 Ukrainian drones over six regions plus occupied Crimea, the Black Sea, and the Sea of Azov.",
+                "status": "supported",
+                "source_ids": [
+                  "Russia’s Defense Ministry"
+                ]
+              },
+              {
+                "text": "Both sides have stepped up long-range strikes.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Russia has been hitting Ukraine’s energy network.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Ukraine has been targeting Russian refineries and factories.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Following US-mediated talks, Russia and Ukraine agreed to three-day ceasefires from December 24 to 26 for Christmas.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Following US-mediated talks, Russia and Ukraine agreed to a ceasefire over New Year.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Following US-mediated talks, Russia and Ukraine agreed to a ceasefire from January 6 to 8 for Orthodox Christmas.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The mayor of Sloviansk urged families with children to flee during the looming truce.",
+                "status": "supported",
+                "source_ids": [
+                  "Mayor of Sloviansk"
+                ]
+              },
+              {
+                "text": "Regional Governor Vadym Filashkin said two people were killed in 23 attacks over 24 hours across Donetsk.",
+                "status": "supported",
+                "source_ids": [
+                  "Vadym Filashkin"
+                ]
+              },
+              {
+                "text": "Regional Governor Vadym Filashkin said 118 people, including 12 children, were evacuated from front-line areas.",
+                "status": "supported",
+                "source_ids": [
+                  "Vadym Filashkin"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8,
+          "significance": 0.7
+        },
+        {
+          "id": "world-israeli-protests-turn-violent-as-netanyahu-calls",
+          "section": "world",
+          "headline": "Israeli protests turn violent as Netanyahu calls to bring down Eisenkot government",
+          "beat_label": "Israel politics",
+          "byline": "International & World desk",
+          "body": [
+            "Thousands of right-wing protesters took to the streets of Tel Aviv overnight in the largest and most violent anti-government rally since Prime Minister Gadi Eisenkot took office, with police reporting 43 officers injured and 45 people arrested. Water cannon and tear gas were used to disperse crowds, and 34 people were taken to hospital, including 13 officers, according to police figures cited by The Times of Israel. The protest was declared over and roads reopened at about 03:00 local time.",
+            "Former Prime Minister Benjamin Netanyahu, who has called for a series of rallies against the new coalition government, addressed the crowd in a video, saying: 'We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence.' He described the government, formed with the support of an Arab party, as 'a government of leftists and terrorism supporters' that is 'working to destroy Israel.' Netanyahu also released a video on Saturday evening urging his supporters to refrain from violence.",
+            "Internal Security Minister Yair Golan accused Netanyahu of 'fanning hatred, violence and chaos' and warned: 'We will not let him drag Israel into a civil war just because he cannot accept defeat and the loss of power.' Netanyahu responded by calling Golan 'the fascist minister of domestic dictatorship' and accusing him of using 'unprecedented violence' against right-wing protesters, according to Haaretz. Golan earlier condemned Netanyahu for 'inciting hatred against Israeli police officers' and said he held him responsible for any harm to officers.",
+            "The protests have been marked by attacks on Arab citizens of Israel. Demonstrators chanted 'Death to Arabs' and 'May your village burn,' stomped on pictures of Eisenkot and Arab party leaders, and waved flags of the banned Kach movement, which advocates expulsion of Palestinian citizens of Israel. Earlier in the week, Arab motorists were pulled from vehicles to racist chants, a car with a woman inside was smashed, and a bus driver was assaulted. The speaker of the Knesset, Matan Kahana, was trapped inside a building for about four hours before being extracted by police.",
+            "Eisenkot called for calm, saying on Friday: 'Attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable and I condemn it.' He added that protests are a 'fundamental right' of democracy. Golan said Israel allows 'freedom of protest and freedom of expression' but warned there is a 'clear line between protest and lynching,' calling the attacks on Arab citizens 'a new and dangerous phenomenon.' Foreign Minister Yair Lapid said he was 'ashamed' and accused Netanyahu and his allies of 'openly trying to set the country on fire.'",
+            "Eisenkot's government, sworn in last week, is a five-party coalition of left-wing, centrist and right-wing parties that managed to remove Netanyahu after three terms. It secured a confidence vote with the support of Ra'am, an Arab-led party, while the Joint List abstained. Netanyahu has continued to make groundless accusations that the election was 'stolen' by Palestinian citizens of Israel, who make up about 20% of the population. The Legal Center for Arab Minority Rights in Israel has called for criminal investigations into the increase in racist attacks, highlighting delays in police response and refusal to register complaints."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "The Guardian",
+            "Middle East Eye"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/news/israeli-far-right-protests-turn-violent-netanyahu-vows-bring-down-eisenkots-government"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Thousands of right-wing protesters took to the streets of Tel Aviv overnight.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The protest was the largest and most violent anti-government rally since Prime Minister Gadi Eisenkot took office.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Police reported 43 officers injured.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Police reported 45 people arrested.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Water cannon and tear gas were used to disperse crowds.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "34 people were taken to hospital, including 13 officers, according to police figures cited by The Times of Israel.",
+                "status": "supported",
+                "source_ids": [
+                  "The Times of Israel"
+                ]
+              },
+              {
+                "text": "The protest was declared over and roads reopened at about 03:00 local time.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Former Prime Minister Benjamin Netanyahu has called for a series of rallies against the new coalition government.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu addressed the crowd in a video.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu said: 'We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu described the government as 'a government of leftists and terrorism supporters'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu said the government is 'working to destroy Israel'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The government was formed with the support of an Arab party.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu released a video on Saturday evening urging his supporters to refrain from violence.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Internal Security Minister Yair Golan accused Netanyahu of 'fanning hatred, violence and chaos'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Golan warned: 'We will not let him drag Israel into a civil war just because he cannot accept defeat and the loss of power.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu responded by calling Golan 'the fascist minister of domestic dictatorship'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu accused Golan of using 'unprecedented violence' against right-wing protesters, according to Haaretz.",
+                "status": "supported",
+                "source_ids": [
+                  "Haaretz"
+                ]
+              },
+              {
+                "text": "Golan earlier condemned Netanyahu for 'inciting hatred against Israeli police officers'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Golan said he held Netanyahu responsible for any harm to officers.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Demonstrators chanted 'Death to Arabs'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Demonstrators chanted 'May your village burn'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Demonstrators stomped on pictures of Eisenkot and Arab party leaders.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Demonstrators waved flags of the banned Kach movement.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Kach movement advocates expulsion of Palestinian citizens of Israel.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Earlier in the week, Arab motorists were pulled from vehicles to racist chants.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Earlier in the week, a car with a woman inside was smashed.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Earlier in the week, a bus driver was assaulted.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The speaker of the Knesset, Matan Kahana, was trapped inside a building for about four hours before being extracted by police.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Eisenkot called for calm on Friday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Eisenkot said: 'Attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable and I condemn it.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Eisenkot added that protests are a 'fundamental right' of democracy.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Golan said Israel allows 'freedom of protest and freedom of expression'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Golan warned there is a 'clear line between protest and lynching'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Golan called the attacks on Arab citizens 'a new and dangerous phenomenon'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Foreign Minister Yair Lapid said he was 'ashamed'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Lapid accused Netanyahu and his allies of 'openly trying to set the country on fire.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Eisenkot's government was sworn in last week.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Eisenkot's government is a five-party coalition of left-wing, centrist and right-wing parties.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Eisenkot's government managed to remove Netanyahu after three terms.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The government secured a confidence vote with the support of Ra'am, an Arab-led party.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Joint List abstained from the confidence vote.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Netanyahu has continued to make groundless accusations that the election was 'stolen' by Palestinian citizens of Israel.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Palestinian citizens of Israel make up about 20% of the population.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Legal Center for Arab Minority Rights in Israel has called for criminal investigations into the increase in racist attacks.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Legal Center highlighted delays in police response and refusal to register complaints.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.7,
+          "image": {
+            "url": "static/img/2026-12-20/world-israeli-protests-turn-violent-as-netanyahu-calls.jpg",
+            "alt": "Photograph of Anti-government protest in Tel Aviv",
+            "credit": "Photo: Unknown authorUnknown author / Wikimedia Commons (CC0)",
+            "license": "CC0",
+            "width": 1000,
+            "height": 471
+          }
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,301.33",
+            "chg": "+0.60%",
+            "dir": "up",
+            "spark": "1.5,8.4 8.3,7.8 15.2,10.0 22.0,12.5 28.8,10.3 35.7,4.3 42.5,1.5"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "24,888.18",
+            "chg": "+3.43%",
+            "dir": "up",
+            "spark": "1.5,11.1 8.3,9.5 15.2,11.3 22.0,12.5 28.8,10.4 35.7,4.4 42.5,1.5"
+          },
+          {
+            "sym": "Dow",
+            "val": "49,574.63",
+            "chg": "−2.29%",
+            "dir": "down",
+            "spark": "1.5,4.0 8.3,4.9 15.2,7.9 22.0,12.5 28.8,11.3 35.7,5.1 42.5,1.5"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,687.17",
+            "chg": "−1.74%",
+            "dir": "down",
+            "spark": "1.5,5.2 8.3,5.9 15.2,8.7 22.0,12.5 28.8,10.2 35.7,3.6 42.5,1.5"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "4.98%",
+            "chg": "+5 bp",
+            "dir": "up",
+            "spark": "1.5,5.4 8.3,9.0 15.2,10.9 22.0,12.5 28.8,8.1 35.7,2.1 42.5,1.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$80.69",
+            "chg": "+4.09%",
+            "dir": "up",
+            "spark": "1.5,9.6 11.8,12.5 22.0,7.9 32.2,1.5 42.5,3.2"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,677.90",
+            "chg": "−0.32%",
+            "dir": "down",
+            "spark": "1.5,6.9 11.8,1.5 22.0,12.5 32.2,1.9 42.5,8.2"
+          },
+          {
+            "sym": "BTC",
+            "val": "$46,334",
+            "chg": "+1.39%",
+            "dir": "up",
+            "spark": "1.5,6.4 8.3,11.6 15.2,12.5 22.0,9.7 28.8,6.3 35.7,1.5 42.5,4.1"
+          },
+          {
+            "sym": "VIX",
+            "val": "17.4",
+            "chg": "−33.7%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,5.2 15.2,3.5 22.0,2.5 28.8,4.6 35.7,8.8 42.5,12.5"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "AVGO",
+            "chg": "+23.6%",
+            "dir": "up"
+          },
+          {
+            "sym": "AMD",
+            "chg": "+17.1%",
+            "dir": "up"
+          },
+          {
+            "sym": "TSLA",
+            "chg": "+12.7%",
+            "dir": "up"
+          },
+          {
+            "sym": "META",
+            "chg": "+9.41%",
+            "dir": "up"
+          },
+          {
+            "sym": "PFE",
+            "chg": "−9.09%",
+            "dir": "down"
+          },
+          {
+            "sym": "LLY",
+            "chg": "−6.58%",
+            "dir": "down"
+          }
+        ],
+        "as_of": "10:45 AM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-bucks-fined-15m-lose-picks-for-salary-cap-circum",
+          "section": "sports",
+          "headline": "Bucks fined $15m, lose picks for salary cap circumvention in Gary Trent Jr. deal",
+          "beat_label": "NBA",
+          "byline": "Sports desk",
+          "body": [
+            "The NBA fined the Milwaukee Bucks $15 million and stripped them of first-round draft picks in 2031 and 2032 for salary cap circumvention in the signing of guard Gary Trent Jr., the league announced. General manager Jon Horst was suspended without pay through Aug. 31, 2027, and Trent's four-year, $64 million contract was reduced to one year worth $15.2 million as part of the punishment.",
+            "The investigation found that the Bucks signed Trent to a reduced one-year salary last June with an illegal understanding that he would receive a more lucrative four-year deal the following summer, a practice prohibited under the collective bargaining agreement. Salary cap restrictions from the deal will apply to the Bucks through 2030.",
+            "The Bucks, who have the worst record in the Eastern Conference at 5-24, have struggled this season. Trent has averaged 5.8 points in 12 games. The punishment follows a similar $30 million fine against the LA Clippers for violating salary rules involving Kawhi Leonard. The National Basketball Players Association also suspended Trent's agent, Lucas Newton, until June and fined Klutch Sports $750,000.",
+            "\"We accept the NBA's findings and take full responsibility,\" the Bucks said in a statement. \"We apologise to our fans, colleagues and partners and are committed to representing Milwaukee and Wisconsin with the integrity and excellence they expect.\" Trent said, \"I have always prided myself on putting the team first and never intended to violate any rules. Right now, my sole focus is on moving forward and being a valued contributor to my team.\"",
+            "According to ESPN's Shams Charania, the Bucks and Trent are discussing a potential parting of ways, given his reduced role and the team's rebuilding posture. The scheme was reportedly part of an effort to convince Giannis Antetokounmpo to stay, but his representatives had made clear he wanted to move elsewhere. The Bucks said they are \"taking a hard look at how we operate as an organisation\" to prevent future violations."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "ESPN",
+            "Bleacher Report",
+            "Milwaukee Journal Sentinel"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "ESPN",
+              "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
+            },
+            {
+              "outlet": "Bleacher Report",
+              "url": "https://bleacherreport.com/articles/25547140-gary-trent-jr-bucks-discuss-parting-ways-after-nba-amends-contract-probe-new-rumors-reveal"
+            },
+            {
+              "outlet": "Milwaukee Journal Sentinel",
+              "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/19/milwaukee-bucks-nba-draft-picks-gary-trent-jr-salary-cap-infraction-penalties/93316678007/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "The NBA fined the Milwaukee Bucks $15 million.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The NBA stripped the Milwaukee Bucks of first-round draft picks in 2031 and 2032.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The fine and draft pick stripping were for salary cap circumvention in the signing of guard Gary Trent Jr.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "General manager Jon Horst was suspended without pay through Aug. 31, 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "Gary Trent Jr.'s four-year, $64 million contract was reduced to one year worth $15.2 million as part of the punishment.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The investigation found that the Bucks signed Trent to a reduced one-year salary last June with an illegal understanding that he would receive a more lucrative four-year deal the following summer.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The practice of signing a player to a reduced one-year salary with an understanding of a future lucrative deal is prohibited under the collective bargaining agreement.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "Salary cap restrictions from the deal will apply to the Bucks through 2030.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The Bucks have the worst record in the Eastern Conference at 5-24.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "Trent has averaged 5.8 points in 12 games.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The punishment follows a similar $30 million fine against the LA Clippers for violating salary rules involving Kawhi Leonard.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The National Basketball Players Association suspended Trent's agent, Lucas Newton, until June.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The National Basketball Players Association fined Klutch Sports $750,000.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The Bucks said in a statement: 'We accept the NBA's findings and take full responsibility.'",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "The Bucks said in a statement: 'We apologise to our fans, colleagues and partners and are committed to representing Milwaukee and Wisconsin with the integrity and excellence they expect.'",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "Trent said: 'I have always prided myself on putting the team first and never intended to violate any rules.'",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "Trent said: 'Right now, my sole focus is on moving forward and being a valued contributor to my team.'",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              },
+              {
+                "text": "According to ESPN's Shams Charania, the Bucks and Trent are discussing a potential parting of ways.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "The discussion of a potential parting of ways is given his reduced role and the team's rebuilding posture.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "The scheme was reportedly part of an effort to convince Giannis Antetokounmpo to stay.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "Giannis Antetokounmpo's representatives had made clear he wanted to move elsewhere.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "The Bucks said they are 'taking a hard look at how we operate as an organisation' to prevent future violations.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": []
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": [
+        {
+          "id": "tech-ai-faa-whistleblower-says-ai-rollout-leaving-air-tr",
+          "section": "tech-ai",
+          "headline": "FAA whistleblower says AI rollout leaving air traffic controllers 'confused and frustrated'",
+          "beat_label": "FAA / AI",
+          "byline": "Tech / AI desk",
+          "body": [
+            "An air traffic controller with the Federal Aviation Administration has gone public with a whistleblower disclosure to Congress, alleging that the \"hasty integration\" of an artificial intelligence tool called the SMART system has left his colleagues \"confused and frustrated.\" The controller, Michael Rejent, described multiple incidents this fall in which the SMART system's recommendations allegedly contradicted those of local experts, leading to the confusion and frustration.",
+            "In the disclosure, Rejent's lawyers wrote that while he does not dispute the SMART system could be \"potentially beneficial,\" he alleges it has been \"hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.\"",
+            "Separately, FAA Administrator Bryan Bedford has been pushing for a system in which AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes. During a recent meeting, the FAA told air traffic leaders there is an initiative to use human controllers only by \"exception.\" Officials said the effort has no timeline and could take years to implement.",
+            "Last month, the FAA imposed a nationwide ground stop that canceled and delayed thousands of flights. Officials blamed routine maintenance, and Bedford said there was \"zero evidence of anything nefarious and zero evidence of anything AI-related.\" FAA spokeswoman Hannah Walden issued a statement saying the agency sees AI as a potential asset to assist controllers with their responsibilities, and that expanding the use of AI would only happen if it is confirmed to be safe."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.0,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 2,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "TechCrunch",
+            "KLTV.com"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+            },
+            {
+              "outlet": "KLTV.com",
+              "url": "https://www.kltv.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "An air traffic controller with the Federal Aviation Administration has gone public with a whistleblower disclosure to Congress.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Michael Rejent is an air traffic controller with the FAA.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rejent's disclosure alleges that the 'hasty integration' of an AI tool called the SMART system has left his colleagues 'confused and frustrated.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Michael Rejent described multiple incidents this fall in which the SMART system's recommendations allegedly contradicted those of local experts, leading to confusion and frustration.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In the disclosure, Rejent's lawyers wrote that Rejent does not dispute the SMART system could be 'potentially beneficial.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rejent alleges the SMART system has been 'hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "FAA Administrator Bryan Bedford has been pushing for a system in which AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "During a recent meeting, the FAA told air traffic leaders there is an initiative to use human controllers only by 'exception.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Officials said the effort has no timeline and could take years to implement.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Last month, the FAA imposed a nationwide ground stop that canceled and delayed thousands of flights.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Officials blamed the nationwide ground stop on routine maintenance.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Bedford said there was 'zero evidence of anything nefarious and zero evidence of anything AI-related' regarding the ground stop.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "FAA spokeswoman Hannah Walden issued a statement saying the agency sees AI as a potential asset to assist controllers with their responsibilities.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Walden's statement said expanding the use of AI would only happen if it is confirmed to be safe.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.52,
+          "image": {
+            "url": "static/img/2026-12-20/tech-ai-faa-whistleblower-says-ai-rollout-leaving-air-tr.jpg",
+            "alt": "Photograph of Federal Aviation Administration building or air traffic control tower",
+            "credit": "Photo: Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+            "license": "CC BY-SA 4.0",
+            "width": 1000,
+            "height": 563
+          }
+        }
+      ]
+    }
+  },
+  "front_page": [
+    {
+      "section": "world",
+      "story_id": "world-ukraine-strikes-crimea-bridge-again-with-over-20"
+    },
+    {
+      "section": "world",
+      "story_id": "world-israeli-protests-turn-violent-as-netanyahu-calls"
+    },
+    {
+      "section": "tech-ai",
+      "story_id": "tech-ai-faa-whistleblower-says-ai-rollout-leaving-air-tr"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "world",
+      "headline": "Romania accuses Russia of drone attacks on three cargo ships in its waters",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "Federal Reserve raises interest rates for first time since 2023, signals more hikes in 2027",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "Stocks Rally Out of Correction Territory as Analysts Debate Sustainability and 2027 Outlook",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "MLB lockout threatens Arizona spring training economy as small businesses brace for 'catastrophic' losses",
+      "reason": "re-verification error after revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "FDA approves clinical trial injecting concentrated bleach into advanced cancer patients",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "New Medicaid Work Rules Could Strip Coverage From Millions, Even With Volunteering Option",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    }
+  ]
+}
