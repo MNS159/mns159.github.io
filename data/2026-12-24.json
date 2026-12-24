@@ -1,0 +1,1536 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-24T17:23:43+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-tensions-rise-between-u-s-and-cuba-amid-threats-",
+          "section": "politics",
+          "headline": "Tensions rise between U.S. and Cuba amid threats of military action",
+          "beat_label": "Foreign Policy",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.05,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 3,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "The Hill",
+            "BBC",
+            "ABC News - Breaking News, Latest News and Videos"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/policy/defense/6301026-hillary-clinton-cuba-military-action/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The Trump administration has maintained an oil blockade against Cuba since January.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "The Trump administration has threatened tariffs on countries that supply the island with fuel.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "The Trump administration has imposed additional sanctions on Cuban officials and businesses.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "A U.S. Southern Command spokesperson confirmed in late December that U.S. forces were conducting training exercises near Cuban waters, including amphibious operations.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "ABC News sources said several hundred Marines were sent to the Guantanamo Bay base for these exercises.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "In May, the Department of Justice charged Raúl Castro, Cuba's former president, with murder for his alleged role in a 1996 attack on two humanitarian planes.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "President Trump told Politico on Tuesday there is 'no immediate situation' requiring military action against Cuba.",
+                "status": "supported",
+                "source_ids": [
+                  "Politico"
+                ]
+              },
+              {
+                "text": "President Trump told Politico that the situation could change depending on whether Cuba is found to have weapons.",
+                "status": "supported",
+                "source_ids": [
+                  "Politico"
+                ]
+              },
+              {
+                "text": "In January, the U.S. military seized Venezuelan President Nicolás Maduro from his compound in Caracas.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Two U.S. officials confirmed to ABC News that a top-level Pentagon meeting last week discussed possible military options against Cuba.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "One U.S. official said the Pentagon meeting was not a sign of imminent action.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Cuban President Miguel Díaz-Canel said any invading force would face 'hell on earth.'",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Cuba's Revolutionary Armed Forces Ministry posted that Cuba would not be intimidated into weakening its resolve.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Former Secretary of State Hillary Clinton said she believes the administration will 'move on Cuba' within the next two to four weeks.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Former Defense Secretary Leon Panetta said the idea of U.S. strikes on Cuba 'doesn't make a hell of a lot of sense.'",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Leon Panetta warned an operation in Cuba would be far more complex than the raid that captured Maduro.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "A top Democrat, per BBC reporting, said a U.S. invasion of Cuba would be an 'invitation to disaster.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Republican Sen. Jerry Moran said Congress would need to authorize any military action against Cuba.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Republican Sen. Jerry Moran stated there is 'no indication that Cuba poses an imminent threat to the U.S.'",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Secretary of State Marco Rubio said Cuba 'is a failed state, and it has to change.'",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "Marco Rubio added the U.S. would 'do everything we can to accelerate that.'",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "President Trump said any decision on military action depends on confirming whether Cuba possesses weapons.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              },
+              {
+                "text": "President Trump said 'we'll have to see that... but we'll figure it out' regarding Cuba's weapons.",
+                "status": "supported",
+                "source_ids": [
+                  "ABC News"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "The Trump administration has maintained an oil blockade against Cuba since January, threatening tariffs on countries that supply the island with fuel, alongside additional sanctions on Cuban officials and businesses.",
+              "A U.S. Southern Command spokesperson confirmed in late December that U.S. forces were conducting training exercises near Cuban waters, including amphibious operations; ABC News sources said several hundred Marines were sent to the Guantanamo Bay base for these exercises.",
+              "In May, the Department of Justice charged Raúl Castro, Cuba's former president, with murder for his alleged role in a 1996 attack on two humanitarian planes.",
+              "President Trump told Politico on Tuesday there is 'no immediate situation' requiring military action against Cuba but said that could change depending on whether Cuba is found to have weapons.",
+              "In January, the U.S. military seized Venezuelan President Nicolás Maduro from his compound in Caracas, an operation frequently cited as a comparison point for potential action in Cuba.",
+              "Two U.S. officials confirmed to ABC News that a top-level Pentagon meeting last week discussed possible military options against Cuba, though one official said this was not a sign of imminent action.",
+              "Cuban President Miguel Díaz-Canel said any invading force would face 'hell on earth,' and Cuba's Revolutionary Armed Forces Ministry posted that Cuba would not be intimidated into weakening its resolve."
+            ],
+            "analysis": "Tensions between Washington and Havana have escalated through 2025 via a combination of economic pressure—an oil blockade and expanded sanctions—and military signaling, including troop movements near Guantanamo Bay and a Justice Department indictment of a former Cuban president. The administration frames these moves as part of a broader regional pressure campaign that already culminated in the January seizure of Venezuela's Nicolás Maduro, raising speculation that Cuba could be next. However, unlike Venezuela, Cuba's government has signaled it would respond with organized armed resistance rather than a quick capitulation, and experts note the U.S. lacks a clear successor government to install, complicating any post-intervention plan.",
+            "debate": {
+              "dem": [
+                "Former Secretary of State Hillary Clinton said she believes the administration will 'move on Cuba' within the next two to four weeks.",
+                "Former Defense Secretary Leon Panetta said the idea of U.S. strikes on Cuba 'doesn't make a hell of a lot of sense,' warning an operation there would be far more complex than the raid that captured Maduro.",
+                "A top Democrat, per BBC reporting, said a U.S. invasion of Cuba would be an 'invitation to disaster.'"
+              ],
+              "rep": [
+                "Republican Sen. Jerry Moran said Congress would need to authorize any military action against Cuba, stating there is 'no indication that Cuba poses an imminent threat to the U.S.'",
+                "Secretary of State Marco Rubio said Cuba 'is a failed state, and it has to change,' adding the U.S. would 'do everything we can to accelerate that.'",
+                "President Trump said any decision on military action depends on confirming whether Cuba possesses weapons, saying 'we'll have to see that... but we'll figure it out.'"
+              ]
+            },
+            "steelman": "Across both parties, the debate centers less on whether Cuba's government is troubled and more on process and feasibility—whether any action requires congressional authorization and whether a Cuba operation could replicate the swift Maduro-style raid given Cuba's stated plans for armed resistance and the absence of a clear successor government.",
+            "implications": "Whether tensions escalate further will likely hinge on two unresolved questions raised directly by officials: whether intelligence confirms Cuba possesses weapons that Trump has cited as a potential trigger, and whether any military action would proceed with or without congressional authorization, a point already disputed within Trump's own party."
+          },
+          "interestingness": 0.7,
+          "significance": 0.7,
+          "image": {
+            "url": "static/img/2026-12-24/politics-tensions-rise-between-u-s-and-cuba-amid-threats.jpg",
+            "alt": "Photograph of Guantanamo Bay Naval Base or Cuba government building",
+            "credit": "Photo: Published for E.G. Gonzalez, Guantanamo Bay by Curt Teich &amp; Co., Chicago / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1000,
+            "height": 637
+          }
+        },
+        {
+          "id": "politics-congress-tightens-chip-export-restrictions-amid-",
+          "section": "politics",
+          "headline": "Congress tightens chip export restrictions amid China tensions",
+          "beat_label": "Tech",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "Fox News",
+            "NYT",
+            "Global Sanctions and Export Controls Blog",
+            "Politico"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
+              "lean": 0.5,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Global Sanctions and Export Controls Blog",
+              "url": "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+            },
+            {
+              "outlet": "Politico",
+              "url": "https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435",
+              "lean": -0.1,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The Senate passed the Export Controls Modernization Act (S. 6088) by unanimous consent on Dec. 20.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The House passed the Export Controls Modernization Act (S. 6088) 331-0 on Dec. 21.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The bill has moved to President Trump's desk.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The legislation codifies licensing requirements for exports of advanced AI chips and chipmaking equipment to China and other 'countries of concern'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The legislation would pressure the Netherlands, Japan and other allies to align their export controls with Washington's or face unilateral U.S. controls.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "As of Tuesday, Trump had not said whether he would sign the bill.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump warned the bill could drive semiconductor stocks 'down very substantially'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump said the bill 'affects trade with China'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump separately criticized the bill as 'likely to cause a large-scale trade war, and worse.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "China's Commerce Ministry threatened unspecified countermeasures on Tuesday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Reuters reported Wednesday that Beijing is weighing sweeping new rare-earth export restrictions, including a possible outright ban.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "China accounted for 91% of the world's refined rare-earth output used in magnets in 2024, according to the International Energy Agency.",
+                "status": "supported",
+                "source_ids": [
+                  "International Energy Agency"
+                ]
+              },
+              {
+                "text": "Pentagon FY2026 budget documents state that a disrupted rare-earth supply chain could delay delivery of F-35 fighter jets.",
+                "status": "supported",
+                "source_ids": [
+                  "Pentagon FY2026 budget documents"
+                ]
+              },
+              {
+                "text": "Each F-35 fighter jet contains 900+ pounds of rare earths.",
+                "status": "supported",
+                "source_ids": [
+                  "Pentagon FY2026 budget documents"
+                ]
+              },
+              {
+                "text": "Pentagon FY2026 budget documents state that a disrupted rare-earth supply chain could delay delivery of Virginia-class submarines.",
+                "status": "supported",
+                "source_ids": [
+                  "Pentagon FY2026 budget documents"
+                ]
+              },
+              {
+                "text": "Each Virginia-class submarine contains 9,200 pounds of rare earths.",
+                "status": "supported",
+                "source_ids": [
+                  "Pentagon FY2026 budget documents"
+                ]
+              },
+              {
+                "text": "A July 2025 GAO report found the Pentagon paused F-35 manufacturing for several months after prohibited Chinese-made magnets were found in the aircraft's supply chain.",
+                "status": "supported",
+                "source_ids": [
+                  "GAO"
+                ]
+              },
+              {
+                "text": "Reuters' May 2025 analysis of Chinese customs data found exports of yttrium, dysprosium and terbium fell roughly 50% after China imposed rare-earth export restrictions in April 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Those restrictions were suspended under a trade truce until Jan. 10.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The U.S. Trade and Development Agency announced Dec. 14 funding for a feasibility study on a critical-minerals hub in Azerbaijan.",
+                "status": "supported",
+                "source_ids": [
+                  "U.S. Trade and Development Agency"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "The Senate passed the Export Controls Modernization Act (S. 6088) by unanimous consent on Dec. 20, and the House passed it 331-0 on Dec. 21; the bill has moved to President Trump's desk.",
+              "The legislation codifies licensing requirements for exports of advanced AI chips and chipmaking equipment to China and other 'countries of concern,' and would pressure the Netherlands, Japan and other allies to align their export controls with Washington's or face unilateral U.S. controls.",
+              "As of Tuesday, Trump had not said whether he would sign the bill, warning it could drive semiconductor stocks 'down very substantially' and that it 'affects trade with China'; he separately criticized it as 'likely to cause a large-scale trade war, and worse.'",
+              "China's Commerce Ministry threatened unspecified countermeasures on Tuesday, and Reuters reported Wednesday that Beijing is weighing sweeping new rare-earth export restrictions, including a possible outright ban.",
+              "China accounted for 91% of the world's refined rare-earth output used in magnets in 2024, according to the International Energy Agency.",
+              "Pentagon FY2026 budget documents state that a disrupted rare-earth supply chain could delay delivery of F-35 fighter jets (900+ pounds of rare earths each) and Virginia-class submarines (9,200 pounds each).",
+              "A July 2025 GAO report found the Pentagon paused F-35 manufacturing for several months after prohibited Chinese-made magnets were found in the aircraft's supply chain.",
+              "Reuters' May 2025 analysis of Chinese customs data found exports of yttrium, dysprosium and terbium fell roughly 50% after China imposed rare-earth export restrictions in April 2025; those restrictions were suspended under a trade truce until Jan. 10, and the U.S. Trade and Development Agency announced Dec. 14 funding for a feasibility study on a critical-minerals hub in Azerbaijan."
+            ],
+            "analysis": "The Export Controls Modernization Act represents a rare instance of unanimous congressional action, tightening U.S. licensing rules for advanced AI chips and chipmaking equipment destined for China while pushing allied governments to match American restrictions or risk being subject to them unilaterally. The bill's path to enactment is now uncertain, as it awaits the president's signature amid his own public ambivalence about its economic and diplomatic costs. The dispute sits atop a deeper structural reality: the United States depends heavily on Chinese-refined rare-earth elements for defense manufacturing, while China depends on access to U.S.-designed chip technology and, more broadly, on U.S.-linked trade and financial systems. That mutual dependence is why China's threatened rare-earth countermeasures and the chip restrictions are being discussed together — each side holds leverage the other needs, and documented supply disruptions (the F-35 magnet pause, the 2025 rare-earth export drop) show the risk is not merely theoretical.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Both the chip restrictions and the threatened rare-earth response illustrate a shared vulnerability: U.S. defense production depends on Chinese-refined materials just as Chinese AI development depends on U.S.-designed chips, meaning any escalation carries real costs for both sides rather than being a one-sided lever for either.",
+            "implications": "The bill's fate now depends on whether Trump signs or vetoes it, a decision that will shape both near-term market reaction and the trajectory of the broader U.S.-China trade relationship. If Beijing follows through on rare-earth restrictions, defense contractors and chipmakers could face renewed supply disruptions similar to the 2025 F-35 magnet pause, adding urgency to U.S. and allied efforts — such as the Azerbaijan minerals-hub study and domestic extraction projects — to diversify rare-earth supply chains, though officials and experts agree that process will take years to materially reduce dependence on China."
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-russia-and-ukraine-trade-accusations-of-ceasefir",
+          "section": "world",
+          "headline": "Christmas Ceasefire Largely Holds Despite Mutual Accusations of Violations",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "A US-brokered 48-hour Christmas ceasefire between Russia and Ukraine appeared to be largely holding on Thursday, despite mutual accusations of violations, as Ukrainian President Volodymyr Zelensky and Russian President Vladimir Putin acknowledged the truce had brought a halt to major aerial attacks. The ceasefire, which began at 11 p.m. local time Wednesday, followed a deadly Russian barrage that killed at least 16 people in the hours before it took effect, including nine in Zaporizhzhia and six in Kyiv. Russia launched more than 80 missiles and 200 drones ahead of the truce, also striking Dnipro and setting the Kyiv offices of the International Committee of the Red Cross on fire.",
+            "Both sides reported breaches. Russia's Defense Ministry accused Ukraine of 346 violations, while Zelensky said violations were confined to frontline communities and involved smaller drone attacks, shelling, and gunfire, resulting in dead and wounded. Putin described the violations as \"minor\" and of \"no significant consequence.\" The U.S. began monitoring the truce through a system run from U.S. European Command, with Ukrainian and Russian intelligence officials in the same group, according to Davyd Arakhamia, head of the parliamentary faction of Ukraine's ruling party.",
+            "The ceasefire is the first of three 48-hour pauses planned over the holidays—Christmas, New Year's (Dec. 31 to Jan. 2), and Orthodox Christmas (Jan. 6 to Jan. 8). Ukraine moved its official Christmas holiday to Dec. 25 from Jan. 7 in 2023. The truce was requested by U.S. President Donald Trump, who called it \"an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine.\" Previous ceasefires have been marked by violations and pre-truce attacks.",
+            "Zelensky called for the three truces to be combined into a continuous ceasefire, a call backed by the UK, France, Germany, Italy, Poland, and the European Commission, who said in a joint declaration that the planned truces offered \"a unique opportunity to move towards a more permanent peace.\" The Kremlin dismissed the prospect, with spokesman Dmitry Peskov saying Moscow was operating on the assumption that three separate ceasefires had been agreed and no further decisions had been made. In Kyiv, residents expressed relief but skepticism. \"I don't believe the war will finish soon, honestly,\" said Olha, 41. Another resident, Victoria, said the ceasefire would allow people to \"have some rest\" and celebrate \"peacefully,\" adding: \"We wish it would last longer than just two days.\"",
+            "Zelensky also said teams were working on another prisoner swap, to take place \"in the near future,\" following a mid-December exchange in which each side returned 1,002 prisoners of war. The war, which began with Russia's full-scale invasion in 2022, is on course for 2026 to become its deadliest year for civilians so far, according to the BBC. Emergency crews continued working Thursday in cities hit before the ceasefire, as Zelensky thanked the U.S. for its role in securing the pause."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.1,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 2,
+              "center": 3,
+              "conservative": 1
+            }
+          },
+          "covered_by": [
+            "BBC",
+            "NPR",
+            "Reuters",
+            "ABC News - Breaking News, Latest News and Videos",
+            "NBC News",
+            "WSJ"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+            },
+            {
+              "outlet": "NBC News",
+              "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934",
+              "lean": -0.3,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "WSJ",
+              "url": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae",
+              "lean": 0.2,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "A US-brokered 48-hour Christmas ceasefire between Russia and Ukraine appeared to be largely holding on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Ukrainian President Volodymyr Zelensky acknowledged the truce had brought a halt to major aerial attacks.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Russian President Vladimir Putin acknowledged the truce had brought a halt to major aerial attacks.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The ceasefire began at 11 p.m. local time Wednesday.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "A deadly Russian barrage killed at least 16 people in the hours before the ceasefire took effect.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Nine of those killed were in Zaporizhzhia.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Six of those killed were in Kyiv.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Russia launched more than 80 missiles ahead of the truce.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Russia launched more than 200 drones ahead of the truce.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Russia struck Dnipro ahead of the truce.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Russia set the Kyiv offices of the International Committee of the Red Cross on fire ahead of the truce.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Russia's Defense Ministry accused Ukraine of 346 violations.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelensky said violations were confined to frontline communities and involved smaller drone attacks, shelling, and gunfire, resulting in dead and wounded.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Putin described the violations as 'minor' and of 'no significant consequence.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The U.S. began monitoring the truce through a system run from U.S. European Command.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Ukrainian and Russian intelligence officials were in the same monitoring group.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Davyd Arakhamia is the head of the parliamentary faction of Ukraine's ruling party.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The ceasefire is the first of three 48-hour pauses planned over the holidays.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The three pauses are for Christmas, New Year's (Dec. 31 to Jan. 2), and Orthodox Christmas (Jan. 6 to Jan. 8).",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Ukraine moved its official Christmas holiday to Dec. 25 from Jan. 7 in 2023.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The truce was requested by U.S. President Donald Trump.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Trump called the truce 'an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Previous ceasefires have been marked by violations and pre-truce attacks.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelensky called for the three truces to be combined into a continuous ceasefire.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The UK, France, Germany, Italy, Poland, and the European Commission backed Zelensky's call.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The UK, France, Germany, Italy, Poland, and the European Commission said in a joint declaration that the planned truces offered 'a unique opportunity to move towards a more permanent peace.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The Kremlin dismissed the prospect of a continuous ceasefire.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Kremlin spokesman Dmitry Peskov said Moscow was operating on the assumption that three separate ceasefires had been agreed and no further decisions had been made.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelensky said teams were working on another prisoner swap, to take place 'in the near future.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "A mid-December prisoner exchange occurred in which each side returned 1,002 prisoners of war.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The war began with Russia's full-scale invasion in 2022.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "According to the BBC, the war is on course for 2026 to become its deadliest year for civilians so far.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Emergency crews continued working Thursday in cities hit before the ceasefire.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Zelensky thanked the U.S. for its role in securing the pause.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.753,
+          "image": {
+            "url": "static/img/2026-12-24/world-russia-and-ukraine-trade-accusations-of-ceasefir.jpg",
+            "alt": "Photograph of Zaporizhzhia city in Ukraine",
+            "credit": "Photo: Олег Довгаль / Wikimedia Commons (CC BY-SA 3.0)",
+            "license": "CC BY-SA 3.0",
+            "width": 1000,
+            "height": 750
+          }
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,435.00",
+            "chg": "+7.86%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,7.2 15.2,4.7 22.0,3.5 28.8,4.3 35.7,2.8 42.5,1.5"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "25,214.62",
+            "chg": "+9.12%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,6.4 15.2,3.5 22.0,2.7 28.8,4.4 35.7,2.7 42.5,1.5"
+          },
+          {
+            "sym": "Dow",
+            "val": "50,547.85",
+            "chg": "+5.94%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,8.1 15.2,5.6 22.0,4.6 28.8,4.7 35.7,3.3 42.5,1.5"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,707.07",
+            "chg": "+4.70%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,5.8 15.2,3.7 22.0,2.8 28.8,4.8 35.7,3.5 42.5,1.5"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "5.03%",
+            "chg": "+14 bp",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,6.5 15.2,5.9 22.0,3.4 28.8,3.3 35.7,2.0 42.5,1.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$81.09",
+            "chg": "−0.52%",
+            "dir": "down",
+            "spark": "1.5,11.1 9.7,12.0 17.9,9.6 26.1,1.5 34.3,11.8 42.5,12.5"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,648.40",
+            "chg": "−2.31%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,6.4 17.9,10.0 26.1,12.5 34.3,11.5 42.5,8.9"
+          },
+          {
+            "sym": "BTC",
+            "val": "$49,731",
+            "chg": "+8.81%",
+            "dir": "up",
+            "spark": "1.5,10.8 8.3,7.7 15.2,9.2 22.0,12.5 28.8,5.6 35.7,7.8 42.5,1.5"
+          },
+          {
+            "sym": "VIX",
+            "val": "15.0",
+            "chg": "−36.9%",
+            "dir": "down",
+            "spark": "1.5,1.5 8.3,5.7 15.2,9.5 22.0,10.0 28.8,9.5 35.7,11.6 42.5,12.5"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "NVDA",
+            "chg": "+19.4%",
+            "dir": "up"
+          },
+          {
+            "sym": "AMD",
+            "chg": "+16.9%",
+            "dir": "up"
+          },
+          {
+            "sym": "AVGO",
+            "chg": "+14.5%",
+            "dir": "up"
+          },
+          {
+            "sym": "NFLX",
+            "chg": "+12.0%",
+            "dir": "up"
+          },
+          {
+            "sym": "META",
+            "chg": "+12.0%",
+            "dir": "up"
+          },
+          {
+            "sym": "GOOGL",
+            "chg": "+11.5%",
+            "dir": "up"
+          }
+        ],
+        "as_of": "12:26 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-mlb-doubles-down-on-salary-cap-push-claims-seven",
+          "section": "sports",
+          "headline": "MLB doubles down on salary cap push, claims seven years of losses in letter to Congress",
+          "beat_label": "MLB Lockout",
+          "byline": "Sports desk",
+          "body": [
+            "Major League Baseball commissioner Rob Manfred, in a 25-page letter to 12 House Democrats on Wednesday, reiterated the league's push for a salary cap and claimed that MLB has operated at a loss for the past seven seasons, but did not disclose how much money was lost or which teams were profitable. The letter was a response to a request from lawmakers led by Rep. Dave Min of California and Rep. Mark Pocan of Wisconsin, who had asked the league to provide annual profit-and-loss figures for each of its 30 teams from 2017 through 2026. Manfred wrote that \"each year some Clubs are profitable while others are not,\" but did not open MLB's books. The league's response drew sharp criticism from the MLB Players Association, which said in a statement, \"The league's response is filled with its usual distortions, mischaracterizations, and omissions. They also completely ignored the congressional request for financial information.\"",
+            "The financial picture is complicated by differing accounting methods. Forbes estimates that in 2025, 12 teams lost a combined $599 million while the other 18 made $683 million, yielding a net operating income of $84 million. However, Forbes excludes postseason revenue and measures earnings before interest, taxes, depreciation, and amortization, so a team can appear profitable by that measure and still post a net loss. Neither figure accounts for the rising value of teams: the New York Yankees, for example, lost an estimated $53 million in 2025 but were valued at more than $12 billion after a financing deal in August. Lawmakers asked whether owners want a cap to drive up franchise values; Manfred denied that, arguing that greater competitive balance would lift both revenue and team values.",
+            "Under the current proposal, each team would face a projected $258.2 million payroll cap and a $180.2 million floor in 2028, with the major league minimum salary rising from $780,000 to $1 million in 2027. MLB estimates the Los Angeles Dodgers would have to cut payroll by $176 million, the most of any team, while the Miami Marlins would need to roughly double theirs to meet the floor. Manfred wrote that the league proposed sharing all media revenue equally among the 30 clubs, with additional payments to help smaller-market teams cover higher payrolls. The union said in November it agrees to share all media revenue equally, but without a salary cap. The last time owners pushed for a firm cap was in 1994, leading to a strike that wiped out the World Series.",
+            "Manfred used the Pittsburgh Pirates and other small-market teams as examples of why a cap is needed, writing that the Los Angeles Dodgers generate roughly six times as much local revenue as teams like the Pirates, Kansas City Royals, and Minnesota Twins. He noted that since 1998, teams in the top five of payroll have averaged 89 wins per season, while teams in the bottom five have averaged 75 wins. He listed several star players who left small markets for larger ones, including former Detroit Tiger Tarik Skubal, who was traded to the Dodgers and later signed with the New York Mets. \"The Pittsburgh Pirates are in a similar position with Cy Young Award winner Paul Skenes,\" Manfred wrote, \"who becomes a free agent after the 2029 season.\" The commissioner argued that a more equitable distribution of star players across markets would help attract larger audiences.",
+            "The labor agreement that expired Dec. 1 set no cap or floor on team payrolls, and players were not guaranteed a fixed share of revenue. MLB says its proposal would give major league players half of what it defines as baseball revenue, which it calculates as about 47 cents of every dollar currently, down from nearly 58 cents under the 2003-2006 contract. The union disputes that figure, saying players already receive more than 55% of revenue under its reading of the proposal, and that an even split would be a cut. MLB projects that major league players would earn $236 million more in 2028 under its proposal than they did in 2026. Negotiations are not expected to resume until January, putting the start of the 2027 season at risk. Spring training workouts are scheduled to begin Feb. 9, and opening day is March 24. The lawmakers urged MLB to bargain in good faith, warning that a lockout threatens the livelihoods of thousands of workers who depend on a full season of games."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.1,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 8,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "Politico",
+            "Fortune",
+            "The Detroit News",
+            "Lyndy's Sports Annuals",
+            "Detroit Free Press",
+            "Pittsburgh Post-Gazette",
+            "BoSox Injection",
+            "Newser"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Politico",
+              "url": "https://www.politico.com/live-updates/2026/12/23/congress/mlb-doubles-down-to-dems-on-salary-cap-01227069",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Fortune",
+              "url": "https://fortune.com/2026/12/24/mlb-revenue-losses-team-values-salary-cap-lockout/"
+            },
+            {
+              "outlet": "The Detroit News",
+              "url": "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/23/tarik-skubal-more-valuable-to-mlb-as-a-tiger-commish-tells-congress/93368763007/"
+            },
+            {
+              "outlet": "Lyndy's Sports Annuals",
+              "url": "https://lindyssports.com/mlb/mlb-owners-hide-ridiculous-salary-cap-shenanigans-in-fine-print"
+            },
+            {
+              "outlet": "Detroit Free Press",
+              "url": "https://www.freep.com/story/sports/mlb/tigers/2026/12/24/detroit-tigers-tarik-skubal-new-york-mets-mlb-lockout-rob-manfred-letter-congress/93371138007/"
+            },
+            {
+              "outlet": "Pittsburgh Post-Gazette",
+              "url": "https://www.post-gazette.com/sports/pirates/manfred-congress-letter-pirates-salary-cap-6PEDDCP2OBC4XC7BJRNPPUWHKA/"
+            },
+            {
+              "outlet": "BoSox Injection",
+              "url": "https://bosoxinjection.com/mlbs-red-sox-jake-bauers-comment-in-letter-to-congress-shows-its-desperation-in-salary-cap-argument"
+            },
+            {
+              "outlet": "Newser",
+              "url": "https://www.newser.com/story/402209/past-7-seasons-have-been-losers-mlb-tells-congress.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Major League Baseball commissioner Rob Manfred sent a 25-page letter to 12 House Democrats on Wednesday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The letter reiterated the league's push for a salary cap.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred claimed that MLB has operated at a loss for the past seven seasons.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred did not disclose how much money was lost or which teams were profitable.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The letter was a response to a request from lawmakers led by Rep. Dave Min of California and Rep. Mark Pocan of Wisconsin.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The lawmakers had asked the league to provide annual profit-and-loss figures for each of its 30 teams from 2017 through 2026.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred wrote that 'each year some Clubs are profitable while others are not'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred did not open MLB's books.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The MLB Players Association said in a statement: 'The league's response is filled with its usual distortions, mischaracterizations, and omissions. They also completely ignored the congressional request for financial information.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Forbes estimates that in 2025, 12 teams lost a combined $599 million.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Forbes estimates that in 2025, the other 18 teams made $683 million.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Forbes estimates that in 2025, net operating income was $84 million.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Forbes excludes postseason revenue.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Forbes measures earnings before interest, taxes, depreciation, and amortization.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "A team can appear profitable by Forbes' measure and still post a net loss.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Neither Forbes' figure accounts for the rising value of teams.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The New York Yankees lost an estimated $53 million in 2025.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The New York Yankees were valued at more than $12 billion after a financing deal in August.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Lawmakers asked whether owners want a cap to drive up franchise values.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred denied that owners want a cap to drive up franchise values.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred argued that greater competitive balance would lift both revenue and team values.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Under the current proposal, each team would face a projected $258.2 million payroll cap in 2028.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Under the current proposal, each team would face a projected $180.2 million floor in 2028.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Under the current proposal, the major league minimum salary would rise from $780,000 to $1 million in 2027.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "MLB estimates the Los Angeles Dodgers would have to cut payroll by $176 million under the proposal.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "MLB estimates the Miami Marlins would need to roughly double their payroll to meet the floor.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred wrote that the league proposed sharing all media revenue equally among the 30 clubs.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred wrote that the league proposed additional payments to help smaller-market teams cover higher payrolls.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The union said in November it agrees to share all media revenue equally, but without a salary cap.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The last time owners pushed for a firm cap was in 1994.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The 1994 push for a cap led to a strike that wiped out the World Series.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred wrote that the Los Angeles Dodgers generate roughly six times as much local revenue as teams like the Pittsburgh Pirates, Kansas City Royals, and Minnesota Twins.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred noted that since 1998, teams in the top five of payroll have averaged 89 wins per season.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred noted that since 1998, teams in the bottom five of payroll have averaged 75 wins per season.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred listed several star players who left small markets for larger ones, including former Detroit Tiger Tarik Skubal.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Tarik Skubal was traded to the Dodgers and later signed with the New York Mets.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred wrote: 'The Pittsburgh Pirates are in a similar position with Cy Young Award winner Paul Skenes, who becomes a free agent after the 2029 season.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Manfred argued that a more equitable distribution of star players across markets would help attract larger audiences.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The labor agreement that expired Dec. 1 set no cap or floor on team payrolls.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The labor agreement that expired Dec. 1 did not guarantee players a fixed share of revenue.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "MLB says its proposal would give major league players half of what it defines as baseball revenue.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "MLB calculates that as about 47 cents of every dollar currently.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "MLB calculates that as down from nearly 58 cents under the 2003-2006 contract.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The union disputes that figure, saying players already receive more than 55% of revenue under its reading of the proposal.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The union says that an even split would be a cut.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "MLB projects that major league players would earn $236 million more in 2028 under its proposal than they did in 2026.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Negotiations are not expected to resume until January.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Spring training workouts are scheduled to begin Feb. 9.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Opening day is scheduled for March 24.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The lawmakers urged MLB to bargain in good faith.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The lawmakers warned that a lockout threatens the livelihoods of thousands of workers who depend on a full season of games.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": [
+        {
+          "id": "health-science-measles-cases-and-political-challenges-mount-as-",
+          "section": "health-science",
+          "headline": "Measles cases and political challenges mount as CDC elimination plan faces hurdles",
+          "beat_label": "Public Health",
+          "byline": "Health & Science desk",
+          "body": [
+            "Public health officials are warning that Health and Human Services Secretary Robert F. Kennedy Jr. could undermine the Centers for Disease Control and Prevention’s plan to eliminate measles, even as new evidence of the virus’s spread emerges in multiple states. The warnings come amid a rise in measles cases nationally and in neighboring states, according to the Delaware Division of Public Health, which on December 23, 2026, announced a potential measles exposure at Nemours Children’s Hospital in Delaware. The exposure occurred on December 21 when an out-of-state patient was transported through the pediatric intensive care unit (Pod C), the CT scanner near the emergency department, and a restricted-access patient care elevator bank between 10:00 a.m. and 1:00 p.m. The window for post-exposure medication closes December 24; unvaccinated individuals in those areas are urged to contact Newark Urgent Care at 302-738-4300 for emergency vaccination.",
+            "Separately, the South Carolina Department of Public Health confirmed on Wednesday the presence of measles in a wastewater sample collected from the Greer Commission of Public Works’ Maple Creek Wastewater Treatment Plant, which serves more than 16,925 accounts in the Greer area. The positive result appeared during routine weekly testing. Dr. Brannon Traxler, acting DPH director, said, “Measles is extremely contagious. Wastewater collection tells us when a disease such as measles is present in a particular area and allows us to notify residents in that community to take extra precautions and consider getting vaccinated with the MMR vaccine if they are not already immunized or have natural immunity from prior exposure to the disease.” The last confirmed measles case in South Carolina was reported December 3. Wastewater surveillance can detect virus shedding even when individuals are asymptomatic or have not reported illness; the virus in wastewater poses no danger to drinking water, officials said.",
+            "Measles symptoms include fever, cough, red eyes, and runny nose, followed by a rash that begins on the face and spreads downward, typically lasting five to six days. The virus spreads through the air when an infected person breathes, coughs, or sneezes and can remain infectious in a confined space for up to two hours after the person leaves. Infected individuals are contagious from four days before the rash appears through four days after its onset. The MMR vaccine is over 97% effective at preventing infection after two doses. Children should receive the first dose at 12 to 15 months and the second at 4 to 6 years; infants 6 to 11 months traveling internationally or in outbreak areas should get an early dose. People born before 1957 are generally presumed immune due to childhood infection. Pregnant women and immunocompromised individuals should not receive the MMR vaccine or should delay it, and should consult a health care provider.",
+            "The Delaware Division of Public Health noted that unvaccinated individuals, pregnant persons, immunocompromised people, and children under 6 months face the highest risk of severe complications. DPH has expanded mobile vaccination outreach across the state; details are available at de.gov/measles. Health care providers who identify potential cases should contact the DPH Office of Infectious Disease Epidemiology at 302-744-4990 during business hours or the 24-hour reporting line at 1-888-295-5156. The CDC’s National Wastewater Surveillance System receives data from South Carolina’s testing, which is conducted at the state public health laboratory in partnership with CDC-contracted laboratories. The Hill reported that public health officials warn Kennedy could undermine the CDC’s measles elimination plan."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.0,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 4,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "The Hill",
+            "WYFF",
+            "CIDRAP",
+            "State of Delaware News (.gov)"
+          ],
+          "anchored_on": [],
+          "reliability": "medium",
+          "sources": [
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/policy/healthcare/6299836-public-health-officials-support-framework/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "WYFF",
+              "url": "https://www.wyff4.com/article/measles-presence-confirmed-wastewater-sample/74784791"
+            },
+            {
+              "outlet": "CIDRAP",
+              "url": "https://www.cidrap.umn.edu/adult-non-flu-vaccines/us-plan-again-eliminate-measles-new-surgeon-general-and-vaccine-injury"
+            },
+            {
+              "outlet": "State of Delaware News (.gov)",
+              "url": "https://news.delaware.gov/2026/12/23/potential-measles-exposure-at-nemours-childrens-hospital/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Public health officials are warning that Health and Human Services Secretary Robert F. Kennedy Jr. could undermine the Centers for Disease Control and Prevention’s plan to eliminate measles.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "New evidence of the virus’s spread emerges in multiple states.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The warnings come amid a rise in measles cases nationally and in neighboring states, according to the Delaware Division of Public Health.",
+                "status": "supported",
+                "source_ids": [
+                  "Delaware Division of Public Health"
+                ]
+              },
+              {
+                "text": "On December 23, 2026, the Delaware Division of Public Health announced a potential measles exposure at Nemours Children’s Hospital in Delaware.",
+                "status": "supported",
+                "source_ids": [
+                  "Delaware Division of Public Health"
+                ]
+              },
+              {
+                "text": "The exposure occurred on December 21 when an out-of-state patient was transported through the pediatric intensive care unit (Pod C), the CT scanner near the emergency department, and a restricted-access patient care elevator bank between 10:00 a.m. and 1:00 p.m.",
+                "status": "supported",
+                "source_ids": [
+                  "Delaware Division of Public Health"
+                ]
+              },
+              {
+                "text": "The window for post-exposure medication closes December 24.",
+                "status": "supported",
+                "source_ids": [
+                  "Delaware Division of Public Health"
+                ]
+              },
+              {
+                "text": "Unvaccinated individuals in those areas are urged to contact Newark Urgent Care at 302-738-4300 for emergency vaccination.",
+                "status": "supported",
+                "source_ids": [
+                  "Delaware Division of Public Health"
+                ]
+              },
+              {
+                "text": "The South Carolina Department of Public Health confirmed on Wednesday the presence of measles in a wastewater sample collected from the Greer Commission of Public Works’ Maple Creek Wastewater Treatment Plant, which serves more than 16,925 accounts in the Greer area.",
+                "status": "supported",
+                "source_ids": [
+                  "South Carolina Department of Public Health"
+                ]
+              },
+              {
+                "text": "The positive result appeared during routine weekly testing.",
+                "status": "supported",
+                "source_ids": [
+                  "South Carolina Department of Public Health"
+                ]
+              },
+              {
+                "text": "Dr. Brannon Traxler, acting DPH director, said that measles is extremely contagious.",
+                "status": "supported",
+                "source_ids": [
+                  "South Carolina Department of Public Health"
+                ]
+              },
+              {
+                "text": "Dr. Brannon Traxler said that wastewater collection tells us when a disease such as measles is present in a particular area.",
+                "status": "supported",
+                "source_ids": [
+                  "South Carolina Department of Public Health"
+                ]
+              },
+              {
+                "text": "Dr. Brannon Traxler said that wastewater collection allows us to notify residents in that community to take extra precautions and consider getting vaccinated with the MMR vaccine if they are not already immunized or have natural immunity from prior exposure to the disease.",
+                "status": "supported",
+                "source_ids": [
+                  "South Carolina Department of Public Health"
+                ]
+              },
+              {
+                "text": "The last confirmed measles case in South Carolina was reported December 3.",
+                "status": "supported",
+                "source_ids": [
+                  "South Carolina Department of Public Health"
+                ]
+              },
+              {
+                "text": "Wastewater surveillance can detect virus shedding even when individuals are asymptomatic or have not reported illness.",
+                "status": "supported",
+                "source_ids": [
+                  "South Carolina Department of Public Health"
+                ]
+              },
+              {
+                "text": "The virus in wastewater poses no danger to drinking water, officials said.",
+                "status": "supported",
+                "source_ids": [
+                  "South Carolina Department of Public Health"
+                ]
+              },
+              {
+                "text": "Measles symptoms include fever, cough, red eyes, and runny nose, followed by a rash that begins on the face and spreads downward, typically lasting five to six days.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The virus spreads through the air when an infected person breathes, coughs, or sneezes and can remain infectious in a confined space for up to two hours after the person leaves.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Infected individuals are contagious from four days before the rash appears through four days after its onset.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The MMR vaccine is over 97% effective at preventing infection after two doses.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Children should receive the first dose at 12 to 15 months and the second at 4 to 6 years; infants 6 to 11 months traveling internationally or in outbreak areas should get an early dose.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "People born before 1957 are generally presumed immune due to childhood infection.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Pregnant women and immunocompromised individuals should not receive the MMR vaccine or should delay it, and should consult a health care provider.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Delaware Division of Public Health noted that unvaccinated individuals, pregnant persons, immunocompromised people, and children under 6 months face the highest risk of severe complications.",
+                "status": "supported",
+                "source_ids": [
+                  "Delaware Division of Public Health"
+                ]
+              },
+              {
+                "text": "DPH has expanded mobile vaccination outreach across the state; details are available at de.gov/measles.",
+                "status": "supported",
+                "source_ids": [
+                  "Delaware Division of Public Health"
+                ]
+              },
+              {
+                "text": "Health care providers who identify potential cases should contact the DPH Office of Infectious Disease Epidemiology at 302-744-4990 during business hours or the 24-hour reporting line at 1-888-295-5156.",
+                "status": "supported",
+                "source_ids": [
+                  "Delaware Division of Public Health"
+                ]
+              },
+              {
+                "text": "The CDC’s National Wastewater Surveillance System receives data from South Carolina’s testing, which is conducted at the state public health laboratory in partnership with CDC-contracted laboratories.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Hill reported that public health officials warn Kennedy could undermine the CDC’s measles elimination plan.",
+                "status": "supported",
+                "source_ids": [
+                  "The Hill"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.8
+        }
+      ]
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": []
+    }
+  },
+  "front_page": [
+    {
+      "section": "world",
+      "story_id": "world-russia-and-ukraine-trade-accusations-of-ceasefir"
+    },
+    {
+      "section": "politics",
+      "story_id": "politics-tensions-rise-between-u-s-and-cuba-amid-threats-"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "U.S. and China extend trade truce for six months",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Democrats escalate oversight of Trump foundation's Red Cross HQ purchase",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "FDA approves first multi-cancer blood test; doctors urge caution",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "FDA Could Approve Psilocybin Depression Drug by July, but Medicare Patients Face Multiple Hurdles",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "FDA proposes major clinical trial regulatory overhaul",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "FDA places clinical hold on Cabaletta Bio after patient death",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Chip shortage fears escalate as Trump warns of trade war; Nvidia orders cancelled",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "MIT Tech Review investigation reveals surveillance failures at border",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Sam Altman proposes new federal agency for AI safety",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    }
+  ]
+}
