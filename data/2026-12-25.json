@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-25T17:18:43+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": []
+    },
+    "world": {
+      "title": "International & World",
+      "stories": []
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [
+        {
+          "id": "markets-trump-blasts-fed-in-late-night-rant-fed-year-end",
+          "section": "markets",
+          "headline": "Trump Blasts Fed in Late-Night Rant; Fed Year-End Review Highlights Potential Policy Shifts",
+          "beat_label": "Central Banks",
+          "byline": "Financial & Markets desk",
+          "body": [
+            "President Donald Trump launched a late-night attack on the Federal Reserve via his Truth Social platform, claiming that the central bank's interest rate hikes pose a greater threat to American prosperity than China. Trump argued that the U.S. should maintain the lowest borrowing costs in the world to rapidly decrease national debt and expenses. The independent central bank has ignored repeated pressure from Trump and his aides, recently raising interest rates by another quarter of a percentage point.",
+            "In the same post, Trump underscored the U.S. technology race with China, warning that imposing guardrails on artificial intelligence development could surrender the nation's lead. He also paid tribute to late actor Clint Eastwood and praised a holiday ceasefire between Russia and Ukraine as an important step toward peace.",
+            "Separately, a year-end review from the Federal Reserve, reported by 富途牛牛, indicates that major changes in the so-called 'Warsh Era' are looming, and that 2027 interest rates may become harder to predict. The review suggests potential policy shifts ahead, though specific details on the nature of these changes were not provided in the source material."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.0,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 2,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "The Independent",
+            "富途牛牛"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "The Independent",
+              "url": "https://www.independent.co.uk/bulletin/news/trump-federal-reserve-rant-china-interest-rates-b3108224.html"
+            },
+            {
+              "outlet": "富途牛牛",
+              "url": "https://news.futunn.com/en/post/1008279531/federal-reserve-year-end-review-major-changes-in-the-warsh"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "President Donald Trump launched a late-night attack on the Federal Reserve via his Truth Social platform.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "Trump claimed that the central bank's interest rate hikes pose a greater threat to American prosperity than China.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "Trump argued that the U.S. should maintain the lowest borrowing costs in the world to rapidly decrease national debt and expenses.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "The independent central bank has ignored repeated pressure from Trump and his aides.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "The Federal Reserve recently raised interest rates by another quarter of a percentage point.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "In the same post, Trump underscored the U.S. technology race with China.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "Trump warned that imposing guardrails on artificial intelligence development could surrender the nation's lead.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "Trump paid tribute to late actor Clint Eastwood.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "Trump praised a holiday ceasefire between Russia and Ukraine as an important step toward peace.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "A year-end review from the Federal Reserve was reported by 富途牛牛.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "The review indicates that major changes in the so-called 'Warsh Era' are looming.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "The review indicates that 2027 interest rates may become harder to predict.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "The review suggests potential policy shifts ahead.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              },
+              {
+                "text": "Specific details on the nature of these changes were not provided in the source material.",
+                "status": "supported",
+                "source_ids": [
+                  "富途牛牛"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.65,
+          "image": {
+            "url": "static/img/2026-12-25/markets-trump-blasts-fed-in-late-night-rant-fed-year-end.jpg",
+            "alt": "Photograph of Federal Reserve building exterior",
+            "credit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+            "license": "CC BY 4.0",
+            "width": 1000,
+            "height": 562
+          }
+        }
+      ],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,430.93",
+            "chg": "+7.80%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,7.1 15.2,4.6 22.0,3.5 28.8,4.2 35.7,2.8 42.5,1.5"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "25,187.15",
+            "chg": "+9.00%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,6.4 15.2,3.4 22.0,2.6 28.8,4.3 35.7,2.5 42.5,1.5"
+          },
+          {
+            "sym": "Dow",
+            "val": "50,539.15",
+            "chg": "+5.92%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,8.1 15.2,5.5 22.0,4.6 28.8,4.7 35.7,3.3 42.5,1.5"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,701.40",
+            "chg": "+4.48%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,5.4 15.2,3.2 22.0,2.2 28.8,4.4 35.7,3.0 42.5,1.5"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "5.03%",
+            "chg": "+13 bp",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,6.2 15.2,5.6 22.0,3.0 28.8,2.9 35.7,1.5 42.5,1.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$80.93",
+            "chg": "−0.71%",
+            "dir": "down",
+            "spark": "1.5,10.6 9.7,11.5 17.9,9.2 26.1,1.5 34.3,11.3 42.5,12.5"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,646.70",
+            "chg": "−2.35%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,6.4 17.9,10.0 26.1,12.5 34.3,11.5 42.5,9.1"
+          },
+          {
+            "sym": "BTC",
+            "val": "$49,415",
+            "chg": "+5.03%",
+            "dir": "up",
+            "spark": "1.5,7.4 8.3,9.0 15.2,12.5 22.0,5.1 28.8,7.5 35.7,2.1 42.5,1.5"
+          },
+          {
+            "sym": "VIX",
+            "val": "14.8",
+            "chg": "−27.3%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,7.4 17.9,8.2 26.1,7.5 34.3,10.8 42.5,12.5"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "NVDA",
+            "chg": "+19.0%",
+            "dir": "up"
+          },
+          {
+            "sym": "AMD",
+            "chg": "+15.7%",
+            "dir": "up"
+          },
+          {
+            "sym": "AVGO",
+            "chg": "+13.8%",
+            "dir": "up"
+          },
+          {
+            "sym": "META",
+            "chg": "+12.0%",
+            "dir": "up"
+          },
+          {
+            "sym": "NFLX",
+            "chg": "+12.0%",
+            "dir": "up"
+          },
+          {
+            "sym": "GOOGL",
+            "chg": "+11.6%",
+            "dir": "up"
+          }
+        ],
+        "as_of": "12:20 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": []
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": []
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": []
+    }
+  },
+  "front_page": [
+    {
+      "section": "markets",
+      "story_id": "markets-trump-blasts-fed-in-late-night-rant-fed-year-end"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "Congress fails to pass defense bill for first time in 65 years",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Trump says he will sign bill restricting China's access to advanced chips",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Finland says object shot down in airspace likely Russian cruise missile",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Epstein scandal: Congress overrides Trump veto, DOJ criticized for leaking names",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "world",
+      "headline": "Finland says it likely shot down Russian cruise missile, summons ambassador",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Knicks sign Karl-Anthony Towns to four-year, $220 million extension",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "First multi-cancer blood test approved by FDA, but doctors urge caution",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "FDA approves clinical trial for cancer treatment using industrial bleach, sparking controversy",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "Measles cases surge in US and Europe as new outbreaks emerge",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Dutch court bans sale of Meta smart glasses over privacy risks",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    }
+  ]
+}
