@@ -1,0 +1,3802 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-28T20:56:21+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-trump-refuses-to-sign-bill-restricting-ai-chip-e",
+          "section": "politics",
+          "headline": "Trump Refuses to Sign Bill Restricting AI Chip Exports to China",
+          "beat_label": "Trade",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.1,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 3,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "Axios"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+            },
+            {
+              "outlet": "Axios",
+              "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+              "lean": -0.1,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "President Trump announced Sunday he will not sign the Export Controls Modernization Act of 2026 but will also not block it, allowing it to become law without his signature.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The bill passed the Senate by unanimous consent on Dec. 20.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The bill passed the House by a 331-0 vote on Dec. 21.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The bill consolidates five earlier bills into one package restricting sales of semiconductor chip-making equipment to China and other designated adversaries.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The legislation requires a 'chip security mechanism' to track products and prevent diversion.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The legislation raises penalties for export violations from $300,000 to $1.2 million.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The legislation mandates reports/audits of the administration's export-licensing decisions.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Trump's move is a reversal from Dec. 24, when he told reporters he had not yet read the bill but said 'I'll sign it.'",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Trump said the bill would cause 'serious damage' to US-China relations.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Trump referenced a recent meeting with President Xi Jinping.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Trump claimed China's planned increase in agricultural purchases (soybeans, wheat, corn, pork) is now 'DEAD.'",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Trump referred to chips as 'almost all...made in China (Taiwan!).'",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Taiwan's foreign ministry stated that Taiwan and the People's Republic of China are 'separate entities' and that Beijing has 'never ruled Taiwan.'",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "China's foreign ministry said the legislation would 'disrupt the international economic and trade order.'",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "China's foreign ministry urged the US to 'stop politicising and weaponising' trade and tech issues.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Axios reported a text message sent on Trump's behalf to lawmakers warning that the restrictions could make a Chinese attack on Taiwan 'inevitable' and risk 'World War III.'",
+                "status": "supported",
+                "source_ids": [
+                  "Axios"
+                ]
+              },
+              {
+                "text": "CBS also saw a text message sent on Trump's behalf to lawmakers warning that the restrictions could make a Chinese attack on Taiwan 'inevitable' and risk 'World War III.'",
+                "status": "supported",
+                "source_ids": [
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Lawmakers passed the Export Controls Modernization Act with veto-proof margins.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "The EU, Japan, and chipmaking giant ASML have objected that the law intrudes on their own export-control sovereignty and could disrupt global semiconductor supply chains.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              },
+              {
+                "text": "Analysts note China could retaliate by tightening its near-monopoly on rare earth minerals critical to electronics manufacturing.",
+                "status": "supported",
+                "source_ids": [
+                  "Axios",
+                  "CBS"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "ladder": {
+            "facts": [
+              "President Trump announced Sunday he will not sign the Export Controls Modernization Act of 2026 but will also not block it, allowing it to become law without his signature.",
+              "The bill passed the Senate by unanimous consent on Dec. 20 and the House by a 331-0 vote on Dec. 21, consolidating five earlier bills into one package restricting sales of semiconductor chip-making equipment to China and other designated adversaries.",
+              "The legislation requires a 'chip security mechanism' to track products and prevent diversion, raises penalties for export violations from $300,000 to $1.2 million, and mandates reports/audits of the administration's export-licensing decisions.",
+              "Trump's move is a reversal from Dec. 24, when he told reporters he had not yet read the bill but said 'I'll sign it.'",
+              "Trump said the bill would cause 'serious damage' to US-China relations, referencing a recent meeting with President Xi Jinping, and claimed China's planned increase in agricultural purchases (soybeans, wheat, corn, pork) is now 'DEAD.'",
+              "Trump referred to chips as 'almost all...made in China (Taiwan!),' prompting Taiwan's foreign ministry to state that Taiwan and the People's Republic of China are 'separate entities' and that Beijing has 'never ruled Taiwan.'",
+              "China's foreign ministry said the legislation would 'disrupt the international economic and trade order' and urged the US to 'stop politicising and weaponising' trade and tech issues.",
+              "Axios reported, and CBS also saw, a text message sent on Trump's behalf to lawmakers warning that the restrictions could make a Chinese attack on Taiwan 'inevitable' and risk 'World War III.'"
+            ],
+            "analysis": "Lawmakers passed the Export Controls Modernization Act with veto-proof margins, framing it as necessary to protect national security and the US technology sector and to tighten tracking and raise penalties for export violations. Trump's refusal to sign—while still letting it become law—sets him at odds with Congress's near-unanimous position and signals he wants to preserve flexibility in trade and diplomatic dealings with Beijing, even as the bill proceeds regardless of his signature.\n\nThe dispute also has international ripple effects: the EU, Japan, and chipmaking giant ASML have objected that the law intrudes on their own export-control sovereignty and could disrupt global semiconductor supply chains, while analysts note China could retaliate by tightening its near-monopoly on rare earth minerals critical to electronics manufacturing. Trump's offhand description of Taiwan as part of China also touches a highly sensitive geopolitical fault line, prompting a sharp rebuttal from Taiwan's foreign ministry.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "The core tension is between a bipartisan Congress prioritizing national-security enforcement against chip diversion, and a president prioritizing preservation of a trade and diplomatic relationship with China that he sees as both economically and geopolitically higher-stakes—neither side disputes the stated facts, but they weigh the risks (enforcement gaps vs. trade/war escalation) differently.",
+            "implications": "Because the bill proceeds into law regardless of Trump's signature, its enforcement provisions—including the chip-tracking mechanism and higher fines—will move forward, but how aggressively the administration implements and audits them remains uncertain given Trump's public opposition. The episode could also shape upcoming US-China trade negotiations, allied export-control coordination, and scrutiny of how Taiwan is referenced in future US policy statements."
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-us-launches-airstrikes-on-cuba-global-condemnati",
+          "section": "world",
+          "headline": "US launches airstrikes on Cuba; global condemnation and Cuba severs ties",
+          "beat_label": "US-Cuba Conflict",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "US President Donald Trump announced on Monday that the United States had carried out a \"precision strike\" on a military facility and naval shipyard in the Port of Havana, Cuba, in the early hours of the morning. In a post on Truth Social, Trump said the strike had \"destroyed the military facility and naval shipyard in the Port of Havana\" and that \"all offensive weapons\" had been eliminated. He later told Fox News that US F-35 fighter jets had dropped 32 bombs, claiming all hit their intended targets and that Cuban forces made no attempt to shoot down the aircraft. \"We flew right over the island,\" he said. Defence Secretary Pete Hegseth said the operation was led by US Southern Command and targeted air and sea attack drones being \"covertly\" tested and developed at the site. The US also shared photos of drones, which the Economist's Washington Bureau chief described as \"underwhelming\".",
+            "Trump accused Cuba of \"covertly building, developing and testing a weapons programme that involved aerial drones, menacing missiles and unmanned underwater attack systems,\" which he said could \"directly threaten the United States.\" He described \"unbelievably sophisticated\" systems including torpedoes. However, when asked about the immediacy of the threat, Trump said: \"Did we find a statement somewhere along the line, 'They will be attacking?' No.\" The strike came days after Trump labelled Cuba a \"failed nation\" and followed months of escalating rhetoric and sanctions, including an oil blockade and additional sanctions on Cuban officials and businesses. Trump warned that if Cuba retaliated, it would be met \"with a force they have never seen,\" and said Secretary of State Marco Rubio would speak with Cuba's leaders. \"If they don't come up with the right answers, we're not finished,\" Trump said, adding \"we may go all the way.\" He stated his strategic objective: \"We want to see ideally a free Cuba.\"",
+            "Cuban President Miguel Díaz-Canel said one person had been injured in what he called a \"limited but completely unjustified\" strike. He wrote on X that the US had \"treacherously attacked a facility belonging to the Revolutionary Armed Forces' business system early this morning and damaged its infrastructure,\" denying that Havana had acquired or developed any weapons to target the US. In a later address on state television, Díaz-Canel accused the US of wanting to \"exterminate\" the Cuban people and engaging in an \"illegal and cowardly attack.\" Cuban Foreign Affairs Minister Bruno Rodríguez announced \"the severance of diplomatic relations\" with the US and called on Cubans abroad to mobilise. Cuba's communications ministry called the strike a \"flagrant violation of international law.\" Witnesses in Havana told AFP they saw drones and felt explosions; one man said the \"first impact\" woke everyone up, and a woman described seeing drones diving before hearing explosions. Social media video showed the city in darkness lit by flares and fires.",
+            "The strike drew widespread international condemnation. The UK Foreign Office said it was concerned and had not been involved, stressing the need to \"uphold international law\" and avoid escalation. French President Emmanuel Macron said the strike \"was carried out in violation of international law.\" The German government said it had not received sufficient information to suggest the intervention was consistent with international law. Mexico firmly rejected any \"threat or use of force.\" Iran strongly condemned the strike, and an aide to Russian President Vladimir Putin called it \"unprovoked aggression.\" China's foreign ministry condemned it as threatening peace and security. UN Secretary-General António Guterres decried the strike as a \"violation of international law.\" Legal experts, including UN Special Rapporteur Ben Saul, called the attack a \"flagrant violation\" of the UN Charter, noting that Cuba had not attacked or threatened to imminently attack the US. Professor William Schabas described it as \"a crime of aggression, punishable under international law since Nuremberg.\"",
+            "In the US, several top Democrats, including incoming Senate Majority Leader Chuck Schumer, said they were not notified ahead of the strikes. Schumer called Trump's claim that Rubio \"called everybody last night\" a lie and said Democrats would file a War Powers Resolution to rein in further strikes. At least one Republican, Senator Jerry Moran, declared there was no imminent threat from Cuba. The FAA extended airspace restrictions over Cuba until Tuesday morning, and major airlines including American Airlines, Delta Air Lines, Southwest Airlines, and Air Europa suspended flights to Havana. Lufthansa Group suspended flights through Cuban airspace for at least 24 hours. The Cuban government said it would \"do everything possible to avoid a military escalation,\" but warned it would \"respond forcefully to any aggression in legitimate self-defence.\" The extent of the damage remains unclear; Díaz-Canel said infrastructure had been damaged and a small fire extinguished."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.18,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 2,
+              "center": 11,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "DW",
+            "The Guardian",
+            "NPR",
+            "Middle East Eye",
+            "PBS",
+            "New York Daily News",
+            "UN News",
+            "C-SPAN",
+            "Facebook",
+            "Reuters",
+            "UN Media"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
+            },
+            {
+              "outlet": "DW",
+              "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/news/another-illegal-war-us-military-aggression-cuba-draws-global-condemnation"
+            },
+            {
+              "outlet": "PBS",
+              "url": "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "New York Daily News",
+              "url": "https://www.nydailynews.com/2026/12/28/mamdani-condemns-illegal-attack-cuba-un-chief/"
+            },
+            {
+              "outlet": "UN News",
+              "url": "https://news.un.org/en/story/2026/12/1169081"
+            },
+            {
+              "outlet": "C-SPAN",
+              "url": "https://www.c-span.org/program/united-nations/united-nations-secretary-general-condemns-us-military-strikes-on-cuba/689420"
+            },
+            {
+              "outlet": "Facebook",
+              "url": "https://www.facebook.com/NBC6SouthFlorida/videos/un-chief-condemns-us-strikes-on-cuba-as-violation-of-international-law-united-na/1228738739829341/"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "UN Media",
+              "url": "https://media.un.org/photo/en/asset/oun7/oun71166735"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "US President Donald Trump announced on Monday that the United States had carried out a \"precision strike\" on a military facility and naval shipyard in the Port of Havana, Cuba, in the early hours of the morning.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "In a post on Truth Social, Trump said the strike had \"destroyed the military facility and naval shipyard in the Port of Havana\" and that \"all offensive weapons\" had been eliminated.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump later told Fox News that US F-35 fighter jets had dropped 32 bombs, claiming all hit their intended targets and that Cuban forces made no attempt to shoot down the aircraft.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump said \"We flew right over the island.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Defence Secretary Pete Hegseth said the operation was led by US Southern Command and targeted air and sea attack drones being \"covertly\" tested and developed at the site.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The US also shared photos of drones, which the Economist's Washington Bureau chief described as \"underwhelming.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump accused Cuba of \"covertly building, developing and testing a weapons programme that involved aerial drones, menacing missiles and unmanned underwater attack systems,\" which he said could \"directly threaten the United States.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump described \"unbelievably sophisticated\" systems including torpedoes.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "When asked about the immediacy of the threat, Trump said: \"Did we find a statement somewhere along the line, 'They will be attacking?' No.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The strike came days after Trump labelled Cuba a \"failed nation.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The strike followed months of escalating rhetoric and sanctions, including an oil blockade and additional sanctions on Cuban officials and businesses.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump warned that if Cuba retaliated, it would be met \"with a force they have never seen.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump said Secretary of State Marco Rubio would speak with Cuba's leaders.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump said \"If they don't come up with the right answers, we're not finished,\" adding \"we may go all the way.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Trump stated his strategic objective: \"We want to see ideally a free Cuba.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Cuban President Miguel Díaz-Canel said one person had been injured in what he called a \"limited but completely unjustified\" strike.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Díaz-Canel wrote on X that the US had \"treacherously attacked a facility belonging to the Revolutionary Armed Forces' business system early this morning and damaged its infrastructure.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Díaz-Canel denied that Havana had acquired or developed any weapons to target the US.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "In a later address on state television, Díaz-Canel accused the US of wanting to \"exterminate\" the Cuban people and engaging in an \"illegal and cowardly attack.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Cuban Foreign Affairs Minister Bruno Rodríguez announced \"the severance of diplomatic relations\" with the US and called on Cubans abroad to mobilise.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Cuba's communications ministry called the strike a \"flagrant violation of international law.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Witnesses in Havana told AFP they saw drones and felt explosions; one man said the \"first impact\" woke everyone up, and a woman described seeing drones diving before hearing explosions.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Social media video showed the city in darkness lit by flares and fires.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The UK Foreign Office said it was concerned and had not been involved, stressing the need to \"uphold international law\" and avoid escalation.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "French President Emmanuel Macron said the strike \"was carried out in violation of international law.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The German government said it had not received sufficient information to suggest the intervention was consistent with international law.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Mexico firmly rejected any \"threat or use of force.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Iran strongly condemned the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "An aide to Russian President Vladimir Putin called it \"unprovoked aggression.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "China's foreign ministry condemned it as threatening peace and security.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "UN Secretary-General António Guterres decried the strike as a \"violation of international law.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Legal experts, including UN Special Rapporteur Ben Saul, called the attack a \"flagrant violation\" of the UN Charter, noting that Cuba had not attacked or threatened to imminently attack the US.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Professor William Schabas described it as \"a crime of aggression, punishable under international law since Nuremberg.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "In the US, several top Democrats, including incoming Senate Majority Leader Chuck Schumer, said they were not notified ahead of the strikes.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Schumer called Trump's claim that Rubio \"called everybody last night\" a lie and said Democrats would file a War Powers Resolution to rein in further strikes.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "At least one Republican, Senator Jerry Moran, declared there was no imminent threat from Cuba.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The FAA extended airspace restrictions over Cuba until Tuesday morning.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Major airlines including American Airlines, Delta Air Lines, Southwest Airlines, and Air Europa suspended flights to Havana.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Lufthansa Group suspended flights through Cuban airspace for at least 24 hours.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Cuban government said it would \"do everything possible to avoid a military escalation,\" but warned it would \"respond forcefully to any aggression in legitimate self-defence.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Díaz-Canel said infrastructure had been damaged and a small fire extinguished.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.95,
+          "significance": 0.95,
+          "image": {
+            "url": "static/img/2026-12-28/world-us-launches-airstrikes-on-cuba-global-condemnati.jpg",
+            "alt": "Photograph of Port of Havana naval shipyard",
+            "credit": "Photo: B. May &amp; Compañia, Havana (publisher); Storch &amp; Kramer, Berlin (printer) / Wikimedia Commons (CC0)",
+            "license": "CC0",
+            "width": 1000,
+            "height": 565
+          }
+        },
+        {
+          "id": "world-ukraine-strikes-inside-russia-using-homegrown-ba",
+          "section": "world",
+          "headline": "Ukraine Strikes Inside Russia Using Homegrown Ballistic and Cruise Missiles for First Time, Zelensky Says",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk",
+          "body": [
+            "Ukraine for the first time struck a target inside Russia using only domestically produced cruise and ballistic missiles, President Volodymyr Zelensky announced Sunday. He described the operation as an “important” milestone, saying it struck a facility in the town of Karachev in Russia's western Bryansk region that produces electronic components for Russian missiles.",
+            "Zelensky said in a social media post that “for the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine's own missile and ballistic capabilities.” The attack, he wrote, combined the use of FP-5 cruise missiles, Neptune cruise missiles, Sapsan ballistic missiles, and the newly developed FP-7 ballistic missile. He said the operation achieved Ukraine's goal of putting home-built ballistic missiles into operational use by the end of the year.",
+            "The targeted facility, which Zelensky identified as the Elektrodetal plant, is located about 75 miles (120 km) from Ukraine’s border in Karachev. The governor of the Bryansk region, Egor Kovalchuk, said three men were injured in the missile attack and that more than 160 homes, two kindergarten buildings, two schools, and part of a university in Karachev were damaged. He did not mention the facility.",
+            "The FP-7 ballistic missile, produced by Ukrainian company Fire Point, has a reported range of about 200 km (124 miles). As a ballistic weapon, it is significantly harder to intercept than drones and travels at speeds up to 1,500 meters (5,000 feet) per second, according to a Ukrainian military blog. Military analyst David Axe told CNN that the missile \"may get more accurate as Fire Point develops it,\" but that it is already accurate enough for its \"most urgent mission\" of targeting Russian ballistic missile launchers. John Lough of the New Eurasian Strategies Centre told CNN that if Ukraine can scale up production of ballistic missiles and strike a wider range of targets in Russia with more destructive effect, it could persuade Russia to negotiate seriously to end the war.",
+            "The strike comes as fighting resumed following the expiration of the first of three short ceasefires brokered by the United States. The first truce ended Friday; further ceasefires are scheduled for December 31 to January 2 and January 6 to 8, covering Orthodox Christmas. Zelensky warned of possible “massive” Russian attacks before the New Year, citing intelligence reports. He said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire that ended on Christmas Day.",
+            "Russian strikes across Ukraine continued Sunday, with the country's emergency service reporting that 18 regions had been attacked since early Sunday. At least 11 people were killed, according to Ukrainian officials. In Kyiv, one person died when residential buildings and a car repair shop were hit; one person was killed in a strike on a residential area in Kremenchuk; at least five people were killed in Mykolaiv since Saturday night; and four people died in the Donetsk region. Zelensky also said a Russian drone attack partially destroyed a Red Cross warehouse in Ukraine's Odesa region, where local officials said strikes sparked large-scale fires, including at a food warehouse."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "CNN",
+            "NYT",
+            "The Guardian"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "CNN",
+              "url": "https://edition.cnn.com/2026/12/27/europe/ukraine-russia-ballistic-missile-intl",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+              "lean": -0.4,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Ukraine for the first time struck a target inside Russia using only domestically produced cruise and ballistic missiles.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "He described the operation as an 'important' milestone.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "The strike hit a facility in the town of Karachev in Russia's western Bryansk region that produces electronic components for Russian missiles.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "Zelensky said in a social media post that \"for the first time, Ukrainian warriors successfully struck a target on Russian territory using exclusively Ukraine's own missile and ballistic capabilities.\"",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "The attack combined the use of FP-5 cruise missiles, Neptune cruise missiles, Sapsan ballistic missiles, and the newly developed FP-7 ballistic missile.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "He said the operation achieved Ukraine's goal of putting home-built ballistic missiles into operational use by the end of the year.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "Zelensky identified the targeted facility as the Elektrodetal plant.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "The facility is located about 75 miles (120 km) from Ukraine’s border in Karachev.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "Governor Egor Kovalchuk said three men were injured in the missile attack.",
+                "status": "supported",
+                "source_ids": [
+                  "Governor Egor Kovalchuk"
+                ]
+              },
+              {
+                "text": "Governor Egor Kovalchuk said more than 160 homes in Karachev were damaged.",
+                "status": "supported",
+                "source_ids": [
+                  "Governor Egor Kovalchuk"
+                ]
+              },
+              {
+                "text": "Governor Egor Kovalchuk said two kindergarten buildings in Karachev were damaged.",
+                "status": "supported",
+                "source_ids": [
+                  "Governor Egor Kovalchuk"
+                ]
+              },
+              {
+                "text": "Governor Egor Kovalchuk said two schools in Karachev were damaged.",
+                "status": "supported",
+                "source_ids": [
+                  "Governor Egor Kovalchuk"
+                ]
+              },
+              {
+                "text": "Governor Egor Kovalchuk said part of a university in Karachev was damaged.",
+                "status": "supported",
+                "source_ids": [
+                  "Governor Egor Kovalchuk"
+                ]
+              },
+              {
+                "text": "Governor Egor Kovalchuk did not mention the facility.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "The FP-7 ballistic missile is produced by Ukrainian company Fire Point.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "The FP-7 ballistic missile has a reported range of about 200 km (124 miles).",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "As a ballistic weapon, the FP-7 is significantly harder to intercept than drones.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian military blog"
+                ]
+              },
+              {
+                "text": "The FP-7 travels at speeds up to 1,500 meters (5,000 feet) per second.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian military blog"
+                ]
+              },
+              {
+                "text": "Military analyst David Axe told CNN that the missile \"may get more accurate as Fire Point develops it.\"",
+                "status": "supported",
+                "source_ids": [
+                  "David Axe"
+                ]
+              },
+              {
+                "text": "David Axe said the missile is already accurate enough for its \"most urgent mission\" of targeting Russian ballistic missile launchers.",
+                "status": "supported",
+                "source_ids": [
+                  "David Axe"
+                ]
+              },
+              {
+                "text": "John Lough of the New Eurasian Strategies Centre told CNN that if Ukraine can scale up production of ballistic missiles and strike a wider range of targets in Russia with more destructive effect, it could persuade Russia to negotiate seriously to end the war.",
+                "status": "supported",
+                "source_ids": [
+                  "John Lough"
+                ]
+              },
+              {
+                "text": "The strike comes as fighting resumed following the expiration of the first of three short ceasefires brokered by the United States.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "The first truce ended Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "Further ceasefires are scheduled for December 31 to January 2 and January 6 to 8, covering Orthodox Christmas.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "Zelensky warned of possible \"massive\" Russian attacks before the New Year, citing intelligence reports.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "Zelensky said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire that ended on Christmas Day.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "Russian strikes across Ukraine continued Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "The country's emergency service reported that 18 regions had been attacked since early Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian emergency service"
+                ]
+              },
+              {
+                "text": "At least 11 people were killed, according to Ukrainian officials.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian officials"
+                ]
+              },
+              {
+                "text": "In Kyiv, one person died when residential buildings and a car repair shop were hit.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian officials"
+                ]
+              },
+              {
+                "text": "One person was killed in a strike on a residential area in Kremenchuk.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian officials"
+                ]
+              },
+              {
+                "text": "At least five people were killed in Mykolaiv since Saturday night.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian officials"
+                ]
+              },
+              {
+                "text": "Four people died in the Donetsk region.",
+                "status": "supported",
+                "source_ids": [
+                  "Ukrainian officials"
+                ]
+              },
+              {
+                "text": "Zelensky also said a Russian drone attack partially destroyed a Red Cross warehouse in Ukraine's Odesa region.",
+                "status": "supported",
+                "source_ids": [
+                  "President Volodymyr Zelensky"
+                ]
+              },
+              {
+                "text": "Local officials said strikes sparked large-scale fires, including at a food warehouse.",
+                "status": "supported",
+                "source_ids": [
+                  "local officials"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8,
+          "significance": 0.8,
+          "image": {
+            "url": "static/img/2026-12-28/world-ukraine-strikes-inside-russia-using-homegrown-ba.jpg",
+            "alt": "Photograph of Karachev town in Bryansk region, Russia",
+            "credit": "Photo: Сержант Пеппер / Wikimedia Commons (CC BY-SA 3.0)",
+            "license": "CC BY-SA 3.0",
+            "width": 1000,
+            "height": 669
+          }
+        },
+        {
+          "id": "world-serbia-s-student-movement-wins-presidential-elec",
+          "section": "world",
+          "headline": "Serbia's student movement wins presidential election in landslide",
+          "beat_label": "Serbia Politics",
+          "byline": "International & World desk",
+          "body": [
+            "Serbia's student-led movement declared victory in the country's presidential election on Sunday evening, with preliminary results showing their candidate, Radomir Saičić, winning more than 80% of the vote. The Student List said their data showed Saičić won 86.6% of the vote, while pollster CRTA said his share was 83.7%. Turnout was 33.2%, according to CRTA — considerably lower than the record high of 69% in October's parliamentary elections.",
+            "The election was held to replace long-time nationalist leader Aleksandar Vučić, who quit the post to stand in October's parliamentary vote in which he was ousted by Student List. Three candidates vied for the largely ceremonial role, which holds a five-year term. Outgoing interior minister Ivica Dačić, the Socialist Party leader and a long-time coalition partner of Vučić, won 9.2% of the vote, according to CRTA. Businessman Bogoljub Karić won 4.1%. Vučić's SNS did not field a candidate in protest against what he complained was the political persecution the party has faced since losing power.",
+            "Saičić, a 65-year-old chemistry professor and political newcomer, said after the announcement: \"I sincerely believe that everyone who voted today, whether for me or another candidate, wanted a better and more beautiful Serbia.\" He added: \"We want Serbia to be a country that others look up to for how its citizens freely choose and change their government.\" Dejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday. \"I am glad to see that democracy is returning to our country,\" Šoškić told reporters. He still needs parliamentary approval to take office, and the Student List has until 15 February to form a cabinet.",
+            "Campaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič in which 20 people were killed and 1,800 were injured. The US intelligence community has preliminarily assessed that Russian military intelligence was behind the blasts, according to a New York Times report. Russia has categorically denied involvement. Saičić said on Friday it was wrong to speculate too soon about who may be to blame, and that he wanted to wait for the preliminary results of an investigation. Ensuring a full and transparent investigation into the Barič blast will be one of the next government's biggest challenges.",
+            "European Commission President Ursula von der Leyen congratulated Saičić on the victory, writing on X: \"The Serbian people have confirmed the Student List's strong mandate. For strong democratic institutions, free media, the fight against corruption and the rule of law.\" The student movement that toppled Vučić and his party's 14 years of political dominance began as a wave of protests demanding accountability for another disaster, the Novi Sad railway station canopy collapse in November 2024 that claimed 16 lives. After two years of investigations, 13 people have been accused of criminal responsibility, but no trial date has yet been set."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "DW"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "DW",
+              "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Serbia's student-led movement declared victory in the country's presidential election on Sunday evening.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Preliminary results showed their candidate, Radomir Saičić, winning more than 80% of the vote.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "The Student List said their data showed Saičić won 86.6% of the vote.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Pollster CRTA said his share was 83.7%.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Turnout was 33.2%, according to CRTA.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Turnout in October's parliamentary elections was a record high of 69%.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "The election was held to replace long-time nationalist leader Aleksandar Vučić.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Vučić quit the post to stand in October's parliamentary vote.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Vučić was ousted by Student List in October's parliamentary vote.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Three candidates vied for the largely ceremonial role.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "The role holds a five-year term.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Outgoing interior minister Ivica Dačić won 9.2% of the vote, according to CRTA.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Ivica Dačić is the Socialist Party leader.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Ivica Dačić is a long-time coalition partner of Vučić.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Businessman Bogoljub Karić won 4.1% of the vote.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Vučić's SNS did not field a candidate.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Vučić complained of political persecution the party has faced since losing power.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Saičić is a 65-year-old chemistry professor and political newcomer.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Saičić said after the announcement: 'I sincerely believe that everyone who voted today, whether for me or another candidate, wanted a better and more beautiful Serbia.'",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Saičić said: 'We want Serbia to be a country that others look up to for how its citizens freely choose and change their government.'",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Dejan Šoškić was voted by Student List members to become their prime minister-elect earlier this week.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Šoškić was voted prime minister-elect following Student List's victory in the recent parliamentary elections.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Šoškić was among those casting his vote on Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Šoškić told reporters: 'I am glad to see that democracy is returning to our country.'",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Šoškić still needs parliamentary approval to take office.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "The Student List has until 15 February to form a cabinet.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Campaigning had been overshadowed by the devastating blast earlier this month at Serbia's Prva Iskra explosives factory at Barič.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "20 people were killed in the blast at the Prva Iskra explosives factory.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "1,800 people were injured in the blast at the Prva Iskra explosives factory.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "The US intelligence community has preliminarily assessed that Russian military intelligence was behind the blasts, according to a New York Times report.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian",
+                  "New York Times"
+                ]
+              },
+              {
+                "text": "Russia has categorically denied involvement in the blasts.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Saičić said on Friday it was wrong to speculate too soon about who may be to blame.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Saičić said he wanted to wait for the preliminary results of an investigation.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Ensuring a full and transparent investigation into the Barič blast will be one of the next government's biggest challenges.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "European Commission President Ursula von der Leyen congratulated Saičić on the victory.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Von der Leyen wrote on X: 'The Serbian people have confirmed the Student List's strong mandate.'",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "Von der Leyen wrote on X: 'For strong democratic institutions, free media, the fight against corruption and the rule of law.'",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "The student movement that toppled Vučić and his party's 14 years of political dominance began as a wave of protests demanding accountability for another disaster.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "The Novi Sad railway station canopy collapse in November 2024 claimed 16 lives.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "After two years of investigations, 13 people have been accused of criminal responsibility for the Novi Sad canopy collapse.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              },
+              {
+                "text": "No trial date has yet been set for the Novi Sad canopy collapse case.",
+                "status": "supported",
+                "source_ids": [
+                  "The Guardian"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "world-sudan-accuses-ethiopia-of-supporting-rsf-declare",
+          "section": "world",
+          "headline": "Sudan declares Ethiopia an aggressor state, accuses it of backing RSF rebels",
+          "beat_label": "Sudan Conflict",
+          "byline": "International & World desk",
+          "body": [
+            "Sudan has declared neighboring Ethiopia an aggressor state, accusing it of supporting the Rapid Support Forces (RSF) in the country's devastating civil war by facilitating cross-border attacks. The accusation, made public on December 28, 2026, has raised fears of a dangerous new regional conflict in the Horn of Africa.",
+            "The Sudanese government alleges that Ethiopia is providing support to the RSF, including enabling cross-border operations. Addis Ababa has denied the allegations. The dispute adds a new dimension to Sudan's ongoing civil war between the army and the RSF paramilitary group.",
+            "The RSF has been fighting the Sudanese military in a devastating civil war.",
+            "The accusation highlights competing regional interests and the risk of a wider conflict."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.3,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 1,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "Al Jazeera",
+            "NPR"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Sudan has declared neighboring Ethiopia an aggressor state.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Sudan accused Ethiopia of supporting the Rapid Support Forces (RSF) in Sudan's civil war.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Sudan accused Ethiopia of facilitating cross-border attacks by the RSF.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The accusation was made public on December 28, 2026.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The accusation has raised fears of a dangerous new regional conflict in the Horn of Africa.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Sudanese government alleges that Ethiopia is providing support to the RSF.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Sudanese government alleges that Ethiopia is enabling cross-border operations for the RSF.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Addis Ababa has denied the allegations.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The dispute adds a new dimension to Sudan's ongoing civil war between the army and the RSF paramilitary group.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The RSF has been fighting the Sudanese military in a devastating civil war.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The accusation highlights competing regional interests.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The accusation highlights the risk of a wider conflict.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "world-russian-strikes-kill-8-in-ukraine-putin-admits-m",
+          "section": "world",
+          "headline": "Russian strikes kill 8 in Ukraine; Putin admits missile entered Finland",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk · anchored on Reuters, AP",
+          "body": [
+            "Russian strikes killed at least eight people in Ukraine on Monday, including four in the eastern Kharkiv region, as President Vladimir Putin acknowledged that a Russian cruise missile unintentionally entered Finnish airspace last week, blaming a technical malfunction. The attacks came as both sides accused each other of violating a 48-hour Christmas ceasefire and as Kyiv warned that Moscow is preparing a new massive strike this week.",
+            "In the Kharkiv region, a jet-powered drone attack in the town of Barvinkove set two civilian vehicles on fire, killing three men and one woman, according to the regional prosecutor’s office. In Zaporizhzhia, an air strike on a house killed three people, while an attack on transport infrastructure in the northwestern Zhytomyr region killed one, regional military administrations said. Meanwhile, Russia’s defense ministry said its air defenses downed 198 Ukrainian drones overnight, with nine people wounded in the cities of Rostov-on-Don and Nevinnomyssk, and a drone damaging an industrial plant in Smolensk.",
+            "Putin confirmed the missile incursion during a phone call with Finnish President Alexander Stubb, calling it “unintentional” and due to a “technical malfunction,” and promised an investigation. Finnish fighter jets shot down the Russian Kh-101 cruise missile over a forested area on Wednesday, the first reported downing of a Russian cruise missile in a European NATO country since the war began. Stubb said he “demanded that Russia provide a full account of the course of events and that the Russian authorities cooperate with their Finnish counterparts,” and that Finland would continue its investigation. Zelenskyy offered Ukraine’s help, saying, “Our ability to defend ourselves and the experience we have gained in protecting lives can be part of our joint security efforts.”",
+            "Ukraine’s President Volodymyr Zelenskyy said in a social media post that Russia is preparing a “new massive strike” on Ukraine this week, based on intelligence reports, calling it “an outright mockery of diplomacy.” Ukraine’s General Staff said the timing, which could include as many as 70 missiles, was deliberately chosen “so that nobody will see this crime or tell about it” over the holiday season. New pauses in fighting are planned from December 31 to January 2 for New Year and from January 6 to 8 for Orthodox Christmas. Ukraine’s foreign ministry urged the international community to summon Russian diplomats and demand Moscow call off the planned bombardment, stating, “The days between ceasefires must not be used for strikes.”",
+            "Finland, which shares a 1,340-kilometer border with Russia, joined NATO in 2023 in response to Russia’s full-scale invasion of Ukraine, ending decades of neutrality. Stubb said the missile incident was “extremely serious and exceptional” but stressed that there were no grounds to assume it was a deliberate act, adding that Finland is not under military threat. The attacks and the incursion underscore the ongoing conflict despite US-led diplomatic efforts, with the civilian death toll in Ukraine since 2022 approaching 18,000, according to the United Nations."
+          ],
+          "contested": false,
+          "covered_by": [
+            "Al Jazeera",
+            "Reuters",
+            "AP",
+            "The Kyiv Independent"
+          ],
+          "anchored_on": [
+            "Reuters",
+            "AP"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "AP",
+              "url": "https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Russian strikes killed at least eight people in Ukraine on Monday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Four of the eight people killed were in the eastern Kharkiv region.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "President Vladimir Putin acknowledged that a Russian cruise missile unintentionally entered Finnish airspace last week.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Putin blamed the missile incursion on a technical malfunction.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Both sides accused each other of violating a 48-hour Christmas ceasefire.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Kyiv warned that Moscow is preparing a new massive strike this week.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In the Kharkiv region, a jet-powered drone attack in the town of Barvinkove set two civilian vehicles on fire.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The drone attack in Barvinkove killed three men and one woman.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The information about the Barvinkove attack came from the regional prosecutor’s office.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In Zaporizhzhia, an air strike on a house killed three people.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "An attack on transport infrastructure in the northwestern Zhytomyr region killed one person.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The information about the Zaporizhzhia and Zhytomyr attacks came from regional military administrations.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Russia’s defense ministry said its air defenses downed 198 Ukrainian drones overnight.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Nine people were wounded in the cities of Rostov-on-Don and Nevinnomyssk.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "A drone damaged an industrial plant in Smolensk.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Putin confirmed the missile incursion during a phone call with Finnish President Alexander Stubb.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Putin called the missile incursion “unintentional” and due to a “technical malfunction.”",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Putin promised an investigation into the missile incursion.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Finnish fighter jets shot down the Russian Kh-101 cruise missile over a forested area on Wednesday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "This was the first reported downing of a Russian cruise missile in a European NATO country since the war began.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Stubb said he “demanded that Russia provide a full account of the course of events and that the Russian authorities cooperate with their Finnish counterparts.”",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Stubb said that Finland would continue its investigation.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Zelenskyy offered Ukraine’s help, saying, “Our ability to defend ourselves and the experience we have gained in protecting lives can be part of our joint security efforts.”",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ukraine’s President Volodymyr Zelenskyy said in a social media post that Russia is preparing a “new massive strike” on Ukraine this week, based on intelligence reports.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Zelenskyy called the planned strike “an outright mockery of diplomacy.”",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ukraine’s General Staff said the timing of the planned strike could include as many as 70 missiles.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ukraine’s General Staff said the timing was deliberately chosen “so that nobody will see this crime or tell about it” over the holiday season.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "New pauses in fighting are planned from December 31 to January 2 for New Year and from January 6 to 8 for Orthodox Christmas.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ukraine’s foreign ministry urged the international community to summon Russian diplomats and demand Moscow call off the planned bombardment.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ukraine’s foreign ministry stated, “The days between ceasefires must not be used for strikes.”",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Finland shares a 1,340-kilometer border with Russia.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Finland joined NATO in 2023 in response to Russia’s full-scale invasion of Ukraine.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Finland ended decades of neutrality by joining NATO in 2023.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Stubb said the missile incident was “extremely serious and exceptional.”",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Stubb stressed that there were no grounds to assume the missile incident was a deliberate act.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Stubb added that Finland is not under military threat.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The civilian death toll in Ukraine since 2022 is approaching 18,000, according to the United Nations.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [
+        {
+          "id": "markets-u-s-strikes-on-cuba-and-new-chip-export-curbs-ra",
+          "section": "markets",
+          "headline": "U.S. Strikes on Cuba and New Chip Export Curbs Rattle Markets",
+          "beat_label": "Markets",
+          "byline": "Financial & Markets desk · anchored on Reuters",
+          "body": [
+            "U.S. stock markets fell on Monday as investors absorbed two simultaneous shocks: a U.S. military strike on Cuba and a new law, set to take effect Friday, that tightens restrictions on exports of advanced computer chips to China. The tech-heavy Nasdaq Composite declined 0.4% in afternoon trading, while the S&P 500 slipped 0.1%. The Dow Jones Industrial Average was essentially flat after a steeper early drop. Within the first 30 minutes of trading, the Nasdaq was down 0.9%, the S&P 500 0.5%, and the Dow 0.4% (176 points).",
+            "President Donald Trump announced Monday that the U.S. had launched predawn airstrikes against Cuba, destroying a military facility and naval shipyard in the Port of Havana. In a post on Truth Social, Trump said the strikes were intended to eliminate Cuba's drone and missile program, alleging that the Cuban regime was \"building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.\" Trump added that the attack was \"completely successful\" and warned that if Cuba makes \"any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.\" The administration said no further strikes are planned, according to CBS News. Cuban President Miguel Díaz-Canel, in a post on X before the strikes, denied that his country has acquired or developed offensive weapons and said Cuba would \"defend our sovereignty and territorial integrity if we are attacked. We do not want war, but we do not fear it.\" After the attack, Cuba ordered American diplomats out of Havana. Trump posted photos he said were of the weapons.",
+            "Travel and cruise stocks were among the hardest hit. American Airlines canceled all flights to and from Cuba for Monday after U.S. aviation authorities restricted access to Cuban airspace, and the airline said the restrictions also affected flights involving Jamaica, Mexico, and Venezuela. Norwegian Cruise Line fell 5.04%, and other cruise operators dropped as much as 5%. In contrast, energy stocks gained 0.37%, and oil prices initially jumped $1 before retreating. Analysts said Cuba's small role in global oil production limited the supply threat, but some warned that a \"failed, leaderless country off the coast of the U.S. could become a big problem.\" Marko Papic, chief investment strategist at BCA Research, advised investors for now to \"ignore this latest round of kinetic activity (and) not overthink its global significance.\"",
+            "At the same time, new legislation tightening U.S. export controls on advanced computer chips added pressure on technology shares after Trump said Sunday he would allow the bill to become law without his signature. Nvidia fell 3%, Broadcom dropped nearly 4%, and Advanced Micro Devices (AMD) slumped 13% by afternoon, while AMD earlier lost 1.91% in the morning. The bill, approved by both houses of Congress, will take effect Friday. It drew protests from Beijing and raised concerns about renewed trade tensions just days after the U.S. and China extended their trade truce by six months. The restrictions on chip exports caused AI-related shares to fall during Asian trading and dragged down the technology and communication services sectors.",
+            "In a separate development, President Trump attacked the Federal Reserve in a Truth Social post on Monday, calling it \"our country's biggest and most dangerous enemy\" and demanding lower interest rates. The comments came hours before the Cuba strike and singled out Fed Chair Kevin Warsh, a Trump appointee who returned to lead the central bank this summer. Warsh has continued to raise rates as the Federal Open Market Committee fights above-target inflation, bucking Trump's demands. In his December press conference, Warsh highlighted concerns about cyber threats from advances in superintelligence and said the Fed is working to defend the U.S. financial system. Analysts noted that Warsh's term is secure until at least 2030, insulating the central bank from White House pressure.",
+            "With four trading sessions left in 2026, markets face uncertainty over whether Cuba will retaliate and how Beijing will respond to Washington's latest technology restrictions. The week is also expected to offer further insight into the Fed's policy path amid the central bank's continued hawkish stance on inflation."
+          ],
+          "contested": false,
+          "covered_by": [
+            "MarketWatch",
+            "WSJ",
+            "CBS News",
+            "Reuters",
+            "Yahoo Finance",
+            "Fortune",
+            "U.S. News & World Report"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories"
+            },
+            {
+              "outlet": "WSJ",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026",
+              "lean": 0.2,
+              "reliability": "high"
+            },
+            {
+              "outlet": "CBS News",
+              "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
+              "lean": -0.2,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/did-us-stock-market-react-153537589.html"
+            },
+            {
+              "outlet": "Fortune",
+              "url": "https://fortune.com/2026/12/28/trump-precision-strike-cuba-warsh-federal-reserve-interest-rates/"
+            },
+            {
+              "outlet": "U.S. News & World Report",
+              "url": "https://www.usnews.com/news/national-news/articles/2026-12-28/short-week-will-offer-insight-into-fed-moves-as-trump-makes-limited-strike-on-cuba"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "U.S. stock markets fell on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "A U.S. military strike on Cuba occurred.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "A new law tightening restrictions on exports of advanced computer chips to China is set to take effect Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The tech-heavy Nasdaq Composite declined 0.4% in afternoon trading.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The S&P 500 slipped 0.1%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The Dow Jones Industrial Average was essentially flat after a steeper early drop.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Within the first 30 minutes of trading, the Nasdaq was down 0.9%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Within the first 30 minutes of trading, the S&P 500 was down 0.5%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Within the first 30 minutes of trading, the Dow was down 0.4% (176 points).",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "President Donald Trump announced Monday that the U.S. had launched predawn airstrikes against Cuba.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The airstrikes destroyed a military facility and naval shipyard in the Port of Havana.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump posted on Truth Social about the strikes.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump said the strikes were intended to eliminate Cuba's drone and missile program.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump alleged that the Cuban regime was 'building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump added that the attack was 'completely successful.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump warned that if Cuba makes 'any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The administration said no further strikes are planned, according to CBS News.",
+                "status": "supported",
+                "source_ids": [
+                  "CBS News"
+                ]
+              },
+              {
+                "text": "Cuban President Miguel Díaz-Canel, in a post on X before the strikes, denied that his country has acquired or developed offensive weapons.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Cuban President Miguel Díaz-Canel said Cuba would 'defend our sovereignty and territorial integrity if we are attacked. We do not want war, but we do not fear it.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "After the attack, Cuba ordered American diplomats out of Havana.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump posted photos he said were of the weapons.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Travel and cruise stocks were among the hardest hit.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "American Airlines canceled all flights to and from Cuba for Monday after U.S. aviation authorities restricted access to Cuban airspace.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The restrictions also affected flights involving Jamaica, Mexico, and Venezuela.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Norwegian Cruise Line fell 5.04%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Other cruise operators dropped as much as 5%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Energy stocks gained 0.37%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Oil prices initially jumped $1 before retreating.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Analysts said Cuba's small role in global oil production limited the supply threat.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Some analysts warned that a 'failed, leaderless country off the coast of the U.S. could become a big problem.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Marko Papic, chief investment strategist at BCA Research, advised investors for now to 'ignore this latest round of kinetic activity (and) not overthink its global significance.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "New legislation tightening U.S. export controls on advanced computer chips added pressure on technology shares.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump said Sunday he would allow the bill to become law without his signature.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Nvidia fell 3%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Broadcom dropped nearly 4%.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Advanced Micro Devices (AMD) slumped 13% by afternoon.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "AMD earlier lost 1.91% in the morning.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The bill was approved by both houses of Congress.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The bill will take effect Friday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The bill drew protests from Beijing.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The bill raised concerns about renewed trade tensions just days after the U.S. and China extended their trade truce by six months.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The restrictions on chip exports caused AI-related shares to fall during Asian trading.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The restrictions on chip exports dragged down the technology and communication services sectors.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "President Trump attacked the Federal Reserve in a Truth Social post on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump called the Federal Reserve 'our country's biggest and most dangerous enemy.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Trump demanded lower interest rates.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The comments came hours before the Cuba strike.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The comments singled out Fed Chair Kevin Warsh.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Kevin Warsh is a Trump appointee who returned to lead the central bank this summer.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Warsh has continued to raise rates as the Federal Open Market Committee fights above-target inflation.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Warsh bucked Trump's demands.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "In his December press conference, Warsh highlighted concerns about cyber threats from advances in superintelligence.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Warsh said the Fed is working to defend the U.S. financial system.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Analysts noted that Warsh's term is secure until at least 2030.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Analysts noted that the central bank is insulated from White House pressure.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "There are four trading sessions left in 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Markets face uncertainty over whether Cuba will retaliate.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Markets face uncertainty over how Beijing will respond to Washington's latest technology restrictions.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The week is also expected to offer further insight into the Fed's policy path amid the central bank's continued hawkish stance on inflation.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.9
+        },
+        {
+          "id": "markets-trump-calls-federal-reserve-most-dangerous-enemy",
+          "section": "markets",
+          "headline": "Trump calls Federal Reserve 'most dangerous enemy,' demands lower rates",
+          "beat_label": "Central Banks",
+          "byline": "Financial & Markets desk",
+          "body": [
+            "President Donald Trump on Sunday night called the Federal Reserve the country's \"biggest and most dangerous enemy\" in a Truth Social post, renewing his demands for lower interest rates. The attack came less than three weeks after the Fed raised its benchmark rate by a quarter point on Dec. 9 to a range of 4%–4.25% — the second hike under Chair Kevin Warsh, who took office in May. The central bank has kept rates elevated as inflation remains stubbornly above its 2% target; the U.S. inflation rate stood at 3.7% in November, while the Fed's preferred core PCE price index rose 3.4% from a year earlier.",
+            "In his post, Trump wrote that \"Interest Expense is our Number One cost, higher than the Military, or anything else!\" and argued that the United States \"should have THE LOWEST INTEREST RATE IN THE WORLD!\" He claimed that countries with lower rates than the U.S. \"are being substantially subsidized by the United States, and they are far less credit worthy.\" However, Switzerland, which he cited, holds a higher credit rating than the U.S. from all three major rating agencies. Trump also shared a chart comparing a handful of economies that contained outdated figures for the euro zone and Japan, showing the European Central Bank's rate at 2.5% instead of 2.75% and the Bank of Japan's at 1.25% instead of 1.5%.",
+            "Trump has repeatedly pressured the Fed since beginning his second term. Earlier this month he said he was \"disappointed\" in Warsh, and his administration has taken unprecedented steps to challenge the central bank's independence, including attempting to fire Fed Governor Lisa Cook and opening a criminal probe into former Chair Jerome Powell over comments about the Fed's headquarters renovation. The Justice Department dropped that investigation in April. In December, Trump aide Natalie Harp sent an email to Fed board members demanding rate cuts. Trump's latest broadside follows a pattern of escalating frustration with the central bank's rate-setting policy.",
+            "The Fed's rate-setting committee has unanimously approved both 2026 rate hikes, and Warsh has defended the decisions, saying inflation is still too high and moving toward the goal too slowly. Market expectations, as measured by CME Group's FedWatch tool, point to the possibility of three more rate increases in 2027. Analysts note that Trump's pressure is unlikely to sway the Federal Open Market Committee, and that his previous attacks on the Fed may have backfired: after the Justice Department subpoenaed the central bank in January, longer-term Treasury yields rose as investors weighed the risk of a less-independent Fed, effectively making borrowing more expensive.",
+            "Beyond the political pressure, Warsh faces a complex economic landscape. Inflation remains above target, the job market shows signs of softness, and the Fed must manage its multi-trillion-dollar balance sheet without disrupting liquidity. The government's interest costs for the fiscal year ended September 2026 totaled $1.05 trillion, making it the third-largest federal outlay behind Social Security and Medicare, while defense spending was $965 billion. Trump's characterization of the Fed as an \"enemy\" underscores the deepening rift between the White House and the central bank, a dynamic that investors and policymakers will continue to watch closely as rate decisions loom."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.0,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 7,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "CNBC",
+            "Yahoo Finance",
+            "The Motley Fool",
+            "Euronews.com",
+            "Newsweek",
+            "Anadolu Ajansı",
+            "Quartz"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+            },
+            {
+              "outlet": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html"
+            },
+            {
+              "outlet": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/28/president-donald-trump-just-labeled-the-federal-reserve-as-the-country-s-most-dangerous-enemy-but-fed-chair-kevin-warsh-has-bigger-problems-to-deal-with/"
+            },
+            {
+              "outlet": "Euronews.com",
+              "url": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de"
+            },
+            {
+              "outlet": "Newsweek",
+              "url": "https://www.newsweek.com/trump-federal-reserve-america-dangerous-enemy-truth-social-12878148"
+            },
+            {
+              "outlet": "Anadolu Ajansı",
+              "url": "https://aa.com.tr/en/americas/trump-calls-federal-reserve-the-us-biggest-and-most-dangerous-enemy-/4172828"
+            },
+            {
+              "outlet": "Quartz",
+              "url": "https://qz.com/trump-federal-reserve-dangerous-enemy-interest-rates-122826"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "President Donald Trump called the Federal Reserve the country's 'biggest and most dangerous enemy' in a Truth Social post.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Fed raised its benchmark rate by a quarter point on Dec. 9 to a range of 4%–4.25%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Dec. 9 rate hike was the second hike under Chair Kevin Warsh.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Kevin Warsh took office as Chair in May.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The central bank has kept rates elevated as inflation remains stubbornly above its 2% target.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The U.S. inflation rate stood at 3.7% in November.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Fed's preferred core PCE price index rose 3.4% from a year earlier.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump wrote that 'Interest Expense is our Number One cost, higher than the Military, or anything else!'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump argued that the United States 'should have THE LOWEST INTEREST RATE IN THE WORLD!'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump claimed that countries with lower rates than the U.S. 'are being substantially subsidized by the United States, and they are far less credit worthy.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Switzerland holds a higher credit rating than the U.S. from all three major rating agencies.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump shared a chart comparing a handful of economies that contained outdated figures for the euro zone and Japan.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The chart showed the European Central Bank's rate at 2.5% instead of 2.75%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The chart showed the Bank of Japan's rate at 1.25% instead of 1.5%.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump has repeatedly pressured the Fed since beginning his second term.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Earlier this month Trump said he was 'disappointed' in Warsh.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Trump administration attempted to fire Fed Governor Lisa Cook.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Trump administration opened a criminal probe into former Chair Jerome Powell over comments about the Fed's headquarters renovation.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Justice Department dropped that investigation in April.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In December, Trump aide Natalie Harp sent an email to Fed board members demanding rate cuts.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Fed's rate-setting committee has unanimously approved both 2026 rate hikes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Warsh has defended the rate hike decisions, saying inflation is still too high and moving toward the goal too slowly.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Market expectations as measured by CME Group's FedWatch tool point to the possibility of three more rate increases in 2027.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts note that Trump's previous attacks on the Fed may have backfired.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "After the Justice Department subpoenaed the central bank in January, longer-term Treasury yields rose as investors weighed the risk of a less-independent Fed.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The government's interest costs for the fiscal year ended September 2026 totaled $1.05 trillion.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Interest costs made it the third-largest federal outlay behind Social Security and Medicare.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Defense spending was $965 billion for the fiscal year ended September 2026.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "interestingness": 0.85,
+          "significance": 0.8
+        }
+      ],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,419.02",
+            "chg": "+6.38%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,7.6 15.2,5.3 22.0,6.8 28.8,4.0 35.7,1.5 42.5,2.1"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "25,101.94",
+            "chg": "+7.05%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,5.8 15.2,3.9 22.0,7.8 28.8,3.8 35.7,1.5 42.5,2.7"
+          },
+          {
+            "sym": "Dow",
+            "val": "50,475.50",
+            "chg": "+5.34%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,8.3 15.2,6.7 22.0,6.8 28.8,4.5 35.7,1.5 42.5,1.9"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,689.41",
+            "chg": "+3.17%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,6.2 15.2,3.4 22.0,9.5 28.8,5.6 35.7,1.5 42.5,5.4"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "5.04%",
+            "chg": "+6 bp",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,11.1 15.2,5.9 22.0,5.7 28.8,2.9 35.7,2.9 42.5,1.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$80.14",
+            "chg": "−2.20%",
+            "dir": "down",
+            "spark": "1.5,7.8 11.8,1.5 22.0,9.5 32.2,10.4 42.5,12.5"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,606.10",
+            "chg": "−0.82%",
+            "dir": "down",
+            "spark": "1.5,4.4 11.8,12.2 22.0,9.1 32.2,1.5 42.5,12.5"
+          },
+          {
+            "sym": "BTC",
+            "val": "$48,592",
+            "chg": "+1.27%",
+            "dir": "up",
+            "spark": "1.5,8.7 8.3,12.5 15.2,4.1 22.0,1.5 28.8,3.7 35.7,3.9 42.5,6.4"
+          },
+          {
+            "sym": "VIX",
+            "val": "15.6",
+            "chg": "−10.4%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,3.2 17.9,1.7 26.1,8.8 34.3,12.5 42.5,9.2"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "NVDA",
+            "chg": "+15.1%",
+            "dir": "up"
+          },
+          {
+            "sym": "AVGO",
+            "chg": "+12.0%",
+            "dir": "up"
+          },
+          {
+            "sym": "MSFT",
+            "chg": "+9.87%",
+            "dir": "up"
+          },
+          {
+            "sym": "XOM",
+            "chg": "+9.73%",
+            "dir": "up"
+          },
+          {
+            "sym": "AMZN",
+            "chg": "+9.55%",
+            "dir": "up"
+          },
+          {
+            "sym": "GOOGL",
+            "chg": "+9.08%",
+            "dir": "up"
+          }
+        ],
+        "as_of": "3:58 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-england-face-uphill-battle-in-second-test-after-",
+          "section": "sports",
+          "headline": "Bedingham's 182 leaves England facing huge target; Leach added for third Test",
+          "beat_label": "Cricket",
+          "byline": "Sports desk",
+          "body": [
+            "South Africa's David Bedingham produced a career-best 182 to put his side in complete control of the second Test at Centurion Park, leaving England needing to chase a record 385 on the final day to level the series at 1-1. Resuming on 83-2, South Africa reached 405-9 before stumps on day three, with Bedingham's innings the standout performance in a match where no other batter has passed 84.",
+            "Bedingham, who plays for Durham in county cricket, added 169 for the third wicket with captain Temba Bavuma, who made 56 — his third successive half-century. The 32-year-old Bedingham reached his century off 100 balls and took a further 74 deliveries to move to 150, before he was dismissed by England seamer Sonny Baker. His previous Test hundred came almost three years ago, and he had been omitted for South Africa's two Tests against Bangladesh and the first Test of this series.",
+            "England's bowlers toiled through 103 overs, their highest total in a second innings since the match that sent Ben Stokes into retirement. Baker, playing only his third Test, bowled a marathon 10-over spell either side of lunch, finishing with 2-98. He had Bavuma caught behind after earlier having a caught-and-bowled ruled out when replays showed he had grounded the ball. England assistant coach Marcus Trescothick said of Baker: 'We've all identified him over the last few years that he's going to be a special talent.'",
+            "Jofra Archer was the most expensive of England's seamers in the innings, and the tourists have already added spinner Jack Leach to their squad for the third Test in Cape Town, likely forcing them to leave out one of the pace attack. Baker, who battled a toe injury and later removed Bedingham, is an obvious candidate to make way but has been more potent than Archer in this match. England's chase would be the highest fourth-innings total to win a Test in South Africa, and their highest overseas, surpassing the 332 they overhauled against Australia in Melbourne 98 years ago."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "South Africa's David Bedingham produced a career-best 182.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bedingham's 182 put South Africa in complete control of the second Test at Centurion Park.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England needs to chase a record 385 on the final day to level the series at 1-1.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "South Africa resumed on 83-2 on day three.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "South Africa reached 405-9 before stumps on day three.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "No other batter in the match has passed 84.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bedingham plays for Durham in county cricket.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bedingham added 169 for the third wicket with captain Temba Bavuma.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Temba Bavuma made 56.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bavuma's 56 was his third successive half-century.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bedingham reached his century off 100 balls.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bedingham took a further 74 deliveries to move to 150.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bedingham was dismissed by England seamer Sonny Baker.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bedingham's previous Test hundred came almost three years ago.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Bedingham had been omitted for South Africa's two Tests against Bangladesh and the first Test of this series.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England's bowlers toiled through 103 overs.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "103 overs was England's highest total in a second innings since the match that sent Ben Stokes into retirement.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Sonny Baker was playing only his third Test.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Baker bowled a marathon 10-over spell either side of lunch.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Baker finished with 2-98.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Baker had Bavuma caught behind.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Baker earlier had a caught-and-bowled ruled out when replays showed he had grounded the ball.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England assistant coach Marcus Trescothick said of Baker: 'We've all identified him over the last few years that he's going to be a special talent.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Jofra Archer was the most expensive of England's seamers in the innings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England have added spinner Jack Leach to their squad for the third Test in Cape Town.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Adding Leach likely forces England to leave out one of the pace attack.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Baker battled a toe injury.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Baker later removed Bedingham.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Baker is an obvious candidate to make way for Leach.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Baker has been more potent than Archer in this match.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England's chase would be the highest fourth-innings total to win a Test in South Africa.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England's chase would be their highest overseas, surpassing the 332 they overhauled against Australia in Melbourne 98 years ago.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "sports-nuggets-release-demar-derozan-veteran-forward-se",
+          "section": "sports",
+          "headline": "Nuggets release DeMar DeRozan after four-month stint",
+          "beat_label": "NBA",
+          "byline": "Sports desk",
+          "body": [
+            "The Denver Nuggets released veteran forward DeMar DeRozan on Monday, ending the six-time All-Star’s short tenure with the team after 26 games. DeRozan, 37, averaged 9.8 points, 2.3 rebounds and 2.2 assists on 41.0/14.8/86.5 shooting splits in 20.7 minutes per game off the bench. He signed a one-year veteran minimum contract with Denver in August after being waived by the Sacramento Kings.",
+            "DeRozan left the Nuggets before their Christmas Day game against the Golden State Warriors while the two sides explored a trade or release. The release removes him from Denver’s roster while the Nuggets absorb a $2.4 million cap hit, per ESPN front office insider Bobby Marks. Denver now holds an open roster spot.",
+            "The move followed a trade earlier this month that sent Aaron Gordon to the Los Angeles Clippers and brought Rui Hachimura, Derrick Jones Jr. and Kris Dunn to Denver. Those three players slid into the forward rotation, pushing DeRozan out of playing time. NBA analyst Kevin O'Connor noted that DeRozan never clicked with center Nikola Jokić and that there simply weren’t minutes left for the veteran. Denver is 18-12, seventh in the Western Conference.",
+            "DeRozan’s departure marks the second time in six months a veteran has left Denver after a brief stay; Jonas Valančiūnas also declined to remain with the team, according to NBA reporter Josh Lewenberg. Some fans and analysts called the split an advantage for the Nuggets, saying the fit never worked from the start. Others expressed interest in a reunion with the Toronto Raptors, the team that drafted DeRozan and sent him to San Antonio in the trade that brought Kawhi Leonard north.",
+            "Potential landing spots discussed in reports include Toronto, the Golden State Warriors and the Charlotte Hornets. Analysts noted that DeRozan remains a capable midrange scorer but is one of the NBA’s worst three-point shooters and a weak defender, making him a difficult fit for most contenders. The Miami Heat and Los Angeles Lakers, teams often mentioned for available veterans, were described as unlikely fits given their preferred offensive tempo and rotation depth.",
+            "DeRozan began his career with Toronto, later played for the Chicago Bulls and the Kings, and is still seeking his first NBA championship."
+          ],
+          "contested": false,
+          "covered_by": [
+            "CBS Sports",
+            "ESPN",
+            "NYT",
+            "Yahoo Sports"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "CBS Sports",
+              "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
+            },
+            {
+              "outlet": "ESPN",
+              "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
+            },
+            {
+              "outlet": "NYT",
+              "url": "https://www.nytimes.com/athletic/live-blogs/nba-news-games-schedule-scores-live-updates-2026/DF56Fwa9zsmf/",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/nba/articles/advantage-denver-never-clicked-nikola-193906046.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "The Denver Nuggets released veteran forward DeMar DeRozan on Monday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeMar DeRozan is a six-time All-Star.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan's tenure with the Nuggets lasted 26 games.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan is 37 years old.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan averaged 9.8 points per game for the Nuggets.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan averaged 2.3 rebounds per game for the Nuggets.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan averaged 2.2 assists per game for the Nuggets.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan had shooting splits of 41.0/14.8/86.5 for the Nuggets.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan averaged 20.7 minutes per game off the bench for the Nuggets.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan signed a one-year veteran minimum contract with Denver in August.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan was waived by the Sacramento Kings before signing with Denver.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan left the Nuggets before their Christmas Day game against the Golden State Warriors.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Nuggets and DeRozan explored a trade or release before his departure.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The release removes DeRozan from Denver’s roster.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Nuggets absorb a $2.4 million cap hit from DeRozan's release.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "Bobby Marks is an ESPN front office insider.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "Denver now holds an open roster spot.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Nuggets traded Aaron Gordon to the Los Angeles Clippers earlier this month.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Nuggets acquired Rui Hachimura, Derrick Jones Jr., and Kris Dunn in that trade.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rui Hachimura, Derrick Jones Jr., and Kris Dunn slid into the forward rotation.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Those three players pushed DeRozan out of playing time.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "NBA analyst Kevin O'Connor noted that DeRozan never clicked with center Nikola Jokić.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Kevin O'Connor noted that there simply weren’t minutes left for DeRozan.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Denver is 18-12.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Denver is seventh in the Western Conference.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan’s departure marks the second time in six months a veteran has left Denver after a brief stay.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Jonas Valančiūnas declined to remain with the team.",
+                "status": "supported",
+                "source_ids": [
+                  "NBA reporter Josh Lewenberg"
+                ]
+              },
+              {
+                "text": "Some fans and analysts called the split an advantage for the Nuggets.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Some fans and analysts said the fit never worked from the start.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Others expressed interest in a reunion with the Toronto Raptors.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Toronto Raptors drafted DeRozan.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Raptors sent DeRozan to San Antonio in the trade that brought Kawhi Leonard north.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Potential landing spots discussed in reports include Toronto, the Golden State Warriors, and the Charlotte Hornets.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts noted that DeRozan remains a capable midrange scorer.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts noted that DeRozan is one of the NBA’s worst three-point shooters.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts noted that DeRozan is a weak defender.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Analysts noted that DeRozan is a difficult fit for most contenders.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Miami Heat and Los Angeles Lakers were described as unlikely fits for DeRozan.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Miami Heat and Los Angeles Lakers were described as unlikely fits given their preferred offensive tempo and rotation depth.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan began his career with Toronto.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan later played for the Chicago Bulls.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan later played for the Kings.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "DeRozan is still seeking his first NBA championship.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": [
+        {
+          "id": "health-science-ebola-cases-in-congo-top-14-000-as-rapid-respons",
+          "section": "health-science",
+          "headline": "Ebola Cases in Congo Surpass 14,000 as Rapid Response Teams Reinforce Efforts",
+          "beat_label": "Infectious Disease",
+          "byline": "Health & Science desk",
+          "body": [
+            "The number of confirmed Ebola cases in the Democratic Republic of the Congo has topped 14,000, with 7,066 deaths, according to government data released Sunday. The outbreak, caused by the rare Bundibugyo virus for which there is no approved vaccine or specific treatment, has spread to eight provinces since it was declared in May. Clinical trials for treatments are underway.",
+            "The northeastern province of Ituri remains the epicenter with more than 8,800 confirmed cases and a 48% fatality rate, while North Kivu has recorded nearly 4,400 cases with a 57% fatality rate, above the national average of 50%. Violence and community mistrust have severely hampered response efforts; the World Health Organization (WHO) has reported over 130 attacks on health facilities since May. In one incident, seven young people were arrested for attempting to torch the Sainte Joséphine Batika medical center in Beni. Nurse Salama Masali recounted that attackers poured gasoline on her and tried to set her on fire before she escaped.",
+            "The outbreak is the second-deadliest on record, after the 2014–2016 West Africa epidemic that killed more than 11,000 people out of over 28,000 cases.",
+            "To reinforce the response, the WHO and the DRC Ministry of Health have trained over 200 Rapid Response Team (RRT) experts. These multidisciplinary teams provide surge capacity in surveillance, case investigation, data management, triage, isolation, infection prevention and control, safe burials, and community engagement. Since July 2026, 22 RRTs have been deployed across eight provinces.",
+            "In Oicha, North Kivu, an RRT was sent in November 2026 after a spike in cases and high community resistance. Obed Kambale, a risk communication and community engagement officer, said acceptance was initially very low, with stones thrown at ambulances and attacks on response teams. However, with the arrival of the RRT and the inclusion of community communicators, there was a turning point and the population took ownership of the effort. Dr. Modeste Kasereka Tawitemwira, an epidemiologist on the team, reported improvements in case investigations, household decontamination, and contact tracing.",
+            "The WHO emphasizes that combining fast-track surge capacity with continuous training and simulation exercises will help break transmission chains while leaving healthcare workers with lasting skills to strengthen preparedness for future health emergencies."
+          ],
+          "contested": false,
+          "covered_by": [
+            "NPR",
+            "WHO | Regional Office for Africa"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "WHO | Regional Office for Africa",
+              "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The number of confirmed Ebola cases in the Democratic Republic of the Congo has topped 14,000, according to government data released Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "There have been 7,066 deaths from Ebola in the Democratic Republic of the Congo, according to government data released Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The outbreak is caused by the rare Bundibugyo virus.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "There is no approved vaccine for the Bundibugyo virus.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "There is no specific treatment for the Bundibugyo virus.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The outbreak has spread to eight provinces since it was declared in May.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The outbreak was declared in May.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Clinical trials for treatments are underway.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The northeastern province of Ituri remains the epicenter.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Ituri has more than 8,800 confirmed cases.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Ituri has a 48% fatality rate.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "North Kivu has recorded nearly 4,400 cases.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "North Kivu has a 57% fatality rate.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The national average fatality rate is 50%.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Violence and community mistrust have severely hampered response efforts.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The World Health Organization (WHO) has reported over 130 attacks on health facilities since May.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Seven young people were arrested for attempting to torch the Sainte Joséphine Batika medical center in Beni.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Nurse Salama Masali recounted that attackers poured gasoline on her and tried to set her on fire before she escaped.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "This outbreak is the second-deadliest on record.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The 2014–2016 West Africa epidemic killed more than 11,000 people.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The 2014–2016 West Africa epidemic had over 28,000 cases.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The WHO and the DRC Ministry of Health have trained over 200 Rapid Response Team (RRT) experts.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "These multidisciplinary teams provide surge capacity in surveillance, case investigation, data management, triage, isolation, infection prevention and control, safe burials, and community engagement.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Since July 2026, 22 RRTs have been deployed across eight provinces.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "In Oicha, North Kivu, an RRT was sent in November 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The RRT was sent after a spike in cases and high community resistance.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Obed Kambale said acceptance was initially very low.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Stones were thrown at ambulances.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "There were attacks on response teams.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "With the arrival of the RRT and the inclusion of community communicators, there was a turning point and the population took ownership of the effort.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Dr. Modeste Kasereka Tawitemwira reported improvements in case investigations, household decontamination, and contact tracing.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The WHO emphasizes that combining fast-track surge capacity with continuous training and simulation exercises will help break transmission chains while leaving healthcare workers with lasting skills to strengthen preparedness for future health emergencies.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.7,
+          "image": {
+            "url": "static/img/2026-08-17/world-ebola-outbreak-in-dr-congo-becomes-deadliest-in.png",
+            "alt": "Captured in 1995, this image depicts two Zairian nurses, who were in the process of changing the bedding within the Ebola isolation ward inside Kikwit General Hospital, located in what was known as th",
+            "credit": "Photo: Ethleen Lloyd (CDC) / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1400,
+            "height": 932
+          }
+        }
+      ]
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": [
+        {
+          "id": "tech-ai-trump-allows-ai-chip-export-controls-to-become-l",
+          "section": "tech-ai",
+          "headline": "Trump allows AI chip export controls to become law despite objections",
+          "beat_label": "AI Policy",
+          "byline": "Tech / AI desk",
+          "body": [
+            "President Donald Trump will not sign the Export Controls Modernization Act of 2026 but will allow it to become law, according to a Truth Social post on Sunday. The legislation, passed unanimously by Congress last week, bans the sale of Nvidia's most advanced Blackwell chips to China and imposes new export control requirements. Trump called the bill “misguided” and said it would do “serious damage to our relationship with China.”",
+            "The Export Controls Modernization Act of 2026 consists of a package of rules that bans the sale of Nvidia's Blackwell chips to China and requires the Trump administration to inform Congress when it allows AI companies to sell certain chips to China. Companies must implement a security mechanism that verifies the locations of their AI chips before exporting them. Nvidia announced last month that it will require non-US neocloud customers to use its location-tracking technology to ensure chips aren't diverted. The bill also pushes allies to adopt similar export controls and imposes higher penalties for violations. The legislation was driven by heightened AI chip smuggling concerns and the scandal involving Nvidia CEO Jensen Huang and an alleged Chinese spy.",
+            "Trump's statement marks a reversal from his previous comments, as he told NBC News last week that he would sign the bill even though it “can cause lots of problems.” On Truth Social, Trump says the bill will decrease China's reliance on the US for AI chips and will “greatly accelerate” their chipmaking efforts. Additionally, a message sent on behalf of Trump to congressional Republicans over the holidays warned that the export controls “could end up, literally, in World War III,” according to Axios. Trump reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.” He also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”",
+            "China has threatened to retaliate against the US if the bill takes effect, saying it would respond with “resolute countermeasures.” Even without Trump's signature, the Export Controls Modernization Act of 2026 can still go into effect. Bills that reach the president's desk and don't receive a signature after 10 days while Congress is still in session automatically become law. The bill will become law unless Trump vetoes it before the end of the year."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.0,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 2,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "The Verge",
+            "TechCrunch"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+            },
+            {
+              "outlet": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "President Donald Trump will not sign the Export Controls Modernization Act of 2026 but will allow it to become law.",
+                "status": "supported",
+                "source_ids": [
+                  "Truth Social"
+                ]
+              },
+              {
+                "text": "The legislation was passed unanimously by Congress last week.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The legislation bans the sale of Nvidia's most advanced Blackwell chips to China.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The legislation imposes new export control requirements.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump called the bill \"misguided\".",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump said the bill would do \"serious damage to our relationship with China\".",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Export Controls Modernization Act of 2026 consists of a package of rules that bans the sale of Nvidia's Blackwell chips to China.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Act requires the Trump administration to inform Congress when it allows AI companies to sell certain chips to China.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Companies must implement a security mechanism that verifies the locations of their AI chips before exporting them.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Nvidia announced last month that it will require non-US neocloud customers to use its location-tracking technology to ensure chips aren't diverted.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The bill pushes allies to adopt similar export controls.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The bill imposes higher penalties for violations.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The legislation was driven by heightened AI chip smuggling concerns.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The legislation was driven by the scandal involving Nvidia CEO Jensen Huang and an alleged Chinese spy.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump's statement marks a reversal from his previous comments.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump told NBC News last week that he would sign the bill even though it \"can cause lots of problems\".",
+                "status": "supported",
+                "source_ids": [
+                  "NBC News"
+                ]
+              },
+              {
+                "text": "On Truth Social, Trump says the bill will decrease China's reliance on the US for AI chips.",
+                "status": "supported",
+                "source_ids": [
+                  "Truth Social"
+                ]
+              },
+              {
+                "text": "On Truth Social, Trump says the bill will \"greatly accelerate\" their chipmaking efforts.",
+                "status": "supported",
+                "source_ids": [
+                  "Truth Social"
+                ]
+              },
+              {
+                "text": "A message sent on behalf of Trump to congressional Republicans over the holidays warned that the export controls \"could end up, literally, in World War III\".",
+                "status": "supported",
+                "source_ids": [
+                  "Axios"
+                ]
+              },
+              {
+                "text": "Trump reportedly complained that the two countries have gone \"from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes\".",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump said that where there had previously been no way China was \"ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable\".",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "China has threatened to retaliate against the US if the bill takes effect.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "China said it would respond with \"resolute countermeasures\".",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Even without Trump's signature, the Export Controls Modernization Act of 2026 can still go into effect.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Bills that reach the president's desk and don't receive a signature after 10 days while Congress is still in session automatically become law.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The bill will become law unless Trump vetoes it before the end of the year.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8,
+          "significance": 0.85
+        },
+        {
+          "id": "tech-ai-google-deepmind-blocks-gemini-from-helping-break",
+          "section": "tech-ai",
+          "headline": "Google DeepMind blocks Gemini from helping break widely used encryption",
+          "beat_label": "AI Safety",
+          "byline": "Tech / AI desk · anchored on Reuters",
+          "body": [
+            "Google DeepMind announced Sunday that it is adding safeguards to its latest Gemini models, Carbon and Neon, to prevent them from being used to break widely used cryptographic schemes. The move follows a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and the Office of the National Cyber Director urging an accelerated migration to post-quantum encryption. Google joined seven other AI labs and internet companies in pledging support for that transition.",
+            "The new restrictions are designed to stop Gemini from being used to \"break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography,\" according to a Google DeepMind blog post. The company is also updating its Generative AI Prohibited Use Policy to explicitly ban using its models to reduce the security of widely used cryptography, aligning it with existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear misuse. Google said the changes followed \"extensive discussions with defenders and engagement with the U.S. government.\"",
+            "Google emphasized that the guardrails should affect only \"a limited number of very specific requests.\" Defenders can still use Gemini to port code to post-quantum cryptography, secure software with cryptographic libraries, conduct security reviews, rewrite parts of a system for stronger security, or perform defensive security operations. Academic researchers can continue using Gemini for educational and textbook study of cryptography and cryptanalysis algorithms, as well as for generating and checking mathematical proofs. Google pointed to its work formally verifying the Signal protocol with AlphaProof Code as an example of permitted use.",
+            "The company acknowledged that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals. \"We are continuously refining our safeguards to reduce false positives,\" Google DeepMind said. Google also noted that it continues to work with cyberdefenders through its Fairwind Program to promote robust defenses against cyber threats.",
+            "The announcement comes amid broader concerns about the potential for AI to weaken encryption. Earlier this month, research by Anthropic and OpenAI claimed to have found \"weaknesses in some of the cryptography that protects the internet,\" though they said those weaknesses \"aren't an immediate threat to the public.\" The research prompted confusion and speculation that led to a major sell-off of bitcoin and other cryptocurrencies. Google's new restrictions follow a similar path to Anthropic, which was widely criticized after announcing new limits on how its Claude model can be used for AI research. Google said it has taken care to minimize the impact of its new safeguards on defensive security, education, and other parts of science."
+          ],
+          "contested": false,
+          "covered_by": [
+            "TechCrunch",
+            "Google DeepMind",
+            "Quantum Zeitgeist",
+            "Latin Times",
+            "CircleID",
+            "Reuters",
+            "The Next Web",
+            "Resultsense",
+            "gHacks"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            },
+            {
+              "outlet": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "outlet": "Quantum Zeitgeist",
+              "url": "https://quantumzeitgeist.com/google-deepmind-gemini-safeguards-prevent-breaking/"
+            },
+            {
+              "outlet": "Latin Times",
+              "url": "https://www.latintimes.com/google-gemini-cryptography-safeguards-carbon-neon-603525"
+            },
+            {
+              "outlet": "CircleID",
+              "url": "https://circleid.com/posts/google-deepmind-moves-to-block-gemini-from-helping-break-widely-used-encryption"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Next Web",
+              "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon"
+            },
+            {
+              "outlet": "Resultsense",
+              "url": "https://www.resultsense.com/news/2026-12-28-google-gemini-cryptanalysis-safeguards/"
+            },
+            {
+              "outlet": "gHacks",
+              "url": "https://www.ghacks.net/2026/12/28/gemini-cryptanalysis-safeguards-carbon-neon-encryption/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Google DeepMind announced Sunday that it is adding safeguards to its latest Gemini models, Carbon and Neon.",
+                "status": "supported",
+                "source_ids": [
+                  "Google DeepMind"
+                ]
+              },
+              {
+                "text": "The safeguards are to prevent them from being used to break widely used cryptographic schemes.",
+                "status": "supported",
+                "source_ids": [
+                  "Google DeepMind"
+                ]
+              },
+              {
+                "text": "The move follows a December 2 advisory from the National Security Agency, Cybersecurity and Infrastructure Security Agency, and the Office of the National Cyber Director.",
+                "status": "supported",
+                "source_ids": [
+                  "NSA, CISA, ONCD advisory"
+                ]
+              },
+              {
+                "text": "That advisory urged an accelerated migration to post-quantum encryption.",
+                "status": "supported",
+                "source_ids": [
+                  "NSA, CISA, ONCD advisory"
+                ]
+              },
+              {
+                "text": "Google joined seven other AI labs and internet companies in pledging support for that transition.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "The new restrictions are designed to stop Gemini from being used to \"break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography,\" according to a Google DeepMind blog post.",
+                "status": "supported",
+                "source_ids": [
+                  "Google DeepMind blog post"
+                ]
+              },
+              {
+                "text": "The company is also updating its Generative AI Prohibited Use Policy to explicitly ban using its models to reduce the security of widely used cryptography.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "This aligns with existing restrictions on risks such as cyberattacks and chemical, biological, radiological, or nuclear misuse.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Google said the changes followed \"extensive discussions with defenders and engagement with the U.S. government.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Google emphasized that the guardrails should affect only \"a limited number of very specific requests.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Defenders can still use Gemini to port code to post-quantum cryptography.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Defenders can use Gemini to secure software with cryptographic libraries.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Defenders can use Gemini to conduct security reviews.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Defenders can use Gemini to rewrite parts of a system for stronger security.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Defenders can use Gemini to perform defensive security operations.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Academic researchers can continue using Gemini for educational and textbook study of cryptography and cryptanalysis algorithms.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Academic researchers can use Gemini for generating and checking mathematical proofs.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "Google pointed to its work formally verifying the Signal protocol with AlphaProof Code as an example of permitted use.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "The company acknowledged that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals.",
+                "status": "supported",
+                "source_ids": [
+                  "Google DeepMind"
+                ]
+              },
+              {
+                "text": "Google DeepMind said \"We are continuously refining our safeguards to reduce false positives.\"",
+                "status": "supported",
+                "source_ids": [
+                  "Google DeepMind"
+                ]
+              },
+              {
+                "text": "Google also noted that it continues to work with cyberdefenders through its Fairwind Program to promote robust defenses against cyber threats.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              },
+              {
+                "text": "The announcement comes amid broader concerns about the potential for AI to weaken encryption.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Earlier this month, research by Anthropic and OpenAI claimed to have found weaknesses in some of the cryptography that protects the internet.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic and OpenAI research"
+                ]
+              },
+              {
+                "text": "They said those weaknesses aren't an immediate threat to the public.",
+                "status": "supported",
+                "source_ids": [
+                  "Anthropic and OpenAI"
+                ]
+              },
+              {
+                "text": "The research prompted confusion and speculation that led to a major sell-off of bitcoin and other cryptocurrencies.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Google's new restrictions follow a similar path to Anthropic.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Anthropic was widely criticized after announcing new limits on how its Claude model can be used for AI research.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Google said it has taken care to minimize the impact of its new safeguards on defensive security, education, and other parts of science.",
+                "status": "supported",
+                "source_ids": [
+                  "Google"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.75,
+          "significance": 0.75
+        }
+      ]
+    }
+  },
+  "front_page": [
+    {
+      "section": "world",
+      "story_id": "world-us-launches-airstrikes-on-cuba-global-condemnati"
+    },
+    {
+      "section": "tech-ai",
+      "story_id": "tech-ai-trump-allows-ai-chip-export-controls-to-become-l"
+    },
+    {
+      "section": "world",
+      "story_id": "world-ukraine-strikes-inside-russia-using-homegrown-ba"
+    },
+    {
+      "section": "markets",
+      "story_id": "markets-trump-calls-federal-reserve-most-dangerous-enemy"
+    },
+    {
+      "section": "tech-ai",
+      "story_id": "tech-ai-google-deepmind-blocks-gemini-from-helping-break"
+    },
+    {
+      "section": "health-science",
+      "story_id": "health-science-ebola-cases-in-congo-top-14-000-as-rapid-respons"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "U.S. Launches Military Strikes on Cuba, Drawing International Condemnation and Domestic Political Fallout",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "Michigan measles cases double in 2 weeks, setting 36-year record",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "tech-ai",
+      "headline": "Springer Nature websites remain offline after cyberattack",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    }
+  ]
+}
