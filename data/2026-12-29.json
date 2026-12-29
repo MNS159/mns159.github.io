@@ -1,0 +1,3274 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-29T18:07:18+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-democrats-move-to-restrict-trump-s-war-powers-af",
+          "section": "politics",
+          "headline": "Democrats move to restrict Trump's war powers after Cuba strikes",
+          "beat_label": "Congress",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.03,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 1,
+              "center": 3,
+              "conservative": 1
+            }
+          },
+          "covered_by": [
+            "The Hill",
+            "BBC",
+            "Fox News",
+            "ABC News - Breaking News, Latest News and Videos",
+            "NPR"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+              "lean": 0.5,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The U.S. military carried out strikes on Monday against the Port of Havana, Cuba.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "President Trump described the strikes as 'precision strikes'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The strikes were intended to destroy Cuban drones, missiles and other weapons systems.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Trump told Fox News 32 bombs hit Cuban targets.",
+                "status": "supported",
+                "source_ids": [
+                  "Fox News"
+                ]
+              },
+              {
+                "text": "More than a dozen Senate Democrats sent a letter to President Trump on Tuesday demanding a halt to any further military action against Cuba and an explanation for the justification of the strikes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "House Democratic Leader Hakeem Jeffries said Democrats will introduce a war powers resolution next week seeking to 'prohibit military hostilities against Cuba.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Senate Minority Leader Chuck Schumer said Congress has constitutional war powers, control over military funding, and authority to compel testimony, and said Democrats 'intend to use them.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Senior members of both parties, including Schumer, Jeffries and House Speaker Mike Johnson, were briefed by the Trump administration on Monday about the strikes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Johnson said he was informed by Secretary of State Marco Rubio shortly before the strikes began.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Senate Intelligence Committee ranking member Mark Warner said the Director of National Intelligence and the CIA Director are scheduled to testify before the committee next week about the strikes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The strike on Cuba is described as the most direct U.S. military action against the island since the 1961 Bay of Pigs invasion.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Rep. Ro Khanna (D-Calif.) said on social media that Democrats 'must' move to impeach Trump after being sworn into the new Congress on January 3.",
+                "status": "supported",
+                "source_ids": [
+                  "social media"
+                ]
+              },
+              {
+                "text": "The strikes on Cuba have intensified an existing standoff between President Trump and the incoming Democratic congressional majority over the limits of presidential war powers.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Democrats are set to control both the House and Senate starting January 3.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Democrats say they were not adequately briefed before the strikes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Democrats say they were not shown evidence of an imminent threat from Cuba.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The lack of briefing prompted plans for a war powers resolution and congressional testimony from intelligence officials.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The administration maintains that the bipartisan 'gang of eight' leadership group was notified before the strikes occurred.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The administration frames the action as a response to a covert Cuban weapons program involving drones, missiles and underwater systems.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The episode extends a broader fight over war powers that began with Democratic opposition to U.S. military action in Iran.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The party says that opposition helped drive its November midterm gains.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "This sets up a test of how much authority the new Congress can exert over Trump's use of military force in his final two years in office.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Chuck Schumer said that during a one-hour briefing, no administration official could point to 'a shred of any direct or imminent threat to the US or our interests.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Chuck Schumer called the strikes 'reckless military adventurism.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Hakeem Jeffries said there was 'no evidence to justify a military strike against Cuba.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Hakeem Jeffries said Democrats would introduce a war powers resolution to block further hostilities.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ro Khanna said Democrats 'must' impeach Trump after taking control of Congress.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Ro Khanna called the strike 'illegal & immoral.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "John Thune said he was notified of the operation by Secretary of State Rubio.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "John Thune said 'because of them, our country is safer,' referring to U.S. personnel involved.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Mike Lee said he was 'looking forward to being briefed soon' on why the strikes were necessary.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Mike Lee said he was looking forward to being briefed on why no Authorization for Use of Military Force or declaration of war was sought.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "President Trump said the strikes destroyed an 'unbelievably sophisticated' Cuban weapons program.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The program included torpedoes, drones and missiles.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The program posed a threat to the U.S. mainland and shipping lanes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The administration notified Congress 'just prior to the attack.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Lawmakers from both parties are converging on a shared procedural concern.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Democrats are demanding evidence.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Republican Sen. Mike Lee is questioning why no AUMF was sought.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The shared concern is whether Congress received adequate advance notice and legal justification before military action was taken.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The coming weeks are likely to bring a formal legislative clash.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Democrats will introduce a war powers resolution to constrain further action in Cuba.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Intelligence officials will testify before the Senate Intelligence Committee.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "There will be possible calls for impeachment once Democrats take control of Congress on January 3.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The administration maintains it acted within its authority and provided required notifications to congressional leadership.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "The U.S. military carried out strikes on Monday against the Port of Havana, Cuba, which President Trump described as 'precision strikes' intended to destroy Cuban drones, missiles and other weapons systems; Trump told Fox News 32 bombs hit Cuban targets.",
+              "More than a dozen Senate Democrats sent a letter to President Trump on Tuesday demanding a halt to any further military action against Cuba and an explanation for the justification of the strikes.",
+              "House Democratic Leader Hakeem Jeffries said Democrats will introduce a war powers resolution next week seeking to 'prohibit military hostilities against Cuba.'",
+              "Senate Minority Leader Chuck Schumer said Congress has constitutional war powers, control over military funding, and authority to compel testimony, and said Democrats 'intend to use them.'",
+              "Senior members of both parties, including Schumer, Jeffries and House Speaker Mike Johnson, were briefed by the Trump administration on Monday about the strikes; Johnson said he was informed by Secretary of State Marco Rubio shortly before the strikes began.",
+              "Senate Intelligence Committee ranking member Mark Warner said the Director of National Intelligence and the CIA Director are scheduled to testify before the committee next week about the strikes.",
+              "The strike on Cuba is described as the most direct U.S. military action against the island since the 1961 Bay of Pigs invasion.",
+              "Rep. Ro Khanna (D-Calif.) said on social media that Democrats 'must' move to impeach Trump after being sworn into the new Congress on January 3."
+            ],
+            "analysis": "The strikes on Cuba have intensified an existing standoff between President Trump and the incoming Democratic congressional majority over the limits of presidential war powers. Democrats, who are set to control both the House and Senate starting January 3, say they were not adequately briefed before the strikes and were not shown evidence of an imminent threat from Cuba, prompting plans for a war powers resolution and congressional testimony from intelligence officials. The administration maintains that Congress—specifically the bipartisan 'gang of eight' leadership group—was notified before the strikes occurred, and frames the action as a response to a covert Cuban weapons program involving drones, missiles and underwater systems. The episode extends a broader fight over war powers that began with Democratic opposition to U.S. military action in Iran, which the party says helped drive its November midterm gains, setting up a test of how much authority the new Congress can exert over Trump's use of military force in his final two years in office.",
+            "debate": {
+              "dem": [
+                "Sen. Chuck Schumer said that during a one-hour briefing, no administration official could point to 'a shred of any direct or imminent threat to the US or our interests,' and called the strikes 'reckless military adventurism.'",
+                "Rep. Hakeem Jeffries said there was 'no evidence to justify a military strike against Cuba' and that Democrats would introduce a war powers resolution to block further hostilities.",
+                "Rep. Ro Khanna said Democrats 'must' impeach Trump after taking control of Congress, calling the strike 'illegal & immoral.'"
+              ],
+              "rep": [
+                "Senate Majority Leader John Thune said he was notified of the operation by Secretary of State Rubio and that 'because of them, our country is safer,' referring to U.S. personnel involved.",
+                "Sen. Mike Lee, a Trump ally, said he was 'looking forward to being briefed soon' on why the strikes were necessary and why no Authorization for Use of Military Force or declaration of war was sought.",
+                "President Trump said the strikes destroyed an 'unbelievably sophisticated' Cuban weapons program, including torpedoes, drones and missiles, that posed a threat to the U.S. mainland and shipping lanes, and that the administration notified Congress 'just prior to the attack.'"
+              ]
+            },
+            "steelman": "Even setting aside the partisan fight over whether the strikes were justified, lawmakers from both parties — Democrats demanding evidence and Republican Sen. Mike Lee questioning why no AUMF was sought — are converging on a shared procedural concern: whether Congress received adequate advance notice and legal justification before military action was taken.",
+            "implications": "The coming weeks are likely to bring a formal legislative clash, with Democrats introducing a war powers resolution to constrain further action in Cuba, intelligence officials testifying before the Senate Intelligence Committee, and possible calls for impeachment once Democrats take control of Congress on January 3 — all while the administration maintains it acted within its authority and provided required notifications to congressional leadership."
+          },
+          "interestingness": 0.8
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-un-security-council-holds-emergency-meeting-afte",
+          "section": "world",
+          "headline": "UN Security Council holds emergency meeting after US strikes on Cuba; global condemnation grows",
+          "beat_label": "International Affairs",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "The United Nations Security Council convened an emergency session on Tuesday after the United States launched a precision airstrike on a naval shipyard in Havana, Cuba, early Monday morning. US President Donald Trump said the operation, which began at 02:00 EST (07:00 GMT), involved 32 bombs dropped by fighter jets from outside Cuban airspace, all of which he claimed hit their intended targets. Cuba's President Miguel Díaz-Canel reported one person injured in what he called a \"limited but completely unjustified\" strike, describing it as a \"treacherous\" attack on a facility belonging to the Revolutionary Armed Forces' business system.",
+            "Photos and satellite images from the aftermath show significant damage to several buildings at the Port of Havana, including one structure near jetties on the west side of the docks that was almost entirely destroyed with a collapsed roof. Another larger building in the shipyard area had blown-out windows, a missing wall from much of the top floor, and holes in concrete walls. It remains unclear whether all the damage is a direct result of the US raid.",
+            "Global condemnation of the strike has grown, with many governments and legal experts denouncing it as a violation of international law. French President Emmanuel Macron condemned the strikes as a violation of international law on Monday. Russian President Vladimir Putin expressed \"solidarity\" with Havana in a phone call with Díaz-Canel, with the Kremlin criticizing \"the US use of force against a sovereign and independent UN member state.\" China's top diplomat, Foreign Minister Wang Yi, said, \"We oppose the arbitrary use of force by the United States against Cuba, condemn all acts that flagrantly violate international law, and support Cuba in defending its national sovereignty and dignity.\" Mexico, Brazil, and Iran also directly condemned the attack. More than 120 US-based legal experts signed an open letter expressing \"profound concern\" that the strike was \"an act of aggression in manifest violation of the United Nations Charter.\"",
+            "Among US allies, British Prime Minister Andy Burnham said, \"We haven't seen evidence to justify US action in Cuba and can't support it,\" while Foreign Secretary Ed Miliband declined to say whether the strike breached international law. Antiwar protests erupted in nearly 100 cities across the US on Monday, with further demonstrations worldwide on Tuesday.",
+            "Trump justified the attack by invoking the Monroe Doctrine, calling it part of a \"renewed and strengthened Monroe Doctrine.\" The doctrine, originally articulated in 1823 to oppose European interference in the Americas, has evolved to assert US dominance in the Western Hemisphere. Secretary of Defense Pete Hegseth described the strikes as a feature of the \"Trump corollary to the Monroe Doctrine.\" Trump also accused Cuba of funding unrest and Black Lives Matter protests in Minnesota, providing no evidence for the claims. Cicley Gay, chairwoman of the Black Lives Matter Global Network Foundation, said she had seen nothing to back up the allegations. Marc Morial, president of the National Urban League, called the accusation \"an old trope with no evidence.\"",
+            "US Secretary of State Marco Rubio, a key architect of the strike, is the son of Cuban immigrants and has a long history of hardline anti-Castro rhetoric. Analysts say Rubio's upbringing in Miami's Cuban exile community shaped his stance. The attack follows months of mounting US pressure on Cuba, including a fuel blockade that has deepened the island's economic and humanitarian crisis, causing rolling blackouts and soaring costs for food and medicine. The US also carried out a military campaign against Venezuela in January, capturing then-President Nicolás Maduro, which cut off Cuba's main oil supply. Trump raised the possibility of further military action, citing the \"successful\" attack on Cuba while discussing potential strikes on Iran's Pickaxe Mountain site."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.2,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 4,
+              "center": 12,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "DW",
+            "The Guardian",
+            "NPR",
+            "Washington Post",
+            "USA Today",
+            "Reuters",
+            "NBC News",
+            "NewsNation",
+            "UN News",
+            "PBS",
+            "Law Commentary",
+            "ABC News - Breaking News, Latest News and Videos",
+            "DPPA",
+            "WCJB | TV20"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
+            },
+            {
+              "outlet": "DW",
+              "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Washington Post",
+              "url": "https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "USA Today",
+              "url": "https://www.usatoday.com/story/news/world/2026/12/29/cuba-us-strikes-trump-updates--live/93403082007/",
+              "lean": -0.1,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/live/live-un-security-council-holds-emergency-meeting-after-us-strikes-cuba-2026-12-29/",
+              "lean": 0.0,
+              "reliability": "high"
+            },
+            {
+              "outlet": "NBC News",
+              "url": "https://www.nbcnews.com/video/u-n-ambassador-mike-waltz-addresses-cuba-strike-in-remarks-to-united-nations-276038725991",
+              "lean": -0.3,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NewsNation",
+              "url": "https://www.newsnationnow.com/world/un-security-council-cuba-strikes/"
+            },
+            {
+              "outlet": "UN News",
+              "url": "https://news.un.org/en/story/2026/12/1169085"
+            },
+            {
+              "outlet": "PBS",
+              "url": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Law Commentary",
+              "url": "https://www.lawcommentary.com/articles/un-security-council-us-veto-cuba-strike"
+            },
+            {
+              "outlet": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://abcnews.com/International/cubas-ambassador-denounces-us-strikes-justification/story?id=139218697"
+            },
+            {
+              "outlet": "DPPA",
+              "url": "https://dppa.un.org/en/speeches-and-statements/remarks-by-assistant-secretary-general-at-the-security-council-on-threats-to-international-peace-and-security-cuba-as-delivered"
+            },
+            {
+              "outlet": "WCJB | TV20",
+              "url": "https://www.wcjb.com/2026/12/29/live-un-holds-emergency-meeting-over-us-attack-cuba/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The United Nations Security Council convened an emergency session on Tuesday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The United States launched a precision airstrike on a naval shipyard in Havana, Cuba, early Monday morning.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "US President Donald Trump said the operation began at 02:00 EST (07:00 GMT).",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "US President Donald Trump said the operation involved 32 bombs dropped by fighter jets from outside Cuban airspace.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "US President Donald Trump claimed all bombs hit their intended targets.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "Cuba's President Miguel Díaz-Canel reported one person injured.",
+                "status": "supported",
+                "source_ids": [
+                  "Miguel Díaz-Canel"
+                ]
+              },
+              {
+                "text": "Cuba's President Miguel Díaz-Canel called the strike 'limited but completely unjustified'.",
+                "status": "supported",
+                "source_ids": [
+                  "Miguel Díaz-Canel"
+                ]
+              },
+              {
+                "text": "Cuba's President Miguel Díaz-Canel described the strike as a 'treacherous' attack on a facility belonging to the Revolutionary Armed Forces' business system.",
+                "status": "supported",
+                "source_ids": [
+                  "Miguel Díaz-Canel"
+                ]
+              },
+              {
+                "text": "Photos and satellite images from the aftermath show significant damage to several buildings at the Port of Havana.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "One structure near jetties on the west side of the docks was almost entirely destroyed with a collapsed roof.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Another larger building in the shipyard area had blown-out windows, a missing wall from much of the top floor, and holes in concrete walls.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "It remains unclear whether all the damage is a direct result of the US raid.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Global condemnation of the strike has grown.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Many governments and legal experts denounce the strike as a violation of international law.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "French President Emmanuel Macron condemned the strikes as a violation of international law on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "Emmanuel Macron"
+                ]
+              },
+              {
+                "text": "Russian President Vladimir Putin expressed 'solidarity' with Havana in a phone call with Díaz-Canel.",
+                "status": "supported",
+                "source_ids": [
+                  "Vladimir Putin"
+                ]
+              },
+              {
+                "text": "The Kremlin criticized 'the US use of force against a sovereign and independent UN member state.'",
+                "status": "supported",
+                "source_ids": [
+                  "Kremlin"
+                ]
+              },
+              {
+                "text": "China's top diplomat, Foreign Minister Wang Yi, said 'We oppose the arbitrary use of force by the United States against Cuba, condemn all acts that flagrantly violate international law, and support Cuba in defending its national sovereignty and dignity.'",
+                "status": "supported",
+                "source_ids": [
+                  "Wang Yi"
+                ]
+              },
+              {
+                "text": "Mexico directly condemned the attack.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Brazil directly condemned the attack.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Iran directly condemned the attack.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "More than 120 US-based legal experts signed an open letter.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The open letter expressed 'profound concern' that the strike was 'an act of aggression in manifest violation of the United Nations Charter.'",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "British Prime Minister Andy Burnham said 'We haven't seen evidence to justify US action in Cuba and can't support it.'",
+                "status": "supported",
+                "source_ids": [
+                  "Andy Burnham"
+                ]
+              },
+              {
+                "text": "Foreign Secretary Ed Miliband declined to say whether the strike breached international law.",
+                "status": "supported",
+                "source_ids": [
+                  "Ed Miliband"
+                ]
+              },
+              {
+                "text": "Antiwar protests erupted in nearly 100 cities across the US on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Further demonstrations occurred worldwide on Tuesday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump justified the attack by invoking the Monroe Doctrine.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "Trump called the attack part of a 'renewed and strengthened Monroe Doctrine.'",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "The Monroe Doctrine was originally articulated in 1823 to oppose European interference in the Americas.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The doctrine has evolved to assert US dominance in the Western Hemisphere.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Secretary of Defense Pete Hegseth described the strikes as a feature of the 'Trump corollary to the Monroe Doctrine.'",
+                "status": "supported",
+                "source_ids": [
+                  "Pete Hegseth"
+                ]
+              },
+              {
+                "text": "Trump accused Cuba of funding unrest and Black Lives Matter protests in Minnesota.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "Trump provided no evidence for the claims.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Cicley Gay, chairwoman of the Black Lives Matter Global Network Foundation, said she had seen nothing to back up the allegations.",
+                "status": "supported",
+                "source_ids": [
+                  "Cicley Gay"
+                ]
+              },
+              {
+                "text": "Marc Morial, president of the National Urban League, called the accusation 'an old trope with no evidence.'",
+                "status": "supported",
+                "source_ids": [
+                  "Marc Morial"
+                ]
+              },
+              {
+                "text": "US Secretary of State Marco Rubio is a key architect of the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Marco Rubio is the son of Cuban immigrants.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Marco Rubio has a long history of hardline anti-Castro rhetoric.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Analysts say Rubio's upbringing in Miami's Cuban exile community shaped his stance.",
+                "status": "supported",
+                "source_ids": [
+                  "Analysts"
+                ]
+              },
+              {
+                "text": "The attack follows months of mounting US pressure on Cuba.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "US pressure includes a fuel blockade.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The fuel blockade has deepened the island's economic and humanitarian crisis.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The crisis causes rolling blackouts and soaring costs for food and medicine.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The US carried out a military campaign against Venezuela in January.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The US captured then-President Nicolás Maduro.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The capture of Maduro cut off Cuba's main oil supply.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Trump raised the possibility of further military action.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "Trump cited the 'successful' attack on Cuba.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "Trump discussed potential strikes on Iran's Pickaxe Mountain site.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.95,
+          "significance": 0.85
+        },
+        {
+          "id": "world-putin-admits-russian-missile-entered-finland-fin",
+          "section": "world",
+          "headline": "Putin admits Russian missile entered Finland; Helsinki boosts air defenses",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk",
+          "body": [
+            "Russian President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident, while Finland announced plans to upgrade its air defenses with an $85.3 million anti-drone radar system. Putin spoke to reporters after a phone conversation with Finnish President Alexander Stubb and said the missile crossed into Finland due to a “technical malfunction,” a rare admission for the usually defiant Russian leader. Putin promised that Moscow would investigate the incident and “will do everything in our power to ensure that such incidents do not happen again in the future.”",
+            "Finnish fighter jets shot down the missile over a forested area in central Finland on December 23. Stubb on Friday identified the missile as a Kh-101, a jet-powered weapon launched from a strategic bomber that flies at low altitude to avoid detection and can carry a 450-kilogram (1,000-pound) warhead. The incident is believed to be the first time Finland has opened fire on a hostile target within its borders since World War II, according to Finnish air force commander Maj. Gen. Timo Herranen. Stubb told the BBC that Putin “apologised” for the downed missile and called it “a malfunction” that would not happen again, adding that it is “quite rare” for Russia to issue such an apology.",
+            "In an interview with the BBC, Stubb described his phone call with Putin as “direct and professional.” Stubb’s office reported that Putin took the initiative in organizing the call. The Finnish president said on X that his message to Putin “was clear” — the incident was “dangerous,” Russia was responsible, and “Finland will shortly decide on further measures, both nationally and together with its partners and allies in the EU and NATO.” Stubb also told a news conference on Monday that Russian forces themselves attempted to shoot down the missile over Lake Ladoga but failed. Putin said an order to shoot the missile down was “indeed issued, but our military simply did not have time to act. The distances there are so short that the missile reached Finnish territory instantly.”",
+            "On Tuesday, Finnish Defense Minister Antti Hakkanen announced that Finland is buying an anti-drone radar system for about 80 million euros ($85.3 million) from Dutch supplier Robin Radar. “This radar procurement is part of a comprehensive set of measures designed to enhance Finland’s ability to counter all modern aerial threats,” Hakkanen said, adding that it will also allow Finland to detect and counter drones more effectively. The move comes after Finnish fighter jets shot down the Russian missile, marking the first confirmed interception of a Russian cruise missile over a European NATO member, although Russian drones have sporadically crossed into NATO airspace during the war in Ukraine.",
+            "Finland, which shares a 1,340-kilometer (830-mile) border with Russia, ended decades of Cold War-era neutrality by joining NATO in 2023 following Russia’s full-scale invasion of Ukraine. On Friday, Hakkanen said that a Russian military aircraft may have violated Finnish airspace over the Gulf of Finland. Putin admitted Monday that a Russian An-124 plane “literally for three minutes crossed into Finland’s airspace over the Gulf of Finland” last week but course-corrected after a Finnish air traffic controller informed the aircraft commander. Separately, Polish Prime Minister Donald Tusk warned Tuesday that Moscow was trying to divide NATO allies by treating them differently, noting that while Putin expressed regret to Finland over the airspace violation, he denied that a Russian drone had crashed in Poland. “I want to state clearly and firmly that our services … have confirmed again today, unequivocally, that the drone which fell onto our territory is a Russian drone,” Tusk said.",
+            "Analysts said it is unusual for the Kremlin to acknowledge its mistakes, but Moscow may have been worried that “this was going to get out of control,” according to John Lough, head of foreign policy at the NEST Centre think tank. Russia, at the end of the day, does not want “to get into a shooting war with NATO,” even as hybrid attacks across allied nations ramp up, Lough said. The Kremlin might also see Stubb as someone who would “eventually be the person who speaks on behalf of the European Union” in future talks with Moscow, Lough added."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "NPR",
+            "The Guardian"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+              "lean": -0.4,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Russian President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week.",
+                "status": "supported",
+                "source_ids": [
+                  "Putin"
+                ]
+              },
+              {
+                "text": "Putin called it an 'unintentional' incident.",
+                "status": "supported",
+                "source_ids": [
+                  "Putin"
+                ]
+              },
+              {
+                "text": "Finland announced plans to upgrade its air defenses with an $85.3 million anti-drone radar system.",
+                "status": "supported",
+                "source_ids": [
+                  "article"
+                ]
+              },
+              {
+                "text": "Putin spoke to reporters after a phone conversation with Finnish President Alexander Stubb.",
+                "status": "supported",
+                "source_ids": [
+                  "article"
+                ]
+              },
+              {
+                "text": "Putin said the missile crossed into Finland due to a 'technical malfunction.'",
+                "status": "supported",
+                "source_ids": [
+                  "Putin"
+                ]
+              },
+              {
+                "text": "Putin promised that Moscow would investigate the incident.",
+                "status": "supported",
+                "source_ids": [
+                  "Putin"
+                ]
+              },
+              {
+                "text": "Putin promised that Moscow would do everything in its power to ensure such incidents do not happen again in the future.",
+                "status": "supported",
+                "source_ids": [
+                  "Putin"
+                ]
+              },
+              {
+                "text": "Finnish fighter jets shot down the missile over a forested area in central Finland on December 23.",
+                "status": "supported",
+                "source_ids": [
+                  "article"
+                ]
+              },
+              {
+                "text": "Stubb on Friday identified the missile as a Kh-101.",
+                "status": "supported",
+                "source_ids": [
+                  "Stubb"
+                ]
+              },
+              {
+                "text": "The Kh-101 is a jet-powered weapon launched from a strategic bomber that flies at low altitude to avoid detection and can carry a 450-kilogram (1,000-pound) warhead.",
+                "status": "supported",
+                "source_ids": [
+                  "article"
+                ]
+              },
+              {
+                "text": "The incident is believed to be the first time Finland has opened fire on a hostile target within its borders since World War II, according to Finnish air force commander Maj. Gen. Timo Herranen.",
+                "status": "supported",
+                "source_ids": [
+                  "Timo Herranen"
+                ]
+              },
+              {
+                "text": "Stubb told the BBC that Putin 'apologised' for the downed missile.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Stubb told the BBC that Putin called it 'a malfunction' that would not happen again.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Stubb added that it is 'quite rare' for Russia to issue such an apology.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "In an interview with the BBC, Stubb described his phone call with Putin as 'direct and professional.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Stubb's office reported that Putin took the initiative in organizing the call.",
+                "status": "supported",
+                "source_ids": [
+                  "Stubb's office"
+                ]
+              },
+              {
+                "text": "The Finnish president said on X that his message to Putin 'was clear' — the incident was 'dangerous,' Russia was responsible, and 'Finland will shortly decide on further measures, both nationally and together with its partners and allies in the EU and NATO.'",
+                "status": "supported",
+                "source_ids": [
+                  "X"
+                ]
+              },
+              {
+                "text": "Stubb also told a news conference on Monday that Russian forces themselves attempted to shoot down the missile over Lake Ladoga but failed.",
+                "status": "supported",
+                "source_ids": [
+                  "news conference"
+                ]
+              },
+              {
+                "text": "Putin said an order to shoot the missile down was 'indeed issued, but our military simply did not have time to act. The distances there are so short that the missile reached Finnish territory instantly.'",
+                "status": "supported",
+                "source_ids": [
+                  "Putin"
+                ]
+              },
+              {
+                "text": "On Tuesday, Finnish Defense Minister Antti Hakkanen announced that Finland is buying an anti-drone radar system for about 80 million euros ($85.3 million) from Dutch supplier Robin Radar.",
+                "status": "supported",
+                "source_ids": [
+                  "Antti Hakkanen"
+                ]
+              },
+              {
+                "text": "Hakkanen said: 'This radar procurement is part of a comprehensive set of measures designed to enhance Finland's ability to counter all modern aerial threats,' adding that it will also allow Finland to detect and counter drones more effectively.",
+                "status": "supported",
+                "source_ids": [
+                  "Antti Hakkanen"
+                ]
+              },
+              {
+                "text": "The move comes after Finnish fighter jets shot down the Russian missile.",
+                "status": "supported",
+                "source_ids": [
+                  "article"
+                ]
+              },
+              {
+                "text": "This marked the first confirmed interception of a Russian cruise missile over a European NATO member.",
+                "status": "supported",
+                "source_ids": [
+                  "article"
+                ]
+              },
+              {
+                "text": "Russian drones have sporadically crossed into NATO airspace during the war in Ukraine.",
+                "status": "supported",
+                "source_ids": [
+                  "article"
+                ]
+              },
+              {
+                "text": "Finland, which shares a 1,340-kilometer (830-mile) border with Russia, ended decades of Cold War-era neutrality by joining NATO in 2023 following Russia’s full-scale invasion of Ukraine.",
+                "status": "supported",
+                "source_ids": [
+                  "article"
+                ]
+              },
+              {
+                "text": "On Friday, Hakkanen said that a Russian military aircraft may have violated Finnish airspace over the Gulf of Finland.",
+                "status": "supported",
+                "source_ids": [
+                  "Antti Hakkanen"
+                ]
+              },
+              {
+                "text": "Putin admitted Monday that a Russian An-124 plane 'literally for three minutes crossed into Finland’s airspace over the Gulf of Finland' last week but course-corrected after a Finnish air traffic controller informed the aircraft commander.",
+                "status": "supported",
+                "source_ids": [
+                  "Putin"
+                ]
+              },
+              {
+                "text": "Polish Prime Minister Donald Tusk warned Tuesday that Moscow was trying to divide NATO allies by treating them differently.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Tusk"
+                ]
+              },
+              {
+                "text": "Tusk noted that Putin expressed regret to Finland over the airspace violation.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Tusk"
+                ]
+              },
+              {
+                "text": "Tusk noted that Putin denied that a Russian drone had crashed in Poland.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Tusk"
+                ]
+              },
+              {
+                "text": "Tusk said: 'I want to state clearly and firmly that our services … have confirmed again today, unequivocally, that the drone which fell onto our territory is a Russian drone.'",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Tusk"
+                ]
+              },
+              {
+                "text": "Analysts said it is unusual for the Kremlin to acknowledge its mistakes, but Moscow may have been worried that 'this was going to get out of control,' according to John Lough, head of foreign policy at the NEST Centre think tank.",
+                "status": "supported",
+                "source_ids": [
+                  "John Lough"
+                ]
+              },
+              {
+                "text": "Russia, at the end of the day, does not want 'to get into a shooting war with NATO,' even as hybrid attacks across allied nations ramp up, Lough said.",
+                "status": "supported",
+                "source_ids": [
+                  "John Lough"
+                ]
+              },
+              {
+                "text": "The Kremlin might also see Stubb as someone who would 'eventually be the person who speaks on behalf of the European Union' in future talks with Moscow, Lough added.",
+                "status": "supported",
+                "source_ids": [
+                  "John Lough"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "world-palestinian-death-toll-in-gaza-reaches-75-000-10",
+          "section": "world",
+          "headline": "Palestinian death toll in Gaza reaches 75,000; 10-year-old girl among recent victims",
+          "beat_label": "Israel-Hamas War",
+          "byline": "International & World desk",
+          "body": [
+            "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. The ministry confirmed that a 43-year-old nurse at Rantisi Hospital, Anwar Abu Riala, became the 75,000th fatality after being shot Monday in northern Gaza City. Separately, a 10-year-old Palestinian girl, Rawan al-Marnakh, was killed by Israeli gunfire in northern Gaza, according to reports.",
+            "The war began with the Hamas-led attack on southern Israel on Oct. 7, 2023, which killed around 1,200 people and in which 251 others were taken hostage — the deadliest attack inside Israel in the country's history. A ceasefire took effect in October 2025, but 1,850 Palestinians have been killed in Gaza since then, according to the health ministry. UNICEF reports that at least 387 Palestinian children have been killed since the ceasefire began. Five Israeli soldiers have also been killed in the same period.",
+            "The Health Ministry, part of the Hamas-led government, is staffed by medical professionals and maintains detailed records viewed as generally reliable by United Nations agencies and independent experts. It does not distinguish between civilians and militants, but says women and children make up around half of those killed. Israel says it is targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks.",
+            "The Israeli military said troops operating in the northern Gaza Strip identified a suspect who crossed the so-called yellow line — the boundary to which Israeli forces withdrew under the ceasefire deal with Hamas — and was engaging in suspicious activity. Troops fired toward the suspect, and the incident is under review, the military said.",
+            "Eisenkot's government took office on Dec. 10 and has said it will cooperate with the 20-point U.S. ceasefire plan for Gaza, which had stalled under the previous government of Benjamin Netanyahu, who insisted Hamas be disarmed before any reconstruction. Eisenkot has said Hamas must be disarmed and Gaza demilitarized within 18 months, and that Israeli forces will remain in Gaza until then \"with very significant force.\" Since Eisenkot took office, 84 Palestinians have been killed, and four have died of hypothermia, according to Gaza health authorities.",
+            "About 2 million Palestinians are now living in the roughly 40% of the territory not controlled by Israeli forces, most sheltering in tents or the remains of bombed-out buildings. Some, including infants, have died from cold-related complications, the Health Ministry has said. Israel controls access to Gaza, where residents and aid workers report shortages of food, fuel, medicines and shelter materials, and a thriving smuggling network has driven prices higher. Israel's new foreign minister, Yair Lapid, has said that Gaza's humanitarian crisis \"contributes nothing to Israel's security\" and that children should not have to die in war. Egypt, which shares a border with Gaza, welcomed Lapid's comments but said it expects concrete steps to back up his words."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.3,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 1,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "Al Jazeera",
+            "NPR"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The Palestinian death toll from the Israel-Hamas war has reached 75,000.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Health Ministry"
+                ]
+              },
+              {
+                "text": "Gaza's Health Ministry said the death toll reached 75,000 on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Health Ministry"
+                ]
+              },
+              {
+                "text": "Israeli military operations continue under the new government of Prime Minister Gadi Eisenkot.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "A fragile ceasefire is in place.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "A 43-year-old nurse at Rantisi Hospital, Anwar Abu Riala, became the 75,000th fatality.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Health Ministry"
+                ]
+              },
+              {
+                "text": "Anwar Abu Riala was shot Monday in northern Gaza City.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza's Health Ministry"
+                ]
+              },
+              {
+                "text": "A 10-year-old Palestinian girl, Rawan al-Marnakh, was killed by Israeli gunfire in northern Gaza.",
+                "status": "supported",
+                "source_ids": [
+                  "reports"
+                ]
+              },
+              {
+                "text": "The war began with the Hamas-led attack on southern Israel on Oct. 7, 2023.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Hamas-led attack on Oct. 7, 2023 killed around 1,200 people.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "251 others were taken hostage in the Oct. 7, 2023 attack.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Oct. 7, 2023 attack was the deadliest attack inside Israel in the country's history.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "A ceasefire took effect in October 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "1,850 Palestinians have been killed in Gaza since the ceasefire took effect.",
+                "status": "supported",
+                "source_ids": [
+                  "the health ministry"
+                ]
+              },
+              {
+                "text": "At least 387 Palestinian children have been killed since the ceasefire began.",
+                "status": "supported",
+                "source_ids": [
+                  "UNICEF"
+                ]
+              },
+              {
+                "text": "Five Israeli soldiers have been killed since the ceasefire began.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Health Ministry is part of the Hamas-led government.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Health Ministry is staffed by medical professionals.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Health Ministry maintains detailed records.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Health Ministry's records are viewed as generally reliable by United Nations agencies and independent experts.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Health Ministry does not distinguish between civilians and militants.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The Health Ministry says women and children make up around half of those killed.",
+                "status": "supported",
+                "source_ids": [
+                  "the Health Ministry"
+                ]
+              },
+              {
+                "text": "Israel says it is targeting Hamas and other militants who pose a threat.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel"
+                ]
+              },
+              {
+                "text": "Israel says it is responding to ceasefire violations that include occasional attacks.",
+                "status": "supported",
+                "source_ids": [
+                  "Israel"
+                ]
+              },
+              {
+                "text": "The Israeli military said troops operating in the northern Gaza Strip identified a suspect who crossed the so-called yellow line.",
+                "status": "supported",
+                "source_ids": [
+                  "the Israeli military"
+                ]
+              },
+              {
+                "text": "The yellow line is the boundary to which Israeli forces withdrew under the ceasefire deal with Hamas.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The suspect was engaging in suspicious activity.",
+                "status": "supported",
+                "source_ids": [
+                  "the Israeli military"
+                ]
+              },
+              {
+                "text": "Troops fired toward the suspect.",
+                "status": "supported",
+                "source_ids": [
+                  "the Israeli military"
+                ]
+              },
+              {
+                "text": "The incident is under review.",
+                "status": "supported",
+                "source_ids": [
+                  "the military"
+                ]
+              },
+              {
+                "text": "Eisenkot's government took office on Dec. 10.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Eisenkot's government has said it will cooperate with the 20-point U.S. ceasefire plan for Gaza.",
+                "status": "supported",
+                "source_ids": [
+                  "Eisenkot's government"
+                ]
+              },
+              {
+                "text": "The 20-point U.S. ceasefire plan for Gaza had stalled under the previous government of Benjamin Netanyahu.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Benjamin Netanyahu insisted Hamas be disarmed before any reconstruction.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Eisenkot has said Hamas must be disarmed and Gaza demilitarized within 18 months.",
+                "status": "supported",
+                "source_ids": [
+                  "Eisenkot"
+                ]
+              },
+              {
+                "text": "Eisenkot has said Israeli forces will remain in Gaza until then 'with very significant force.'",
+                "status": "supported",
+                "source_ids": [
+                  "Eisenkot"
+                ]
+              },
+              {
+                "text": "Since Eisenkot took office, 84 Palestinians have been killed.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza health authorities"
+                ]
+              },
+              {
+                "text": "Since Eisenkot took office, four have died of hypothermia.",
+                "status": "supported",
+                "source_ids": [
+                  "Gaza health authorities"
+                ]
+              },
+              {
+                "text": "About 2 million Palestinians are now living in the roughly 40% of the territory not controlled by Israeli forces.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Most Palestinians are sheltering in tents or the remains of bombed-out buildings.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Some, including infants, have died from cold-related complications.",
+                "status": "supported",
+                "source_ids": [
+                  "the Health Ministry"
+                ]
+              },
+              {
+                "text": "Israel controls access to Gaza.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Residents and aid workers report shortages of food, fuel, medicines and shelter materials.",
+                "status": "supported",
+                "source_ids": [
+                  "residents and aid workers"
+                ]
+              },
+              {
+                "text": "A thriving smuggling network has driven prices higher.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Israel's new foreign minister, Yair Lapid, has said that Gaza's humanitarian crisis 'contributes nothing to Israel's security.'",
+                "status": "supported",
+                "source_ids": [
+                  "Yair Lapid"
+                ]
+              },
+              {
+                "text": "Yair Lapid has said that children should not have to die in war.",
+                "status": "supported",
+                "source_ids": [
+                  "Yair Lapid"
+                ]
+              },
+              {
+                "text": "Egypt welcomed Lapid's comments.",
+                "status": "supported",
+                "source_ids": [
+                  "Egypt"
+                ]
+              },
+              {
+                "text": "Egypt said it expects concrete steps to back up his words.",
+                "status": "supported",
+                "source_ids": [
+                  "Egypt"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.85,
+          "image": {
+            "url": "static/img/2026-12-29/world-palestinian-death-toll-in-gaza-reaches-75-000-10.jpg",
+            "alt": "Photograph of Rantisi Hospital in Gaza City",
+            "credit": "Photo: Yousef Alnono / Wikimedia Commons (CC BY 4.0)",
+            "license": "CC BY 4.0",
+            "width": 1000,
+            "height": 750
+          }
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,391.02",
+            "chg": "+2.70%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,8.4 15.2,11.1 22.0,6.0 28.8,1.5 35.7,2.5 42.5,4.9"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "24,967.90",
+            "chg": "+2.24%",
+            "dir": "up",
+            "spark": "1.5,9.0 8.3,5.7 15.2,12.5 22.0,5.4 28.8,1.5 35.7,3.9 42.5,7.0"
+          },
+          {
+            "sym": "Dow",
+            "val": "50,421.38",
+            "chg": "+2.96%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,9.9 15.2,10.1 22.0,6.4 28.8,1.5 35.7,2.2 42.5,2.8"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,684.37",
+            "chg": "+0.62%",
+            "dir": "up",
+            "spark": "1.5,7.9 8.3,4.1 15.2,12.5 22.0,7.2 28.8,1.5 35.7,5.6 42.5,9.1"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "5.06%",
+            "chg": "+8 bp",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,8.5 15.2,8.4 22.0,6.2 28.8,6.2 35.7,5.1 42.5,1.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$79.32",
+            "chg": "−3.20%",
+            "dir": "down",
+            "spark": "1.5,6.8 9.7,1.5 17.9,8.2 26.1,9.0 34.3,11.3 42.5,12.5"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,562.30",
+            "chg": "−2.02%",
+            "dir": "down",
+            "spark": "1.5,2.9 9.7,6.6 17.9,5.2 26.1,1.5 34.3,7.2 42.5,12.5"
+          },
+          {
+            "sym": "BTC",
+            "val": "$48,029",
+            "chg": "+2.19%",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,4.1 15.2,1.5 22.0,3.7 28.8,3.9 35.7,4.9 42.5,8.5"
+          },
+          {
+            "sym": "VIX",
+            "val": "15.7",
+            "chg": "−7.41%",
+            "dir": "down",
+            "spark": "1.5,3.0 9.7,1.5 17.9,8.8 26.1,12.5 34.3,9.8 42.5,8.5"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "XOM",
+            "chg": "+8.69%",
+            "dir": "up"
+          },
+          {
+            "sym": "DIS",
+            "chg": "+6.98%",
+            "dir": "up"
+          },
+          {
+            "sym": "BA",
+            "chg": "+5.86%",
+            "dir": "up"
+          },
+          {
+            "sym": "AMD",
+            "chg": "−5.54%",
+            "dir": "down"
+          },
+          {
+            "sym": "V",
+            "chg": "+5.38%",
+            "dir": "up"
+          },
+          {
+            "sym": "AMZN",
+            "chg": "+5.30%",
+            "dir": "up"
+          }
+        ],
+        "as_of": "1:08 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-england-crushed-by-south-africa-in-second-test-s",
+          "section": "sports",
+          "headline": "England crushed by South Africa in second Test; series tied",
+          "beat_label": "Cricket",
+          "byline": "Sports desk",
+          "body": [
+            "England suffered a 191-run defeat to South Africa in the second Test at Centurion Park, leveling the three-match series at 1-1. Chasing a target of 409, England were bowled out for 217 inside two sessions on day four, with South Africa's pace duo Kagiso Rabada and Anrich Nortje each taking 4-59. The loss sets up a series decider in Cape Town starting 3 January.",
+            "England's top order collapsed, falling to 15-3 and 64-5. Opener Emilio Gay edged Rabada behind, Jamie Smith—batting at number three—was bowled by Rabada through a huge gap, and Ben Duckett poked at Dane Paterson. Harry Brook counter-attacked with 22 off 18 balls, including two sixes, before edging Rabada. Dan Lawrence played a loose drive at Nortje's first ball, and captain Joe Root made 24 before cutting to point. Jordan Cox added 39 before being dismissed by Nortje. Gus Atkinson and Jofra Archer shared a 79-run stand to push England past 200, but the innings ended in 38.2 overs at a run rate of 5.66.",
+            "South Africa had set the target after their second innings of 405-9, built on David Bedingham's 182 and half-centuries from Temba Bavuma (56) and Marco Jansen (70*). The Proteas had earlier been bowled out for 247 in their first innings, but England managed only a 20-run lead after making 267. Bedingham's innings and the pace attack's dominance proved decisive.",
+            "Head coach Stephen Fleming expressed frustration with England's batting application, calling the nature of the defeat 'annoying' and 'a bit predictable.' He said the team needs to improve its ability to leave balls and soak up pressure, adding that Jordan Cox's dismissal would be a key discussion point. Captain Joe Root defended vice-captain Harry Brook, saying he has 'no worries or doubts' about his aggressive approach, comparing him to Kevin Pietersen. Fleming acknowledged he is 'learning a lot' from Brook's unique style but noted the need to incorporate more defence.",
+            "England face selection questions ahead of the decider, particularly at number three, where Jamie Smith was exposed, and whether to play a specialist spinner on a Newlands pitch expected to turn. South Africa are expected to recall Simon Harmer. England have added Somerset batter James Rew to the squad as batting cover after Asa Tribe was ruled out following eye surgery. The series decider begins on 3 January at Newlands, where England will defend a 27-year unbeaten Test series record in South Africa."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Yahoo Sports"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/cricket/articles/england-not-win-anything-michael-175703567.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "England suffered a 191-run defeat to South Africa in the second Test at Centurion Park.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The three-match series is level at 1-1.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England were chasing a target of 409.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England were bowled out for 217 inside two sessions on day four.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Kagiso Rabada took 4-59 in England's second innings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Anrich Nortje took 4-59 in England's second innings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The series decider is in Cape Town starting 3 January.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England's top order fell to 15-3.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England's top order fell to 64-5.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Opener Emilio Gay edged Rabada behind.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Jamie Smith—batting at number three—was bowled by Rabada through a huge gap.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Ben Duckett poked at Dane Paterson.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Harry Brook counter-attacked with 22 off 18 balls, including two sixes, before edging Rabada.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Dan Lawrence played a loose drive at Nortje's first ball.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Captain Joe Root made 24 before cutting to point.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Jordan Cox added 39 before being dismissed by Nortje.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Gus Atkinson and Jofra Archer shared a 79-run stand to push England past 200.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The innings ended in 38.2 overs at a run rate of 5.66.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "South Africa set the target after their second innings of 405-9.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "David Bedingham scored 182 in South Africa's second innings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Temba Bavuma scored 56 in South Africa's second innings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Marco Jansen scored 70* in South Africa's second innings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "South Africa were bowled out for 247 in their first innings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England managed only a 20-run lead after making 267 in their first innings.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Head coach Stephen Fleming expressed frustration with England's batting application.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Stephen Fleming called the nature of the defeat 'annoying' and 'a bit predictable.'",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Stephen Fleming said the team needs to improve its ability to leave balls and soak up pressure.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Stephen Fleming said that Jordan Cox's dismissal would be a key discussion point.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Captain Joe Root defended vice-captain Harry Brook.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joe Root said he has 'no worries or doubts' about Harry Brook's aggressive approach.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Joe Root compared Harry Brook to Kevin Pietersen.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Stephen Fleming acknowledged he is 'learning a lot' from Brook's unique style.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Stephen Fleming noted the need to incorporate more defence.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England face selection questions ahead of the decider, particularly at number three, where Jamie Smith was exposed.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England face selection questions about whether to play a specialist spinner on a Newlands pitch expected to turn.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "South Africa are expected to recall Simon Harmer.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England have added Somerset batter James Rew to the squad as batting cover.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "Asa Tribe was ruled out following eye surgery.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "The series decider begins on 3 January at Newlands.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              },
+              {
+                "text": "England will defend a 27-year unbeaten Test series record in South Africa at Newlands.",
+                "status": "supported",
+                "source_ids": [
+                  "text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "sports-afl-star-jarman-impey-dies-in-boat-accident-at-3",
+          "section": "sports",
+          "headline": "AFL star Jarman Impey dies in boat accident at 31",
+          "beat_label": "AFL",
+          "byline": "Sports desk",
+          "body": [
+            "Australian rules football star Jarman Impey has died at the age of 31 after a boating accident on the Murray River in northern Victoria. The Hawthorn Hawks defender was on a boat with three other men when it capsized on Monday. The three other men were rescued and taken to hospital after receiving treatment from paramedics, but Impey did not resurface. Hawthorn said on Tuesday that Impey was missing, with divers finding his body later that day.",
+            "Impey, an Indigenous Australian, kicked 73 goals in 244 Australian Football League (AFL) games for Port Adelaide and Hawthorn. He was named in the All-Australian team for the first time this year, an honor given to the best performing players each season. He also held a role on the Indigenous Players' Advisory Council and was a leading figure at the First Nations Player Summit in Adelaide in December, where the AFL confirmed it would host an Indigenous All Stars game again in 2028 following its successful return in 2025.",
+            "\"It is with extreme sadness that Hawthorn Football Club confirms the tragic passing of Jarman Impey,\" a club statement said. \"He was a devoted husband to his wife, Annabelle, and a loving father to their son, Zion. He was a proud Yorta Yorta man and respected First Nations leader.\" Hawthorn president Andy Gowers said the club are \"devastated and heartbroken\" by Impey's death, adding: \"Jarman was a significant figure in our football club. His leadership extended beyond just football. He had a lasting impact on everyone that walked through the doors of our football club.\"",
+            "Australian Prime Minister Anthony Albanese posted a tribute on social media, writing on X: \"The young life of a champion on and off the footy field cut short with so much ahead of him is a terrible tragedy. My heart goes out to Jarman Impey's family and friends and the passionate Hawthorn family.\" AFL CEO Andrew Dillon said Impey had developed into a respected leader in the game since his debut in 2014. \"Jarman was beloved as a fine player and leader in our game, not only at Hawthorn and Port Adelaide, but also as a mentor to many young Indigenous players,\" said Dillon. \"The AFL industry is shattered to lose a young man in the prime of his life.\""
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Jarman Impey died at the age of 31.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey died after a boating accident on the Murray River in northern Victoria.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey was a Hawthorn Hawks defender.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey was on a boat with three other men when it capsized on Monday.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The three other men were rescued and taken to hospital after receiving treatment from paramedics.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey did not resurface after the boat capsized.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Hawthorn said on Tuesday that Jarman Impey was missing.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Divers found Jarman Impey's body later that Tuesday.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey was an Indigenous Australian.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey kicked 73 goals in 244 Australian Football League (AFL) games for Port Adelaide and Hawthorn.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey was named in the All-Australian team for the first time this year.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The All-Australian team is an honor given to the best performing players each season.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey held a role on the Indigenous Players' Advisory Council.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Jarman Impey was a leading figure at the First Nations Player Summit in Adelaide in December.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "At the First Nations Player Summit, the AFL confirmed it would host an Indigenous All Stars game again in 2028 following its successful return in 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Hawthorn Football Club confirmed the tragic passing of Jarman Impey in a club statement.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The club statement said Jarman Impey was a devoted husband to his wife, Annabelle.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The club statement said Jarman Impey was a loving father to their son, Zion.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The club statement said Jarman Impey was a proud Yorta Yorta man.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "The club statement said Jarman Impey was a respected First Nations leader.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Hawthorn president Andy Gowers said the club are \"devastated and heartbroken\" by Jarman Impey's death.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Andy Gowers added that Jarman Impey was a significant figure in the football club, his leadership extended beyond just football, and he had a lasting impact on everyone that walked through the doors of the football club.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Australian Prime Minister Anthony Albanese posted a tribute on social media on X.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Anthony Albanese wrote that the young life of a champion on and off the footy field cut short with so much ahead of him is a terrible tragedy, and his heart goes out to Jarman Impey's family and friends and the passionate Hawthorn family.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "AFL CEO Andrew Dillon said Jarman Impey had developed into a respected leader in the game since his debut in 2014.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Andrew Dillon said that Jarman Impey was beloved as a fine player and leader in the game, not only at Hawthorn and Port Adelaide, but also as a mentor to many young Indigenous players.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              },
+              {
+                "text": "Andrew Dillon said that the AFL industry is shattered to lose a young man in the prime of his life.",
+                "status": "supported",
+                "source_ids": [
+                  "provided text"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "sports-giants-mccarthy-fractures-thumb-could-need-surge",
+          "section": "sports",
+          "headline": "Giants' McCarthy fractures thumb, could need surgery; Winston to start vs. Cowboys",
+          "beat_label": "NFL",
+          "byline": "Sports desk",
+          "body": [
+            "New York Giants quarterback J.J. McCarthy suffered a fractured right thumb during Monday night's loss to the Detroit Lions and could require surgery, according to multiple reports. The injury occurred when McCarthy's hand struck the helmet of Lions edge rusher D.J. Wonnum on the follow-through of a deep pass. McCarthy was in visible pain, shaking out his hand between plays, and threw one more pass — a fluttering incompletion on a short throw to Tyrone Tracy Jr. — before removing himself from the game. Jameis Winston played the final three snaps.",
+            "McCarthy's thumb was bloodied and swollen after the game, and he underwent an X-ray at the stadium. ESPN reported the injury is a fracture that may require surgery. McCarthy will miss Sunday's game against the Dallas Cowboys and likely beyond, pending further medical evaluations. Winston is in line to start in his place.",
+            "McCarthy, who completed 16 of 29 passes for 182 yards and a touchdown in Monday's loss, said he has dealt with similar hand injuries before. 'I've dealt with this last year. There were a lot of instances with my hand. At the end of the day, it's football. It's a tough game. We have to find a way to strap it up as soon as possible and get back out there and get better. There are really no worries at all. It's just what's next and how we attack it,' McCarthy said, per ESPN. He added that more testing would take place Tuesday.",
+            "The timing is problematic for the Giants (8-6-1), who are only one game ahead of the Washington Commanders (7-7-1) in the NFC East. Washington holds the head-to-head tiebreaker. Additionally, the Giants are on a short week after playing Monday night, with a game against the Cowboys on Sunday.",
+            "Winston, who initially took over after Jaxson Dart was injured in Week 2, started four games earlier this season, going 2-1-1. Overall this season, Winston has 1,054 passing yards, a 57.3% completion percentage, eight touchdown passes, and six interceptions. His 3.5% interception rate is the fourth-highest among 38 quarterbacks with at least 150 pass attempts this year.",
+            "McCarthy, 23, was the No. 10 overall pick in the 2024 draft by the Minnesota Vikings and led Michigan to a national championship in 2023. The Giants acquired him from the Vikings in exchange for a 2027 fifth-round pick. In 11 games this season with nine starts, McCarthy has completed 58.2% of his passes for 2,075 yards, nine touchdowns, and six interceptions, adding 154 rushing yards on 38 carries."
+          ],
+          "contested": false,
+          "covered_by": [
+            "CBS Sports",
+            "NFLTradeRumors.co"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "CBS Sports",
+              "url": "https://www.cbssports.com/nfl/news/giants-j-j-mccarthy-injury-week-17-cowboys/"
+            },
+            {
+              "outlet": "NFLTradeRumors.co",
+              "url": "https://nfltraderumors.co/j-j-mccarthy-underwent-x-ray-on-right-thumb-after-week-16/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "J.J. McCarthy is a quarterback for the New York Giants.",
+                "status": "supported",
+                "source_ids": [
+                  "multiple reports"
+                ]
+              },
+              {
+                "text": "J.J. McCarthy suffered a fractured right thumb.",
+                "status": "supported",
+                "source_ids": [
+                  "multiple reports"
+                ]
+              },
+              {
+                "text": "The injury occurred during Monday night's loss to the Detroit Lions.",
+                "status": "supported",
+                "source_ids": [
+                  "multiple reports"
+                ]
+              },
+              {
+                "text": "McCarthy could require surgery.",
+                "status": "supported",
+                "source_ids": [
+                  "multiple reports"
+                ]
+              },
+              {
+                "text": "The injury occurred when McCarthy's hand struck the helmet of Lions edge rusher D.J. Wonnum.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "D.J. Wonnum is a Lions edge rusher.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The hand strike happened on the follow-through of a deep pass.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy was in visible pain.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy was shaking out his hand between plays.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy threw one more pass.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "That pass was a fluttering incompletion on a short throw to Tyrone Tracy Jr.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy removed himself from the game after that pass.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Jameis Winston played the final three snaps.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy's thumb was bloodied after the game.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy's thumb was swollen after the game.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy underwent an X-ray at the stadium.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "ESPN reported the injury is a fracture.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "ESPN reported the injury may require surgery.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "McCarthy will miss Sunday's game against the Dallas Cowboys.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy will likely miss beyond Sunday's game.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "This is pending further medical evaluations.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston is in line to start in McCarthy's place.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy completed 16 of 29 passes in Monday's loss.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy had 182 passing yards in Monday's loss.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy had a touchdown in Monday's loss.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy said he has dealt with similar hand injuries before.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy said 'I've dealt with this last year.'",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "McCarthy said 'There were a lot of instances with my hand.'",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "McCarthy said 'At the end of the day, it's football.'",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "McCarthy said 'It's a tough game.'",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "McCarthy said 'We have to find a way to strap it up as soon as possible and get back out there and get better.'",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "McCarthy said 'There are really no worries at all.'",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "McCarthy said 'It's just what's next and how we attack it.'",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "McCarthy added that more testing would take place Tuesday.",
+                "status": "supported",
+                "source_ids": [
+                  "ESPN"
+                ]
+              },
+              {
+                "text": "The Giants have a record of 8-6-1.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Washington Commanders have a record of 7-7-1.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Giants are one game ahead of the Commanders in the NFC East.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Washington holds the head-to-head tiebreaker.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Giants are on a short week.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Giants played Monday night.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Giants have a game against the Cowboys on Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston initially took over after Jaxson Dart was injured in Week 2.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston started four games earlier this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston went 2-1-1 in those starts.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston has 1,054 passing yards this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston has a 57.3% completion percentage this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston has eight touchdown passes this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston has six interceptions this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Winston's interception rate is 3.5%.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "This interception rate is the fourth-highest among 38 quarterbacks with at least 150 pass attempts this year.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy is 23 years old.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy was the No. 10 overall pick in the 2024 draft.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy was drafted by the Minnesota Vikings.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy led Michigan to a national championship in 2023.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Giants acquired McCarthy from the Vikings.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Giants gave a 2027 fifth-round pick in exchange.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy has played 11 games this season with nine starts.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy has completed 58.2% of his passes this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy has 2,075 passing yards this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy has nine touchdown passes this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy has six interceptions this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "McCarthy has 154 rushing yards on 38 carries this season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        },
+        {
+          "id": "sports-19-year-old-mlb-pitching-prospect-pedro-montero-",
+          "section": "sports",
+          "headline": "Miami Marlins pitching prospect Pedro Montero, 19, dies in motorcycle crash in Dominican Republic",
+          "beat_label": "MLB",
+          "byline": "Sports desk",
+          "body": [
+            "Miami Marlins pitching prospect Pedro Montero died Sunday in a motorcycle accident in the Dominican Republic, according to Héctor Gómez, communications director for the country's ministry of sports. The 19-year-old was involved in a traffic accident in San Juan de la Maguana in the early hours of Dec. 27, Gómez reported on social media. Montero was riding a motorcycle with a friend who is currently hospitalized.",
+            "The Marlins confirmed the death in a social media post: \"The Miami Marlins are deeply saddened by the passing of Pedro Montero. Our thoughts and prayers are with the Montero family and friends during this very difficult time. We stand in support as we share in this heartbreaking loss.\"",
+            "Born July 11, 2007, in Las Matas de Farfan, Dominican Republic, Montero was signed by the Marlins to a $35,000 minor-league contract in January 2025 and \"quickly established himself as a real prospect,\" according to FanGraphs. The site ranked the right-handed pitcher No. 45 among the Marlins' top 53 prospects in June, describing him as \"a smaller guy without overt room for mass and strength — but the present stuff is good enough to list him here as a fastball/slider starter prospect.\"",
+            "Montero sat out the 2026 season recovering from Tommy John surgery (ulnar collateral ligament reconstruction)."
+          ],
+          "contested": false,
+          "covered_by": [
+            "Yahoo Sports",
+            "The Sun",
+            "LA Times"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/mlb/articles/19-old-mlb-pitching-prospect-200733802.html"
+            },
+            {
+              "outlet": "The Sun",
+              "url": "https://www.the-sun.com/sport/17503733/pedro-montero-dead-marlins/"
+            },
+            {
+              "outlet": "LA Times",
+              "url": "https://www.latimes.com/sports/story/2026-12-28/19-year-old-mlb-pitching-prospect-pedro-montero-dies"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Miami Marlins pitching prospect Pedro Montero died Sunday in a motorcycle accident in the Dominican Republic.",
+                "status": "supported",
+                "source_ids": [
+                  "Héctor Gómez"
+                ]
+              },
+              {
+                "text": "Héctor Gómez is communications director for the Dominican Republic's ministry of sports.",
+                "status": "supported",
+                "source_ids": [
+                  "Héctor Gómez"
+                ]
+              },
+              {
+                "text": "Pedro Montero was 19 years old.",
+                "status": "supported",
+                "source_ids": [
+                  "Héctor Gómez"
+                ]
+              },
+              {
+                "text": "Montero was involved in a traffic accident in San Juan de la Maguana in the early hours of Dec. 27.",
+                "status": "supported",
+                "source_ids": [
+                  "Héctor Gómez"
+                ]
+              },
+              {
+                "text": "Gómez reported the accident on social media.",
+                "status": "supported",
+                "source_ids": [
+                  "Héctor Gómez"
+                ]
+              },
+              {
+                "text": "Montero was riding a motorcycle with a friend who is currently hospitalized.",
+                "status": "supported",
+                "source_ids": [
+                  "Héctor Gómez"
+                ]
+              },
+              {
+                "text": "The Marlins confirmed the death in a social media post.",
+                "status": "supported",
+                "source_ids": [
+                  "Miami Marlins"
+                ]
+              },
+              {
+                "text": "The Marlins' social media post stated: 'The Miami Marlins are deeply saddened by the passing of Pedro Montero. Our thoughts and prayers are with the Montero family and friends during this very difficult time. We stand in support as we share in this heartbreaking loss.'",
+                "status": "supported",
+                "source_ids": [
+                  "Miami Marlins"
+                ]
+              },
+              {
+                "text": "Pedro Montero was born July 11, 2007, in Las Matas de Farfan, Dominican Republic.",
+                "status": "supported",
+                "source_ids": [
+                  "FanGraphs"
+                ]
+              },
+              {
+                "text": "Montero was signed by the Marlins to a $35,000 minor-league contract in January 2025.",
+                "status": "supported",
+                "source_ids": [
+                  "FanGraphs"
+                ]
+              },
+              {
+                "text": "FanGraphs reported that Montero 'quickly established himself as a real prospect.'",
+                "status": "supported",
+                "source_ids": [
+                  "FanGraphs"
+                ]
+              },
+              {
+                "text": "FanGraphs ranked Montero No. 45 among the Marlins' top 53 prospects in June.",
+                "status": "supported",
+                "source_ids": [
+                  "FanGraphs"
+                ]
+              },
+              {
+                "text": "FanGraphs described Montero as 'a smaller guy without overt room for mass and strength — but the present stuff is good enough to list him here as a fastball/slider starter prospect.'",
+                "status": "supported",
+                "source_ids": [
+                  "FanGraphs"
+                ]
+              },
+              {
+                "text": "Montero sat out the 2026 season recovering from Tommy John surgery (ulnar collateral ligament reconstruction).",
+                "status": "supported",
+                "source_ids": [
+                  "FanGraphs"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": [
+        {
+          "id": "health-science-new-blood-test-for-alzheimer-s-gains-traction-as",
+          "section": "health-science",
+          "headline": "Nonprofit offers free Alzheimer's blood testing to expand research",
+          "beat_label": "Alzheimer's Research",
+          "byline": "Health & Science desk",
+          "body": [
+            "A new research initiative is offering free Alzheimer's-related blood testing and cognitive assessments to help researchers better understand the disease and make it easier for people to participate in clinical research. The program, operated by the nonprofit EverythingALZ, invites adults 18 and older to participate, including people concerned about their memory, those experiencing symptoms or going through a diagnosis, and individuals with a family history of Alzheimer's.",
+            "The initiative combines cognitive assessments with a blood-based biomarker test. CEO and founder Indu Navar says the goal is to remove financial barriers while connecting more people with research and potential treatment opportunities. Navar notes there are more than 700 clinical trial opportunities, but navigating the process can be difficult, and roughly 95% of people who apply for clinical trials are ultimately turned away because they don't meet eligibility requirements.",
+            "Participation is conducted remotely, with blood draws arranged through at-home phlebotomy. Participants also complete cognitive assessments and are monitored every three months. Navar says the program is available to people in rural communities, where access to neurologists and specialized care can be limited. She adds that participation is free and funded largely through philanthropic support.",
+            "Privacy is another consideration: Navar says information collected through the research initiative, including test results, does not become part of participants' medical records. The initiative is an ongoing research effort. By the end of 2027, EverythingALZ hopes to have between 1,000 and 2,000 participants enrolled in its monitoring program.",
+            "Navar says the broader mission is to make Alzheimer's research more accessible while helping people better understand their options. People interested in participating can learn more and sign up at everythingalz.org."
+          ],
+          "contested": false,
+          "covered_by": [
+            "NPR",
+            "KOAA News 5"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "KOAA News 5",
+              "url": "https://www.koaa.com/news/local-news/nonprofit-offers-free-alzheimers-blood-testing-to-expand-research"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "A new research initiative is offering free Alzheimer's-related blood testing and cognitive assessments.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The program is operated by the nonprofit EverythingALZ.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The program invites adults 18 and older to participate.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The program invites people concerned about their memory, those experiencing symptoms or going through a diagnosis, and individuals with a family history of Alzheimer's.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The initiative combines cognitive assessments with a blood-based biomarker test.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "CEO and founder Indu Navar says the goal is to remove financial barriers while connecting more people with research and potential treatment opportunities.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar notes there are more than 700 clinical trial opportunities.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar notes that navigating the process can be difficult.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar notes that roughly 95% of people who apply for clinical trials are ultimately turned away because they don't meet eligibility requirements.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Participation is conducted remotely.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Blood draws are arranged through at-home phlebotomy.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Participants complete cognitive assessments.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Participants are monitored every three months.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar says the program is available to people in rural communities.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar says access to neurologists and specialized care can be limited in rural communities.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar says participation is free.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar says the program is funded largely through philanthropic support.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar says information collected through the research initiative, including test results, does not become part of participants' medical records.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "The initiative is an ongoing research effort.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "By the end of 2027, EverythingALZ hopes to have between 1,000 and 2,000 participants enrolled in its monitoring program.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "Navar says the broader mission is to make Alzheimer's research more accessible while helping people better understand their options.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              },
+              {
+                "text": "People interested in participating can learn more and sign up at everythingalz.org.",
+                "status": "supported",
+                "source_ids": [
+                  "Text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7,
+          "significance": 0.7
+        }
+      ]
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": [
+        {
+          "id": "tech-ai-leaders-of-top-ai-companies-summoned-to-testify-",
+          "section": "tech-ai",
+          "headline": "CEOs of top AI companies to testify before Congress in February amid security fears",
+          "beat_label": "Congress",
+          "byline": "Tech / AI desk",
+          "body": [
+            "The chief executives of five leading artificial intelligence companies will testify before a Democratic-led House panel on Feb. 9, the incoming chairman of the House Energy and Commerce Committee announced. The witnesses scheduled to appear include Dario Amodei of Anthropic, Sundar Pichai of Google, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX.",
+            "Rep. Frank Pallone, D-N.J., who is set to lead the committee once Democrats assume control of Congress next week, said in a statement: “The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails. Congress has a responsibility to establish governing rules for AI, and I’m hopeful these companies will be a productive part of that process.”",
+            "The hearing comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI development collide with competitive pressure on U.S. companies to outpace each other and Chinese rivals. In September, leaders from OpenAI, Anthropic, Google, Meta and other tech companies signed an accord with President Donald Trump that opened the door to future regulation but largely focused on voluntary measures, including internal and external safety audits. Trump has encouraged self-policing within the industry, but calls for increased guardrails from lawmakers and the public are growing louder.",
+            "Some AI leaders, including Amodei and Altman, have called for greater congressional oversight. Altman last week asked for more comprehensive federal oversight, warning in a social media post that “models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.” Altman and OpenAI President Greg Brockman were in Washington this month to pitch lawmakers on creating a federal agency that would work with a similar new international body while keeping the U.S. at the forefront of AI technology.",
+            "The risks posed by AI were a growing issue in the U.S. heading into the November midterm elections, which produced sweeping Democratic victories. AI-fueled cyberattacks have hit a wide range of government agencies in recent months, including unemployment insurance systems in at least 17 states. Experts also are concerned that the most advanced systems could become capable of defeating encryption, a key part of cybersecurity infrastructure. Safety advocates say AI development remains too rapid; a November report from the independent monitoring group METR found that Anthropic is developing its AI systems about twice as quickly as it was a year ago.",
+            "So far, there has not been the political will in the Republican-controlled Congress or the Trump administration to enact new AI legislation. Democrats take control of the House and Senate on Sunday. Pallone said Congress has a “responsibility to establish governing rules for AI” and expressed hope the companies will be a productive part of the process."
+          ],
+          "contested": false,
+          "covered_by": [
+            "WRAL",
+            "Politico",
+            "Yahoo"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "WRAL",
+              "url": "https://www.wral.com/news/ap/b4fd3-leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/"
+            },
+            {
+              "outlet": "Politico",
+              "url": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo",
+              "url": "https://www.yahoo.com/news/politics/articles/ai-ceos-testify-congress-february-164019954.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The chief executives of five leading artificial intelligence companies will testify before a Democratic-led House panel on Feb. 9.",
+                "status": "supported",
+                "source_ids": [
+                  "the incoming chairman of the House Energy and Commerce Committee"
+                ]
+              },
+              {
+                "text": "The incoming chairman of the House Energy and Commerce Committee announced the testimony.",
+                "status": "supported",
+                "source_ids": [
+                  "the incoming chairman of the House Energy and Commerce Committee"
+                ]
+              },
+              {
+                "text": "The witnesses scheduled to appear include Dario Amodei of Anthropic.",
+                "status": "supported",
+                "source_ids": [
+                  "the incoming chairman of the House Energy and Commerce Committee"
+                ]
+              },
+              {
+                "text": "The witnesses scheduled to appear include Sundar Pichai of Google.",
+                "status": "supported",
+                "source_ids": [
+                  "the incoming chairman of the House Energy and Commerce Committee"
+                ]
+              },
+              {
+                "text": "The witnesses scheduled to appear include Mark Zuckerberg of Meta.",
+                "status": "supported",
+                "source_ids": [
+                  "the incoming chairman of the House Energy and Commerce Committee"
+                ]
+              },
+              {
+                "text": "The witnesses scheduled to appear include Sam Altman of OpenAI.",
+                "status": "supported",
+                "source_ids": [
+                  "the incoming chairman of the House Energy and Commerce Committee"
+                ]
+              },
+              {
+                "text": "The witnesses scheduled to appear include Elon Musk of SpaceX.",
+                "status": "supported",
+                "source_ids": [
+                  "the incoming chairman of the House Energy and Commerce Committee"
+                ]
+              },
+              {
+                "text": "Rep. Frank Pallone, D-N.J., is set to lead the committee once Democrats assume control of Congress next week.",
+                "status": "supported",
+                "source_ids": [
+                  "Rep. Frank Pallone"
+                ]
+              },
+              {
+                "text": "Rep. Frank Pallone said in a statement: 'The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails.'",
+                "status": "supported",
+                "source_ids": [
+                  "Rep. Frank Pallone"
+                ]
+              },
+              {
+                "text": "Rep. Frank Pallone said in a statement: 'Congress has a responsibility to establish governing rules for AI, and I’m hopeful these companies will be a productive part of that process.'",
+                "status": "supported",
+                "source_ids": [
+                  "Rep. Frank Pallone"
+                ]
+              },
+              {
+                "text": "In September, leaders from OpenAI, Anthropic, Google, Meta and other tech companies signed an accord with President Donald Trump.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "The accord opened the door to future regulation.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "The accord largely focused on voluntary measures, including internal and external safety audits.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Trump has encouraged self-policing within the industry.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Calls for increased guardrails from lawmakers and the public are growing louder.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Some AI leaders, including Amodei and Altman, have called for greater congressional oversight.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Altman last week asked for more comprehensive federal oversight.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Altman warned in a social media post that 'models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.'",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Altman and OpenAI President Greg Brockman were in Washington this month to pitch lawmakers on creating a federal agency.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "The proposed federal agency would work with a similar new international body while keeping the U.S. at the forefront of AI technology.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "The risks posed by AI were a growing issue in the U.S. heading into the November midterm elections.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "The November midterm elections produced sweeping Democratic victories.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "AI-fueled cyberattacks have hit a wide range of government agencies in recent months.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "AI-fueled cyberattacks have hit unemployment insurance systems in at least 17 states.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Experts are concerned that the most advanced systems could become capable of defeating encryption, a key part of cybersecurity infrastructure.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Safety advocates say AI development remains too rapid.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "A November report from the independent monitoring group METR found that Anthropic is developing its AI systems about twice as quickly as it was a year ago.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "So far, there has not been the political will in the Republican-controlled Congress or the Trump administration to enact new AI legislation.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Democrats take control of the House and Senate on Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "the text"
+                ]
+              },
+              {
+                "text": "Pallone said Congress has a 'responsibility to establish governing rules for AI' and expressed hope the companies will be a productive part of the process.",
+                "status": "supported",
+                "source_ids": [
+                  "Rep. Frank Pallone"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.75,
+          "image": {
+            "url": "static/img/2026-12-29/tech-ai-leaders-of-top-ai-companies-summoned-to-testify.jpg",
+            "alt": "A congressional hearing room in the United States Capitol",
+            "credit": "Photo: George Munger / Wikimedia Commons (public domain)",
+            "license": "Public domain",
+            "width": 1000,
+            "height": 587
+          }
+        }
+      ]
+    }
+  },
+  "front_page": [
+    {
+      "section": "world",
+      "story_id": "world-un-security-council-holds-emergency-meeting-afte"
+    },
+    {
+      "section": "world",
+      "story_id": "world-palestinian-death-toll-in-gaza-reaches-75-000-10"
+    },
+    {
+      "section": "tech-ai",
+      "story_id": "tech-ai-leaders-of-top-ai-companies-summoned-to-testify-"
+    },
+    {
+      "section": "health-science",
+      "story_id": "health-science-new-blood-test-for-alzheimer-s-gains-traction-as"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "U.N. Security Council holds emergency meeting on U.S. strikes on Cuba",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Cuban Americans celebrate U.S. strikes on Cuba; protests held in Washington",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Questions raised about justification and insider trading ahead of Cuba strikes",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "International law experts and foreign governments condemn U.S. strikes on Cuba",
+      "reason": "synthesis failed: APIStatusError",
+      "verdict": "hold"
+    },
+    {
+      "section": "sports",
+      "headline": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    }
+  ]
+}
