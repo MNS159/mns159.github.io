@@ -1,0 +1,3138 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "edition": "Morning edition",
+  "generated_at": "2026-12-31T18:01:23+00:00",
+  "sections": {
+    "politics": {
+      "title": "Politics",
+      "stories": [
+        {
+          "id": "politics-trump-signs-ban-on-chinese-cars-through-2042",
+          "section": "politics",
+          "headline": "Trump signs ban on Chinese cars through 2042",
+          "beat_label": "Trade",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "The Hill",
+            "BBC"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "President Trump signed the Connected Vehicle Security Act of 2026 on Wednesday.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The act bans the import, manufacture and sale of Chinese motor vehicles and related technology in the US until at least 2042.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The legislation passed Congress on Dec. 17.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The legislation had bipartisan support.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Sponsors included Republican Rep. John Moolenaar.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Sponsors included Republican Sen. Bernie Moreno.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Sponsors included Democratic Sen. Elissa Slotkin.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law extends existing prohibitions on Chinese heavy-duty trucks and buses to 2032.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law applies to vehicles from North Korea.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law applies to vehicles from Iran.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law applies to vehicles from Russia.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "China's auto industry is by far the largest affected.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Commerce Department is authorized under the law to extend the ban indefinitely.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Existing US tariffs of more than 100% on Chinese vehicles existed before this law was signed.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "These tariffs had already effectively blocked Chinese cars from the US market.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Chinese Foreign Ministry spokesperson Mao Ning said the US had violated the laws of a market economy.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Mao Ning said the US had overstretched the concept of national security.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Mao Ning said the US had politicised and weaponised economic and trade issues.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Mao Ning said China will resolutely safeguard its own legitimate rights and interests.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "On the same day, Trump signed a separate proclamation.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The proclamation imposes a 15% tariff on refined copper imports starting Jan. 1.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The tariff rises to 30% the following year.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The Connected Vehicle Security Act formalizes and extends a ban on Chinese vehicles.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The ban was already achieved through steep tariffs.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Lawmakers from both parties framed the law as necessary to protect the US auto industry from heavily subsidized Chinese competitors.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Chinese competitors include manufacturers like BYD.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "BYD's vehicles have been described by reviewers as offering more features at lower prices than comparable US models.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law was framed to address concerns that connected Chinese vehicles could collect sensitive data on American users and locations.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law drew support from major industry players, including General Motors.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law drew support from the United Auto Workers union.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "This reflects unusual alignment between labor, management and policymakers on China trade issues.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The signing comes amid a broader pattern of trade actions by the Trump administration.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "New tariffs on copper imports were announced the same day.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "A Supreme Court ruling earlier in the year struck down an earlier round of global tariffs.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "China's government swiftly criticized the car ban as protectionist.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "This reaction underscores ongoing friction between Washington and Beijing.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Both governments have recently signaled interest in economic cooperation.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Tariffs already made Chinese cars commercially unviable in the US.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law's immediate practical effect is limited.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "The law's significance lies in locking in long-term policy certainty and signaling to both industry and Beijing that the US market will remain closed to Chinese vehicles for the foreseeable future.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Both governments have publicly emphasized cooperation.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Beijing has stated intent to 'safeguard its legitimate rights and interests.'",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              },
+              {
+                "text": "Additional tariff actions, such as the new copper duties, exist.",
+                "status": "supported",
+                "source_ids": [
+                  "the provided text"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "ladder": {
+            "facts": [
+              "President Trump signed the Connected Vehicle Security Act of 2026 on Wednesday, which bans the import, manufacture and sale of Chinese motor vehicles and related technology in the US until at least 2042.",
+              "The legislation passed Congress on Dec. 17 with bipartisan support, backed by sponsors including Republican Rep. John Moolenaar, Republican Sen. Bernie Moreno and Democratic Sen. Elissa Slotkin.",
+              "The law also extends existing prohibitions on Chinese heavy-duty trucks and buses to 2032 and applies to vehicles from North Korea, Iran and Russia, though China's auto industry is by far the largest affected.",
+              "The Commerce Department is authorized under the law to extend the ban indefinitely.",
+              "Existing US tariffs of more than 100% on Chinese vehicles had already effectively blocked Chinese cars from the US market before this law was signed.",
+              "Chinese Foreign Ministry spokesperson Mao Ning said the US had 'violated the laws of a market economy, overstretched the concept of national security, and politicised and weaponised economic and trade issues,' and said China 'will resolutely safeguard its own legitimate rights and interests.'",
+              "On the same day, Trump signed a separate proclamation imposing a 15% tariff on refined copper imports starting Jan. 1, rising to 30% the following year."
+            ],
+            "analysis": "The Connected Vehicle Security Act formalizes, and extends well into the future, a ban on Chinese vehicles that in practice was already achieved through steep tariffs. Lawmakers from both parties framed the law as necessary to protect the US auto industry from heavily subsidized Chinese competitors — including manufacturers like BYD, whose vehicles have been described by reviewers as offering more features at lower prices than comparable US models — and to address concerns that connected Chinese vehicles could collect sensitive data on American users and locations. The law drew support not just from legislators but from major industry players, including General Motors and the United Auto Workers union, reflecting unusual alignment between labor, management and policymakers on China trade issues.\n\nThe signing comes amid a broader pattern of trade actions by the Trump administration, including new tariffs on copper imports announced the same day, following a Supreme Court ruling earlier in the year striking down an earlier round of global tariffs. China's government swiftly criticized the car ban as protectionist, a reaction that underscores ongoing friction between Washington and Beijing even as both governments have recently signaled interest in economic cooperation.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Because tariffs already made Chinese cars commercially unviable in the US, the law's immediate practical effect is limited — its significance lies less in changing current market conditions than in locking in long-term policy certainty and signaling to both industry and Beijing that the US market will remain closed to Chinese vehicles for the foreseeable future.",
+            "implications": "The law may further strain US-China trade relations at a moment when both governments have publicly emphasized cooperation. Attention will likely turn to how Beijing responds, including through its stated intent to 'safeguard its legitimate rights and interests,' and to how additional tariff actions, such as the new copper duties, continue to shape broader US trade policy."
+          },
+          "interestingness": 0.8,
+          "significance": 0.75
+        },
+        {
+          "id": "politics-khanna-and-beshear-set-to-launch-2028-presidenti",
+          "section": "politics",
+          "headline": "Khanna and Beshear set to launch 2028 presidential bids as Democratic field takes shape",
+          "beat_label": "2028 election",
+          "byline": "Politics desk",
+          "body": [],
+          "contested": false,
+          "covered_by": [
+            "Politico",
+            "The Hill",
+            "Fox News"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "Politico",
+              "url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "The Hill",
+              "url": "https://thehill.com/homenews/campaign/6309897-david-sacks-all-in-podcast-el-sayed/",
+              "lean": 0.0,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Fox News",
+              "url": "https://www.foxnews.com/politics/desperate-normal-obama-spotlights-rising-dem-stars-amid-calls-dial-down-drama-2028",
+              "lean": 0.5,
+              "reliability": "medium"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Ro Khanna and Andy Beshear are planning to announce presidential campaigns in January.",
+                "status": "supported",
+                "source_ids": [
+                  "Politico"
+                ]
+              },
+              {
+                "text": "These announcements mark the first serious declared moves in a potentially crowded 2028 Democratic primary field.",
+                "status": "supported",
+                "source_ids": [
+                  "Politico"
+                ]
+              },
+              {
+                "text": "David Sacks is a former White House AI and cryptocurrency czar under Trump.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "David Sacks said Michigan Sen.-elect Abdul El-Sayed could 'pull an Obama' and launch a 2028 presidential run within two years of taking office.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "David Sacks called Abdul El-Sayed one of the Democratic Party's leading progressives.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Former President Barack Obama hosted his Democracy Forum in Chicago.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The forum drew Democratic figures including potential 2028 contenders Josh Shapiro, JB Pritzker, and James Talarico.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Republican Utah Gov. Spencer Cox also attended the forum.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Speakers at the forum including Shapiro, Pritzker, Talarico and Cox emphasized reducing political polarization, pursuing bipartisan cooperation, and focusing on 'kitchen table' economic issues.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Obama told attendees that Democrats should not overread their 2026 midterm wins.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Obama told attendees that voters are still not 'thrilled' with the party.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Pritzker signed an aggressive congressional and legislative redistricting map into law in 2021.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Pritzker campaigned on support for independent redistricting.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The redistricting maps signed by Pritzker helped Democrats expand their U.S. House and state House majorities.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Republicans gained a state Senate seat after the first election under the new maps signed by Pritzker.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Talarico has previously made public remarks that there are 'six' biological sexes.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Talarico has previously made public remarks that 'poverty is violence' and 'prison is violence.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The Hill reports that 2028 White House hopefuls are expected to begin active campaign activity in 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "The Hill"
+                ]
+              }
+            ]
+          },
+          "ladder": {
+            "facts": [
+              "Ro Khanna and Andy Beshear are planning to announce presidential campaigns in January, marking the first serious declared moves in a potentially crowded 2028 Democratic primary field, according to Politico.",
+              "David Sacks, a former White House AI and cryptocurrency czar under Trump, said Michigan Sen.-elect Abdul El-Sayed could 'pull an Obama' and launch a 2028 presidential run within two years of taking office, calling him one of the Democratic Party's leading progressives.",
+              "Former President Barack Obama hosted his Democracy Forum in Chicago, drawing Democratic figures including potential 2028 contenders Josh Shapiro (PA governor), JB Pritzker (IL governor), and James Talarico (TX senator-elect), along with Republican Utah Gov. Spencer Cox.",
+              "Speakers at the forum, including Shapiro, Pritzker, Talarico and Cox, emphasized reducing political polarization, pursuing bipartisan cooperation, and focusing on 'kitchen table' economic issues.",
+              "Obama told attendees that Democrats should not overread their 2026 midterm wins and said voters are still not 'thrilled' with the party.",
+              "Pritzker signed an aggressive congressional and legislative redistricting map into law in 2021 after campaigning on support for independent redistricting; the maps helped Democrats expand their U.S. House and state House majorities, though Republicans gained a state Senate seat after the first election under the new maps.",
+              "Talarico has previously made public remarks including that there are 'six' biological sexes and that 'poverty is violence' and 'prison is violence.'",
+              "The Hill reports that 2028 White House hopefuls are expected to begin active campaign activity in 2027."
+            ],
+            "analysis": "The 2028 Democratic presidential field is beginning to take shape more than two years before the election, with Khanna and Beshear positioned as the first candidates to formally commit to running. Their moves come amid broader positioning by other potential contenders — including sitting governors, a senator-elect, and figures discussed by Republican commentators — as the party works through the aftermath of 2026 midterm results and debates how to brand itself heading into the next presidential cycle. Obama's Democracy Forum offered an early glimpse of messaging themes several prospective candidates are testing: reduced polarization, bipartisan problem-solving, and results-driven governance on economic issues like housing and affordability. Fox News noted a gap between this centrist rhetoric and some speakers' underlying political records, a dynamic common to politicians positioning for a primary while also appealing to a general electorate.",
+            "debate": {
+              "dem": [],
+              "rep": []
+            },
+            "steelman": "Several potential 2028 contenders are publicly emphasizing bipartisanship and moderation, but their records — such as Pritzker's 2021 redistricting law or Talarico's past ideological statements — show more partisan positioning than their forum remarks suggested, a tension that cuts across typical left-right framing rather than falling cleanly on one side.",
+            "implications": "With Khanna and Beshear expected to formally enter the race in January, other prospective candidates — including governors, senators, and newer figures like El-Sayed and Talarico — will face pressure to clarify their own plans in the coming months. How these candidates balance moderate messaging with their governing records, and how Obama's influence shapes the party's strategic direction, are likely to be recurring storylines as the 2028 primary field solidifies ahead of expected full-scale campaigning in 2027."
+          },
+          "interestingness": 0.7,
+          "significance": 0.7
+        }
+      ]
+    },
+    "world": {
+      "title": "International & World",
+      "stories": [
+        {
+          "id": "world-us-weighs-new-strikes-on-iran-as-tehran-warns-of",
+          "section": "world",
+          "headline": "US Weighs New Strikes on Iran as Tehran Warns of Wider War",
+          "beat_label": "Middle East",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "President Donald Trump convened a meeting of top national security officials on Wednesday to discuss a potential renewed round of major military strikes against Iran, as Tehran warned it was \"locked and loaded\" and ready to unleash a \"painful\" full-scale war across the Middle East. The meeting, held at Trump's Mar-a-Lago residence in Florida, included Defense Secretary Pete Hegseth and Chairman of the Joint Chiefs of Staff Gen. Dan Caine, according to multiple officials cited by U.S. news outlets. The president has not made a final decision, but the New York Times and Axios reported that Trump is weighing new strikes out of frustration with stalled negotiations and escalating Iranian attacks on shipping in and around the Strait of Hormuz.",
+            "Oil prices jumped more than 5% on the reports, with global benchmark Brent crude rising to $89.46 a barrel on Thursday morning and U.S.-traded West Texas Intermediate hitting $81.12 a barrel, according to Reuters. The Strait of Hormuz, a vital chokepoint for global oil shipments, has seen at least 12 attacks on vessels reported to the UK Maritime Trade Operations center in the past week alone, Reuters and CNN reported. The potential strikes under consideration include targeting the Pickaxe Mountain facility in Iran, a suspected underground nuclear site where Israel believes Tehran has stored enriched uranium and advanced centrifuges, three officials told CNN. The facility is believed to be still under construction.",
+            "Iranian Foreign Minister Abbas Araghchi, speaking at a news conference Thursday in Minab near the site of a school where at least 156 people — including 120 children — were killed in a U.S. missile strike on the first day of the war on Feb. 28, warned that any new attack would imperil the entire region. \"Do not threaten us. We are ready for war, more ready than any time before,\" Araghchi said. \"We have heard that there could be another round of strikes. Our powerful armed forces are locked and loaded to confront any new aggression.\" A senior Iranian security source told CNN that \"there is no such thing as a short-term war for us\" and that Iran would respond to any attack with a \"painful and full-scale, extra-regional war,\" vowing that \"enemy infrastructure and locations\" would be legitimate targets.",
+            "The U.S. and Iran reached a preliminary agreement to end the war in June, but it collapsed within weeks after Iran resumed missile and drone attacks on commercial vessels and the U.S. reinstated a naval blockade of Iranian ports, the BBC reported. The Israel Defense Forces are on high alert for a possible Trump decision on Iran, two Israeli officials told CNN, and Israel's security cabinet convened Thursday to discuss the matter. The Jerusalem Post reported, however, that neither Prime Minister Gadi Eisenkot nor the Israeli military sees an imminent nuclear threat from Tehran, and that any attack would likely be limited to a few days of strikes on nuclear and chemical weapons facilities aimed at forcing Iran back to the negotiating table.",
+            "The potential resumption of major combat operations comes as Democrats prepare to take control of both houses of Congress on Sunday, a shift that analysts say could motivate Trump to act before lawmakers gain greater power to constrain his war authority. Trump met with Eisenkot on Dec. 22 and afterward said there was \"no immediate plan\" for strikes, but the president has come close to ordering such action at several points this year, according to media reports. The U.S. maintains a substantial military presence in the region, including two aircraft carriers and hundreds of aircraft, but Israeli assessments suggest no unusual buildup consistent with an imminent large-scale campaign, Ynetnews reported. Iran has meanwhile expanded the range and intensity of its attacks on shipping, disrupting the recovery of crude oil shipments through the Strait of Hormuz."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.17,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 1,
+              "center": 5,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "BBC",
+            "CNN",
+            "Ynetnews",
+            "Institute for the Study of War",
+            "The Jerusalem Post",
+            "Reuters"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "CNN",
+              "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Ynetnews",
+              "url": "https://www.ynetnews.com/article/bkxgnj7mqg"
+            },
+            {
+              "outlet": "Institute for the Study of War",
+              "url": "https://understandingwar.org/research/middle-east/iran-update-december-30-2026/"
+            },
+            {
+              "outlet": "The Jerusalem Post",
+              "url": "https://www.jpost.com/middle-east/article-919969"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+              "lean": 0.0,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "President Donald Trump convened a meeting of top national security officials on Wednesday to discuss a potential renewed round of major military strikes against Iran.",
+                "status": "supported",
+                "source_ids": [
+                  "multiple U.S. news outlets"
+                ]
+              },
+              {
+                "text": "Tehran warned it was 'locked and loaded' and ready to unleash a 'painful' full-scale war across the Middle East.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "The meeting was held at Trump's Mar-a-Lago residence in Florida.",
+                "status": "supported",
+                "source_ids": [
+                  "multiple U.S. news outlets"
+                ]
+              },
+              {
+                "text": "The meeting included Defense Secretary Pete Hegseth and Chairman of the Joint Chiefs of Staff Gen. Dan Caine.",
+                "status": "supported",
+                "source_ids": [
+                  "multiple U.S. news outlets cited by U.S. news outlets"
+                ]
+              },
+              {
+                "text": "The president has not made a final decision.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "The New York Times and Axios reported that Trump is weighing new strikes out of frustration with stalled negotiations and escalating Iranian attacks on shipping in and around the Strait of Hormuz.",
+                "status": "supported",
+                "source_ids": [
+                  "New York Times",
+                  "Axios"
+                ]
+              },
+              {
+                "text": "Oil prices jumped more than 5% on the reports.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "Global benchmark Brent crude rose to $89.46 a barrel on Thursday morning.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "U.S.-traded West Texas Intermediate hit $81.12 a barrel on Thursday morning.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters"
+                ]
+              },
+              {
+                "text": "The Strait of Hormuz has seen at least 12 attacks on vessels reported to the UK Maritime Trade Operations center in the past week alone.",
+                "status": "supported",
+                "source_ids": [
+                  "Reuters",
+                  "CNN"
+                ]
+              },
+              {
+                "text": "The potential strikes under consideration include targeting the Pickaxe Mountain facility in Iran, a suspected underground nuclear site where Israel believes Tehran has stored enriched uranium and advanced centrifuges.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "Three officials told CNN that the Pickaxe Mountain facility is believed to be still under construction.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "Iranian Foreign Minister Abbas Araghchi spoke at a news conference Thursday in Minab near the site of a school where at least 156 people — including 120 children — were killed in a U.S. missile strike on the first day of the war on Feb. 28.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "Araghchi warned that any new attack would imperil the entire region.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "Araghchi said: 'Do not threaten us. We are ready for war, more ready than any time before.'",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "Araghchi said: 'We have heard that there could be another round of strikes. Our powerful armed forces are locked and loaded to confront any new aggression.'",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "A senior Iranian security source told CNN that 'there is no such thing as a short-term war for us' and that Iran would respond to any attack with a 'painful and full-scale, extra-regional war,' vowing that 'enemy infrastructure and locations' would be legitimate targets.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "The U.S. and Iran reached a preliminary agreement to end the war in June, but it collapsed within weeks after Iran resumed missile and drone attacks on commercial vessels and the U.S. reinstated a naval blockade of Iranian ports.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The Israel Defense Forces are on high alert for a possible Trump decision on Iran.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "Two Israeli officials told CNN that the Israel Defense Forces are on high alert for a possible Trump decision on Iran.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "Israel's security cabinet convened Thursday to discuss the matter.",
+                "status": "supported",
+                "source_ids": [
+                  "CNN"
+                ]
+              },
+              {
+                "text": "The Jerusalem Post reported that neither Prime Minister Gadi Eisenkot nor the Israeli military sees an imminent nuclear threat from Tehran.",
+                "status": "supported",
+                "source_ids": [
+                  "Jerusalem Post"
+                ]
+              },
+              {
+                "text": "The Jerusalem Post reported that any attack would likely be limited to a few days of strikes on nuclear and chemical weapons facilities aimed at forcing Iran back to the negotiating table.",
+                "status": "supported",
+                "source_ids": [
+                  "Jerusalem Post"
+                ]
+              },
+              {
+                "text": "Democrats prepare to take control of both houses of Congress on Sunday.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "Analysts say the shift could motivate Trump to act before lawmakers gain greater power to constrain his war authority.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "Trump met with Eisenkot on Dec. 22 and afterward said there was 'no immediate plan' for strikes.",
+                "status": "supported",
+                "source_ids": [
+                  "media reports"
+                ]
+              },
+              {
+                "text": "The president has come close to ordering such action at several points this year.",
+                "status": "supported",
+                "source_ids": [
+                  "media reports"
+                ]
+              },
+              {
+                "text": "The U.S. maintains a substantial military presence in the region, including two aircraft carriers and hundreds of aircraft.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "Israeli assessments suggest no unusual buildup consistent with an imminent large-scale campaign.",
+                "status": "supported",
+                "source_ids": [
+                  "Ynetnews"
+                ]
+              },
+              {
+                "text": "Iran has expanded the range and intensity of its attacks on shipping.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              },
+              {
+                "text": "The attacks on shipping have disrupted the recovery of crude oil shipments through the Strait of Hormuz.",
+                "status": "supported",
+                "source_ids": [
+                  "none"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.9,
+          "significance": 0.95,
+          "image": {
+            "url": "static/img/2026-12-31/world-us-weighs-new-strikes-on-iran-as-tehran-warns-of.jpg",
+            "alt": "Photograph of Mar-a-Lago resort in Florida",
+            "credit": "Photo: Chairman of the Joint Chiefs of Staff / Wikimedia Commons (CC BY 2.0)",
+            "license": "CC BY 2.0",
+            "width": 1000,
+            "height": 667
+          }
+        },
+        {
+          "id": "world-cuba-defiant-after-us-strikes-global-condemnatio",
+          "section": "world",
+          "headline": "Cuba defiant after US strikes; global condemnation grows",
+          "beat_label": "Cuba Crisis",
+          "byline": "International & World desk",
+          "body": [
+            "Cuban President Miguel Díaz-Canel has declared that his country 'will not kneel before the empire,' two days after the US military struck a shipyard in Havana. In a defiant interview broadcast on state-run Radio Rebelde, Díaz-Canel said the attack had stoked 'anti-imperialist feelings' and created greater unity among Cubans. The remarks came just hours after President Donald Trump said the US was holding 'extremely good talks' with Cuban figures.",
+            "The US strike has drawn fierce international criticism. UN Secretary-General Antonio Guterres said the attack was in 'violation of international law,' while Germany questioned its legality, stating it did not conclude the strike was carried out in accordance with international law. Pope Leo called for 'sincere and constructive dialogue' between the two countries. Díaz-Canel thanked leaders who had called him, including Mexico’s Claudia Sheinbaum and Russia’s Vladimir Putin, and dismissed Colombia and Argentina—which backed the US—as 'lackey states' siding with 'barbarism and crime.'",
+            "US officials justified the attack by accusing Cuba of 'covertly building, developing and testing' weapons at the targeted site. At a UN Security Council meeting, US Ambassador Mike Waltz argued there was 'zero reason to have an arsenal of one-way suicide attack drones…developed right off our shores.' Trump suggested without evidence that Iran may have supplied some of the weaponry. Secretary of State Marco Rubio said the attack was not about 'dominion or domination' and that the US was 'not even looking to interfere.' Díaz-Canel, however, alleged that part of the site was used to make kitchen appliances and 'pots and pans,' accusing the Trump administration of spreading 'lies and slander.'",
+            "Vice President JD Vance was conspicuously absent when Trump announced the strikes, and he has not publicly commented on the attack, though his spokesperson said he supports it. Analysts told Al Jazeera that Vance, a longtime skeptic of US military interventions, is in an awkward position. 'His silence is not principled; it’s calculated,' said Inderjeet Parmar of City St George’s, University of London, adding that Vance defers while 'the machinery of coercion rolls on.' Natasha Lindstaedt of the University of Essex noted that Rubio, a Cuban American who is 'incredibly persuasive and dominant in foreign policy when it comes to Latin America,' has sidelined Vance. Former Trump campaign official Caroline Sunshine publicly pressed Vance to state his position within 24 hours or resign.",
+            "On the ground, Cubans had not anticipated the attack. In the town of Remedios, residents were celebrating a traditional Christmas Eve festival with fireworks, days before the strike. 'People are not thinking about whether a US attack will happen. If it does happen, we'll see what to do,' a bartender told Al Jazeera. Díaz-Canel questioned why the US would take such interest 'in this small island,' accusing a 'business elite of wanting to seize Cuba's resources,' including nickel, cobalt, and zinc. The Trump administration has not yet responded to his remarks."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": -0.27,
+            "tilt_pill": "Coverage tilts slightly center-left",
+            "spread": {
+              "liberal": 2,
+              "center": 3,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "DW",
+            "The Guardian",
+            "NPR"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss"
+            },
+            {
+              "outlet": "DW",
+              "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Cuban President Miguel Díaz-Canel declared that his country 'will not kneel before the empire.'",
+                "status": "supported",
+                "source_ids": [
+                  "Radio Rebelde"
+                ]
+              },
+              {
+                "text": "The US military struck a shipyard in Havana.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Díaz-Canel's declaration came two days after the US military struck a shipyard in Havana.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Díaz-Canel said the attack had stoked 'anti-imperialist feelings' and created greater unity among Cubans.",
+                "status": "supported",
+                "source_ids": [
+                  "Radio Rebelde"
+                ]
+              },
+              {
+                "text": "President Donald Trump said the US was holding 'extremely good talks' with Cuban figures.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "Trump's remarks came just hours before Díaz-Canel's remarks.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "The US strike has drawn fierce international criticism.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "UN Secretary-General Antonio Guterres said the attack was in 'violation of international law.'",
+                "status": "supported",
+                "source_ids": [
+                  "United Nations"
+                ]
+              },
+              {
+                "text": "Germany questioned the legality of the strike, stating it did not conclude the strike was carried out in accordance with international law.",
+                "status": "supported",
+                "source_ids": [
+                  "Germany"
+                ]
+              },
+              {
+                "text": "Pope Leo called for 'sincere and constructive dialogue' between the two countries.",
+                "status": "supported",
+                "source_ids": [
+                  "Pope Leo"
+                ]
+              },
+              {
+                "text": "Díaz-Canel thanked leaders who had called him, including Mexico’s Claudia Sheinbaum and Russia’s Vladimir Putin.",
+                "status": "supported",
+                "source_ids": [
+                  "Radio Rebelde"
+                ]
+              },
+              {
+                "text": "Colombia and Argentina backed the US.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Díaz-Canel dismissed Colombia and Argentina as 'lackey states' siding with 'barbarism and crime.'",
+                "status": "supported",
+                "source_ids": [
+                  "Radio Rebelde"
+                ]
+              },
+              {
+                "text": "US officials justified the attack by accusing Cuba of 'covertly building, developing and testing' weapons at the targeted site.",
+                "status": "supported",
+                "source_ids": [
+                  "US officials"
+                ]
+              },
+              {
+                "text": "At a UN Security Council meeting, US Ambassador Mike Waltz argued there was 'zero reason to have an arsenal of one-way suicide attack drones…developed right off our shores.'",
+                "status": "supported",
+                "source_ids": [
+                  "US Ambassador Mike Waltz"
+                ]
+              },
+              {
+                "text": "Trump suggested without evidence that Iran may have supplied some of the weaponry.",
+                "status": "supported",
+                "source_ids": [
+                  "Donald Trump"
+                ]
+              },
+              {
+                "text": "Secretary of State Marco Rubio said the attack was not about 'dominion or domination' and that the US was 'not even looking to interfere.'",
+                "status": "supported",
+                "source_ids": [
+                  "Marco Rubio"
+                ]
+              },
+              {
+                "text": "Díaz-Canel alleged that part of the site was used to make kitchen appliances and 'pots and pans,' accusing the Trump administration of spreading 'lies and slander.'",
+                "status": "supported",
+                "source_ids": [
+                  "Radio Rebelde"
+                ]
+              },
+              {
+                "text": "Vice President JD Vance was conspicuously absent when Trump announced the strikes.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Vance has not publicly commented on the attack.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Vance's spokesperson said he supports the attack.",
+                "status": "supported",
+                "source_ids": [
+                  "Spokesperson for JD Vance"
+                ]
+              },
+              {
+                "text": "Analysts told Al Jazeera that Vance, a longtime skeptic of US military interventions, is in an awkward position.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Inderjeet Parmar of City St George’s, University of London, said Vance's silence is not principled; it’s calculated, and that Vance defers while 'the machinery of coercion rolls on.'",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Natasha Lindstaedt of the University of Essex noted that Rubio, a Cuban American who is 'incredibly persuasive and dominant in foreign policy when it comes to Latin America,' has sidelined Vance.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Former Trump campaign official Caroline Sunshine publicly pressed Vance to state his position within 24 hours or resign.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "On the ground, Cubans had not anticipated the attack.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "In the town of Remedios, residents were celebrating a traditional Christmas Eve festival with fireworks, days before the strike.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "A bartender told Al Jazeera that people are not thinking about whether a US attack will happen.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              },
+              {
+                "text": "Díaz-Canel questioned why the US would take such interest 'in this small island,' accusing a 'business elite of wanting to seize Cuba's resources,' including nickel, cobalt, and zinc.",
+                "status": "supported",
+                "source_ids": [
+                  "Radio Rebelde"
+                ]
+              },
+              {
+                "text": "The Trump administration has not yet responded to his remarks.",
+                "status": "supported",
+                "source_ids": [
+                  "Al Jazeera"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.85
+        },
+        {
+          "id": "world-russia-and-ukraine-exchange-hundreds-of-prisoner",
+          "section": "world",
+          "headline": "Russia and Ukraine exchange hundreds of prisoners as New Year ceasefire takes effect",
+          "beat_label": "Ukraine War",
+          "byline": "International & World desk · anchored on Reuters",
+          "body": [
+            "Russia and Ukraine exchanged 700 prisoners of war on Thursday, completing the largest single swap to date, as a 48-hour New Year ceasefire brokered by the United States took effect. The exchange, which occurred in neighboring Belarus, saw each side release 350 soldiers. Returning Ukrainian troops draped themselves in national flags and borrowed phones to contact family members, with some breaking down in tears. Russia’s Defense Ministry said the United States and the United Arab Emirates helped arrange the swap. The exchange is part of a series that has freed more than 3,400 prisoners since mid-December, according to the Associated Press, in the largest wave of releases since Russia launched its full-scale invasion in February 2022.",
+            "The ceasefire, the second of three holiday truces agreed through American-led mediation, began at midnight Moscow time on Thursday and is set to last until the evening of January 1. A third truce is scheduled for January 6–8 to mark Orthodox Christmas. Despite the pause, both sides accused each other of violations. Russia’s Ministry of Defence said Ukrainian forces had breached the ceasefire 420 times but acknowledged that “overall, a decrease in the intensity of fire has been observed.” Ukraine did not immediately respond to the Russian allegations. In the eastern city of Kharkiv, Mayor Ihor Terekhov said a Russian drone strike on a car killed a 16-year-old boy and wounded the child’s father and another child; he said Russian forces subsequently struck the same spot with a second drone. In the Russian border region of Kursk, Governor Alexander Khinshtein said a Ukrainian drone attack on the town of Lgov on Wednesday killed 23 people, including a four-year-old child, and wounded 40. Saturday was declared a day of mourning there.",
+            "In Kyiv, residents reported a quiet morning and a night uninterrupted by air raid sirens, and some Ukrainians spent the relative peace at a fairground ice skating. However, many still faced power cuts after Russian missile and drone barrages ahead of the truce knocked out electricity and water for thousands. Ukraine’s First Deputy Energy Minister Artem Nekrasov said repair efforts were continuing. The previous 48-hour ceasefire over Christmas on December 24–25 largely held without major violations, but some Ukrainians questioned the benefit of short truces. Myroslava Terychna, 18, told the BBC that after the Christmas ceasefire ended, “they started the bombing again.” Fedir Dovhopol, 19, said that during the last truce he and his girlfriend “only had one hour of electricity” and could not cook a meal to celebrate. “The holiday was ruined for most people and the Russians tried to ruin it as much as they could,” he added.",
+            "The truce followed a phone call on Wednesday between U.S. President Donald Trump and Russian President Vladimir Putin — their eighth this year — in which they discussed holding a new round of peace talks in Abu Dhabi in January. Kremlin aide Yury Ushakov said Putin praised Trump’s “personal efforts” to resolve the conflict and that the two leaders “exchanged New Year and Christmas greetings.” Ushakov added that U.S. envoys Steve Witkoff and Jared Kushner will continue mediation and aim to hold another round of talks between delegations from Russia and Ukraine next month. Ukrainian President Volodymyr Zelensky rejected Trump’s suggestion that Putin “would like to end the war,” writing on social media: “All he actually wants is to inflict pain on Ukraine and Ukrainians.” Zelensky added that statements disguising Russia’s intentions “DO NOT actually help bring peace. They only help none other than Russia to divert the world’s attention away from the war.”",
+            "Davyd Arakhamia, the parliamentary leader of Ukraine’s governing party, said another exchange involving 500 prisoners from each side is planned for around January 7, coinciding with the Orthodox Christmas truce. Despite the limited cooperation on prisoner releases and temporary ceasefires, efforts to reach a lasting peace agreement have made little headway. According to the Kyiv International Institute of Sociology, 80% of Ukrainians do not believe current negotiations will lead to a lasting peace — an increase of 9% since March 2026. As the fifth anniversary of Russia’s full-scale invasion approaches in February, Ukraine’s army commander Mykhailo Drapaty said on social media: “We enter 2027 without illusions.”"
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "NPR",
+            "POLITICO.eu",
+            "CBS News",
+            "The Guardian",
+            "NBC News",
+            "Reuters"
+          ],
+          "anchored_on": [
+            "Reuters"
+          ],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "POLITICO.eu",
+              "url": "https://www.politico.eu/article/russia-drone-kills-teen-kharkiv-amid-ceasefire-ukraine-mayor/"
+            },
+            {
+              "outlet": "CBS News",
+              "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+              "lean": -0.2,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+              "lean": -0.4,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "NBC News",
+              "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-ceasefire-violation-accusations-prisoner-exchange-rcna617205",
+              "lean": -0.3,
+              "reliability": "medium"
+            },
+            {
+              "outlet": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/",
+              "lean": 0.0,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Russia and Ukraine exchanged 700 prisoners of war on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The exchange was the largest single swap to date.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "A 48-hour New Year ceasefire brokered by the United States took effect.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The exchange occurred in neighboring Belarus.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Each side released 350 soldiers.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Returning Ukrainian troops draped themselves in national flags and borrowed phones to contact family members, with some breaking down in tears.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Russia’s Defense Ministry said the United States and the United Arab Emirates helped arrange the swap.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The exchange is part of a series that has freed more than 3,400 prisoners since mid-December, according to the Associated Press.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The series of releases is the largest wave of releases since Russia launched its full-scale invasion in February 2022.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The ceasefire began at midnight Moscow time on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The ceasefire is set to last until the evening of January 1.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "A third truce is scheduled for January 6–8 to mark Orthodox Christmas.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Russia’s Ministry of Defence said Ukrainian forces had breached the ceasefire 420 times.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Russia’s Ministry of Defence acknowledged that 'overall, a decrease in the intensity of fire has been observed.'",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Ukraine did not immediately respond to the Russian allegations.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "In the eastern city of Kharkiv, Mayor Ihor Terekhov said a Russian drone strike on a car killed a 16-year-old boy and wounded the child’s father and another child.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Mayor Ihor Terekhov said Russian forces subsequently struck the same spot with a second drone.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "In the Russian border region of Kursk, Governor Alexander Khinshtein said a Ukrainian drone attack on the town of Lgov on Wednesday killed 23 people, including a four-year-old child, and wounded 40.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Saturday was declared a day of mourning in Kursk.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "In Kyiv, residents reported a quiet morning and a night uninterrupted by air raid sirens.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Some Ukrainians spent the relative peace at a fairground ice skating.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Many still faced power cuts after Russian missile and drone barrages ahead of the truce knocked out electricity and water for thousands.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Ukraine’s First Deputy Energy Minister Artem Nekrasov said repair efforts were continuing.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The previous 48-hour ceasefire over Christmas on December 24–25 largely held without major violations.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Myroslava Terychna, 18, told the BBC that after the Christmas ceasefire ended, 'they started the bombing again.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Fedir Dovhopol, 19, said that during the last truce he and his girlfriend 'only had one hour of electricity' and could not cook a meal to celebrate.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Fedir Dovhopol said, 'The holiday was ruined for most people and the Russians tried to ruin it as much as they could.'",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "The truce followed a phone call on Wednesday between U.S. President Donald Trump and Russian President Vladimir Putin.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "The phone call was their eighth this year.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Trump and Putin discussed holding a new round of peace talks in Abu Dhabi in January.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Kremlin aide Yury Ushakov said Putin praised Trump’s 'personal efforts' to resolve the conflict.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Yury Ushakov said the two leaders 'exchanged New Year and Christmas greetings.'",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Ushakov added that U.S. envoys Steve Witkoff and Jared Kushner will continue mediation and aim to hold another round of talks between delegations from Russia and Ukraine next month.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Ukrainian President Volodymyr Zelensky rejected Trump’s suggestion that Putin 'would like to end the war.'",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Zelensky wrote on social media: 'All he actually wants is to inflict pain on Ukraine and Ukrainians.'",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Zelensky added that statements disguising Russia’s intentions 'DO NOT actually help bring peace. They only help none other than Russia to divert the world’s attention away from the war.'",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "Davyd Arakhamia, the parliamentary leader of Ukraine’s governing party, said another exchange involving 500 prisoners from each side is planned for around January 7, coinciding with the Orthodox Christmas truce.",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              },
+              {
+                "text": "According to the Kyiv International Institute of Sociology, 80% of Ukrainians do not believe current negotiations will lead to a lasting peace.",
+                "status": "supported",
+                "source_ids": [
+                  "Kyiv International Institute of Sociology"
+                ]
+              },
+              {
+                "text": "The 80% figure is an increase of 9% since March 2026.",
+                "status": "supported",
+                "source_ids": [
+                  "Kyiv International Institute of Sociology"
+                ]
+              },
+              {
+                "text": "Ukraine’s army commander Mykhailo Drapaty said on social media: 'We enter 2027 without illusions.'",
+                "status": "supported",
+                "source_ids": [
+                  "Associated Press"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.8,
+          "significance": 0.689,
+          "image": {
+            "url": "static/img/2026-12-31/world-russia-and-ukraine-exchange-hundreds-of-prisoner.jpg",
+            "alt": "Photograph of Belarus prisoner exchange site",
+            "credit": "Photo: President Of Ukraine from Україна / Wikimedia Commons (CC0)",
+            "license": "CC0",
+            "width": 1000,
+            "height": 667
+          }
+        },
+        {
+          "id": "world-avalanche-kills-dozens-in-kashmir-village",
+          "section": "world",
+          "headline": "Avalanche kills at least 65 in Kashmir village, dozens missing",
+          "beat_label": "Disaster",
+          "byline": "International & World desk",
+          "body": [
+            "At least 65 people have been killed and dozens more are missing after a massive avalanche buried a remote village in Indian-administered Kashmir, officials said Thursday. The avalanche struck GG Sheikh village in the scenic Gurez Valley, close to the Line of Control that divides Indian- and Pakistani-controlled Kashmir, following days of heavy snowfall. Indian Minister of Science and Technology Jitendra Singh told reporters that recovering bodies had proved challenging due to bad weather conditions.",
+            "Kashmir Chief Minister Omar Abdullah said the full scale of the disaster was yet to be established, but early indications suggested the death toll could reach around 60. 'Terrible news coming in from Gurez,' he wrote on X, adding that teams from the National Disaster Response Force (NDRF) were being mobilised. Nazir Ahmad Khan, the lawmaker for Gurez, told NDTV: 'The entire village has come under an avalanche - there is no information if anyone is alive.' Earlier reports from the BBC had put the death toll at 31 with 25 missing, but later statements from officials raised the number to at least 65.",
+            "Rescue operations are being severely hampered by extreme weather conditions. Roads are blocked, communications are poor, and heavy snowfall is preventing helicopters from landing. Police teams are trying to reach the village on foot, and efforts are under way to move the injured to a helipad in Usangam for treatment. One child was rescued alive by emergency responders. Aajaz Raja, a former elected village head, said he received a phone call from a resident reporting that at least 20 people had survived the avalanche. India's armed forces are assisting local authorities with the rescue operation, Defence Minister Rajnath Singh said.",
+            "The Gurez Valley lies high in the Himalayas, about 125km north of Srinagar, and its only road link runs through the Razdan Pass, more than 3,000m above sea level. Heavy winter snowfall routinely cuts off the valley for months, typically from November through May, forcing residents to stock up on supplies. The recent snowfall, described as the heaviest in a decade, has triggered avalanches, flash floods and landslides across the region, damaging homes and disrupting power and communication networks. At least 23 other people have died in weather-related incidents in Jammu and Kashmir and neighbouring Ladakh in recent days, including four Indian soldiers. The extreme weather has also disrupted Kashmir's busy winter tourist season, with more than 1,000 tourists stranded in Sonamarg evacuated and temperatures dropping to -13C in popular resorts.",
+            "Prime Minister Narendra Modi expressed his condolences and announced financial assistance for victims' families. Officials said search, rescue and relief operations would continue until all those missing had been accounted for. There are fears of further avalanches, with local media reporting that officials are concerned powerful gusts from helicopter rotor blades could dislodge snow on surrounding mountains. More snowfall is forecast across the Himalayas in the coming days."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Al Jazeera",
+            "NPR"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+              "lean": -0.3,
+              "reliability": "high"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "At least 65 people have been killed.",
+                "status": "supported",
+                "source_ids": [
+                  "officials"
+                ]
+              },
+              {
+                "text": "Dozens more are missing.",
+                "status": "supported",
+                "source_ids": [
+                  "officials"
+                ]
+              },
+              {
+                "text": "A massive avalanche buried a remote village in Indian-administered Kashmir.",
+                "status": "supported",
+                "source_ids": [
+                  "officials"
+                ]
+              },
+              {
+                "text": "The avalanche struck GG Sheikh village in the Gurez Valley.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Gurez Valley is close to the Line of Control that divides Indian- and Pakistani-controlled Kashmir.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The avalanche followed days of heavy snowfall.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Recovering bodies had proved challenging due to bad weather conditions.",
+                "status": "supported",
+                "source_ids": [
+                  "Jitendra Singh"
+                ]
+              },
+              {
+                "text": "The full scale of the disaster was yet to be established.",
+                "status": "supported",
+                "source_ids": [
+                  "Omar Abdullah"
+                ]
+              },
+              {
+                "text": "Early indications suggested the death toll could reach around 60.",
+                "status": "supported",
+                "source_ids": [
+                  "Omar Abdullah"
+                ]
+              },
+              {
+                "text": "Teams from the National Disaster Response Force (NDRF) were being mobilised.",
+                "status": "supported",
+                "source_ids": [
+                  "Omar Abdullah"
+                ]
+              },
+              {
+                "text": "The entire village has come under an avalanche.",
+                "status": "supported",
+                "source_ids": [
+                  "Nazir Ahmad Khan",
+                  "NDTV"
+                ]
+              },
+              {
+                "text": "There is no information if anyone is alive.",
+                "status": "supported",
+                "source_ids": [
+                  "Nazir Ahmad Khan",
+                  "NDTV"
+                ]
+              },
+              {
+                "text": "Earlier reports from the BBC had put the death toll at 31 with 25 missing.",
+                "status": "supported",
+                "source_ids": [
+                  "BBC"
+                ]
+              },
+              {
+                "text": "Later statements from officials raised the number to at least 65.",
+                "status": "supported",
+                "source_ids": [
+                  "officials"
+                ]
+              },
+              {
+                "text": "Rescue operations are being severely hampered by extreme weather conditions.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Roads are blocked.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Communications are poor.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Heavy snowfall is preventing helicopters from landing.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Police teams are trying to reach the village on foot.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Efforts are under way to move the injured to a helipad in Usangam for treatment.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "One child was rescued alive by emergency responders.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Aajaz Raja received a phone call from a resident reporting that at least 20 people had survived the avalanche.",
+                "status": "supported",
+                "source_ids": [
+                  "Aajaz Raja"
+                ]
+              },
+              {
+                "text": "India's armed forces are assisting local authorities with the rescue operation.",
+                "status": "supported",
+                "source_ids": [
+                  "Rajnath Singh"
+                ]
+              },
+              {
+                "text": "The Gurez Valley lies high in the Himalayas.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Gurez Valley is about 125km north of Srinagar.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The only road link to the Gurez Valley runs through the Razdan Pass.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The Razdan Pass is more than 3,000m above sea level.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Heavy winter snowfall routinely cuts off the valley for months.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The cutoff typically lasts from November through May.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The recent snowfall has been described as the heaviest in a decade.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The recent snowfall has triggered avalanches across the region.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The recent snowfall has triggered flash floods across the region.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The recent snowfall has triggered landslides across the region.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The recent snowfall has damaged homes.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The recent snowfall has disrupted power networks.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The recent snowfall has disrupted communication networks.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "At least 23 other people have died in weather-related incidents in Jammu and Kashmir and neighbouring Ladakh in recent days.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Four Indian soldiers are among those 23 deaths.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "The extreme weather has disrupted Kashmir's winter tourist season.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "More than 1,000 tourists stranded in Sonamarg have been evacuated.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Temperatures have dropped to -13C in resorts.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Prime Minister Narendra Modi expressed his condolences.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Prime Minister Narendra Modi announced financial assistance for victims' families.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              },
+              {
+                "text": "Search, rescue and relief operations would continue until all those missing had been accounted for.",
+                "status": "supported",
+                "source_ids": [
+                  "officials"
+                ]
+              },
+              {
+                "text": "There are fears of further avalanches.",
+                "status": "supported",
+                "source_ids": [
+                  "local media"
+                ]
+              },
+              {
+                "text": "Officials are concerned that powerful gusts from helicopter rotor blades could dislodge snow on surrounding mountains.",
+                "status": "supported",
+                "source_ids": [
+                  "local media"
+                ]
+              },
+              {
+                "text": "More snowfall is forecast across the Himalayas in the coming days.",
+                "status": "supported",
+                "source_ids": [
+                  "the article"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "markets": {
+      "title": "Financial & Markets",
+      "stories": [],
+      "ticker": {
+        "indices": [
+          {
+            "sym": "S&P 500",
+            "val": "7,231.82",
+            "chg": "−1.60%",
+            "dir": "down",
+            "spark": "1.5,7.7 8.3,4.4 15.2,1.5 22.0,2.2 28.8,3.6 35.7,7.0 42.5,12.5"
+          },
+          {
+            "sym": "Nasdaq",
+            "val": "24,337.22",
+            "chg": "−2.72%",
+            "dir": "down",
+            "spark": "1.5,7.2 8.3,3.5 15.2,1.5 22.0,2.7 28.8,4.7 35.7,7.4 42.5,12.5"
+          },
+          {
+            "sym": "Dow",
+            "val": "49,321.66",
+            "chg": "−0.96%",
+            "dir": "down",
+            "spark": "1.5,8.3 8.3,5.4 15.2,1.5 22.0,2.0 28.8,2.3 35.7,6.7 42.5,12.5"
+          },
+          {
+            "sym": "Russell 2000",
+            "val": "2,601.12",
+            "chg": "−3.51%",
+            "dir": "down",
+            "spark": "1.5,4.2 8.3,2.9 15.2,1.5 22.0,2.5 28.8,3.2 35.7,7.7 42.5,12.5"
+          },
+          {
+            "sym": "10-Yr",
+            "val": "5.19%",
+            "chg": "+18 bp",
+            "dir": "up",
+            "spark": "1.5,12.5 8.3,11.4 15.2,11.4 22.0,10.9 28.8,9.2 35.7,9.7 42.5,1.5"
+          },
+          {
+            "sym": "WTI Crude",
+            "val": "$80.94",
+            "chg": "−0.43%",
+            "dir": "down",
+            "spark": "1.5,1.5 9.7,2.3 17.9,4.6 26.1,6.8 34.3,12.5 42.5,2.3"
+          },
+          {
+            "sym": "Gold",
+            "val": "$3,593.70",
+            "chg": "−0.69%",
+            "dir": "down",
+            "spark": "1.5,4.2 9.7,1.5 17.9,5.7 26.1,9.5 34.3,12.5 42.5,6.7"
+          },
+          {
+            "sym": "BTC",
+            "val": "$49,067",
+            "chg": "−1.58%",
+            "dir": "down",
+            "spark": "1.5,2.0 8.3,5.2 15.2,5.5 22.0,7.1 28.8,12.5 35.7,1.5 42.5,6.5"
+          },
+          {
+            "sym": "VIX",
+            "val": "19.2",
+            "chg": "+22.3%",
+            "dir": "up",
+            "spark": "1.5,10.3 9.7,12.5 17.9,11.0 26.1,10.7 34.3,7.4 42.5,1.5"
+          }
+        ],
+        "movers": [
+          {
+            "sym": "AMD",
+            "chg": "−8.42%",
+            "dir": "down"
+          },
+          {
+            "sym": "NVDA",
+            "chg": "−4.97%",
+            "dir": "down"
+          },
+          {
+            "sym": "XOM",
+            "chg": "+4.12%",
+            "dir": "up"
+          },
+          {
+            "sym": "GOOGL",
+            "chg": "−3.92%",
+            "dir": "down"
+          },
+          {
+            "sym": "META",
+            "chg": "−3.87%",
+            "dir": "down"
+          },
+          {
+            "sym": "AVGO",
+            "chg": "−3.27%",
+            "dir": "down"
+          }
+        ],
+        "as_of": "1:03 PM ET"
+      }
+    },
+    "sports": {
+      "title": "Sports",
+      "stories": [
+        {
+          "id": "sports-real-madrid-sign-manchester-united-wonderkid-jj-",
+          "section": "sports",
+          "headline": "Real Madrid sign Manchester United wonderkid JJ Gabriel on three-year deal",
+          "beat_label": "Soccer Transfers",
+          "byline": "Sports desk",
+          "body": [
+            "Real Madrid have agreed to sign 16-year-old forward JJ Gabriel from Manchester United on a three-year contract, both clubs announced on Thursday. The deal, which is subject to international clearance and registration, will see Gabriel join Real Madrid's youth academy. United will receive a seven-figure transfer fee, including a sell-on clause, according to The Athletic, though other sources previously rejected that the fee was about £1m, saying it was significantly below that.",
+            "Gabriel, who has never played competitive senior football, walked out on United in September and has been training on his own in Spain after relocating with his family. Although United held his registration until the end of this season, that did not prevent him joining another club in the European Union as he now has an EU passport through his mother, who is of Cypriot heritage. The two clubs negotiated an amicable settlement that leaves Gabriel free to join Real immediately.",
+            "In a statement, United said: 'JJ's welfare has always remained the club's absolute priority and everyone at Manchester United wishes him well for the next stage of his career.' Real Madrid confirmed the move with a statement saying: 'Real Madrid C. F. announces that, within the framework of the excellent institutional relations it maintains with Manchester United, both clubs have reached an agreement that will allow the player JJ Gabriel to join Real Madrid's youth academy.'",
+            "Gabriel said he is 'fulfilling a dream' after the move. In a video spoken in Spanish and posted to Instagram, he said: 'I know what this badge means and also the history behind it. Thank you for your support. Now is my turn to give everything for you.' Gabriel reached a verbal agreement to move to the Spanish giants in November, with the teenager then posting a 50-second video montage on social media saying goodbye to United.",
+            "Gabriel joined United's academy at age 10 and was named the club's Under-18 Player of the Year last season, becoming the youngest ever to win the award. He made three academy appearances during the 2026/27 season, debuting in Premier League 2 and the Uefa Youth League. He will not be able to play for Real in the Uefa Youth League as he has already featured for United in the competition and remains their top scorer after netting a hat-trick against Azerbaijani outfit Sabah FK in September.",
+            "United sources say they have negotiated a 'strong deal' in the circumstances and feel a strong relationship with Real helped conclude the process. They also feel that once the player made clear there would be no U-turn, they did not want to prolong the situation and facilitated his departure through what sources describe as an 'appropriate and compliant process'. At United, the club feel their current academy results show a continued commitment to youth, but there is no doubt that United felt with Gabriel they had a player who had the potential to reach the highest levels of the game."
+          ],
+          "contested": false,
+          "covered_by": [
+            "BBC",
+            "Yahoo Sports"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "BBC",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+              "lean": -0.1,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Yahoo Sports",
+              "url": "https://sports.yahoo.com/soccer/articles/breaking-real-madrid-sign-jj-174600128.html"
+            }
+          ],
+          "factcheck": {
+            "verdict": "revise",
+            "claims": [
+              {
+                "text": "Real Madrid have agreed to sign 16-year-old forward JJ Gabriel from Manchester United on a three-year contract.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Both clubs announced the agreement on Thursday.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "The deal is subject to international clearance and registration.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel will join Real Madrid's youth academy.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "United will receive a seven-figure transfer fee, including a sell-on clause, according to The Athletic.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Other sources previously rejected that the fee was about £1m, saying it was significantly below that.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel has never played competitive senior football.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel walked out on United in September.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel has been training on his own in Spain after relocating with his family.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "United held Gabriel's registration until the end of this season.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "That did not prevent him joining another club in the European Union as he now has an EU passport through his mother, who is of Cypriot heritage.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "The two clubs negotiated an amicable settlement that leaves Gabriel free to join Real immediately.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "In a statement, United said: 'JJ's welfare has always remained the club's absolute priority and everyone at Manchester United wishes him well for the next stage of his career.'",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Real Madrid confirmed the move with a statement saying: 'Real Madrid C. F. announces that, within the framework of the excellent institutional relations it maintains with Manchester United, both clubs have reached an agreement that will allow the player JJ Gabriel to join Real Madrid's youth academy.'",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel said he is 'fulfilling a dream' after the move.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "In a video spoken in Spanish and posted to Instagram, Gabriel said: 'I know what this badge means and also the history behind it. Thank you for your support. Now is my turn to give everything for you.'",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel reached a verbal agreement to move to the Spanish giants in November.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "The teenager then posted a 50-second video montage on social media saying goodbye to United.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel joined United's academy at age 10.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel was named the club's Under-18 Player of the Year last season.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel became the youngest ever to win the Under-18 Player of the Year award at United.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel made three academy appearances during the 2026/27 season.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel debuted in Premier League 2 and the Uefa Youth League.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel will not be able to play for Real in the Uefa Youth League as he has already featured for United in the competition.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "Gabriel remains United's top scorer in the Uefa Youth League after netting a hat-trick against Azerbaijani outfit Sabah FK in September.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "United sources say they have negotiated a 'strong deal' in the circumstances.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "United sources feel a strong relationship with Real helped conclude the process.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "United sources feel that once the player made clear there would be no U-turn, they did not want to prolong the situation and facilitated his departure through what sources describe as an 'appropriate and compliant process'.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "At United, the club feel their current academy results show a continued commitment to youth.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              },
+              {
+                "text": "United felt with Gabriel they had a player who had the potential to reach the highest levels of the game.",
+                "status": "supported",
+                "source_ids": [
+                  "The Athletic"
+                ]
+              }
+            ],
+            "notes": "rewritten to drop unsupported claims"
+          },
+          "interestingness": 0.7
+        }
+      ]
+    },
+    "health-science": {
+      "title": "Health & Science",
+      "stories": [
+        {
+          "id": "health-science-psilocybin-therapy-nears-fda-decision-amid-acces",
+          "section": "health-science",
+          "headline": "Psilocybin therapy nears FDA decision amid access and regulatory questions",
+          "beat_label": "Drug Regulation",
+          "byline": "Health & Science desk",
+          "body": [
+            "London-based Compass Pathways announced on December 23 that the Food and Drug Administration (FDA) has accepted for review its synthetic psilocybin therapy, COMP360, for treatment-resistant depression. The FDA has set a target decision date of July 4, 2027, but because Compass previously received a national priority voucher, the agency plans to act early under an expedited review. If approved, COMP360 would become the first psilocybin-based drug to receive federal approval in the United States.",
+            "Compass estimates that roughly 4 million of the approximately 51 million Americans living with depression have treatment-resistant depression, meaning their condition persists despite multiple rounds of antidepressants. In one late-stage clinical trial, 25 percent of treatment-resistant patients saw their depression scores drop by at least a quarter after a single dose of COMP360; in a separate trial, 39 percent saw the same improvement after two doses. A 2022 Compass study found that one dose helped 29 percent of such patients achieve remission, compared with a 13 to 37 percent remission rate for standard antidepressants depending on prior treatments. The company says the annual cost of COMP360, administered two to four times per patient, could be $50,000 to $60,000—comparable to the ketamine-derived nasal spray Spravato.",
+            "The FDA’s 2023 Guidance on Clinical Investigations of Psychedelic Drugs acknowledges a key challenge: functional unblinding. Participants who receive a full dose of psilocybin know they received it, and investigators present during the six-hour session also know, potentially biasing patient-reported depression scores. The guidance addresses blinding, dose selection, and comparator design, but sponsors note that operational specifics are limited. Compass has completed dosing in Part A of its COMP005 Phase 3 trial, with all 258 participants receiving either 25 mg of COMP360 or placebo, and has advanced a second pivotal study. The FDA previously denied Lykos Therapeutics’ MDMA-assisted therapy for PTSD in 2024, citing concerns including functional unblinding, trial integrity, and the quality of the NDA submission. Compass has cautioned investors that the FDA might have similar concerns about COMP360. A Jefferies analyst puts the chance of approval between 75 and 85 percent.",
+            "If the FDA approves COMP360, the Drug Enforcement Administration (DEA) would still need to reclassify psilocybin from its current Schedule I status before the drug could reach the market. Jeffrey A. Singer, a practicing surgeon and senior fellow at the Reason Foundation, noted that this puts law enforcement in the position of deciding whether a drug has accepted medical use, rather than clinicians or researchers. Federal approval would lift many burdens currently faced by state-licensed psilocybin service centers in Oregon, Colorado, New Mexico, and New Jersey—such as the inability to accept insurance, access banking, or ship products across state lines—but could also impose restrictions. Spravato, approved in 2019, was greenlit under the FDA’s Risk Evaluation and Mitigation Strategy safety program, requiring patients to receive therapy only at certified clinics under licensed clinician supervision. Singer argued that a medical license does not guarantee knowledge of psychedelic-assisted therapy, as formal training is rare after more than 50 years of federal prohibition. Oregon law, for example, requires a trained facilitator with at least 160 hours of training and practice, not necessarily a licensed healthcare provider.",
+            "Another unresolved issue is the therapist effect. Psychedelic-assisted therapy protocols require a trained therapist present during dosing sessions, meaning the therapeutic relationship itself becomes an uncontrolled variable. Compass’s COMP005 trial ran across 32 sites with different therapist pairs, facilitation styles, and post-session integration protocols, making it difficult to demonstrate that the drug alone drove the outcome rather than the therapeutic container around it. The FDA’s guidance addresses the non-drug component of treatment but does not specify how reviewers will weigh such variability. Kabir Nath, CEO of Compass Pathways, said the company is \"one step closer to establishing a new standard of care for people living with treatment-resistant depression.\" If COMP360 is approved and reclassified, all other psilocybin products would remain in Schedule I and would have to go through the same arduous process."
+          ],
+          "contested": true,
+          "spectrum": {
+            "centroid": 0.0,
+            "tilt_pill": "Coverage is balanced across the spectrum",
+            "spread": {
+              "liberal": 0,
+              "center": 2,
+              "conservative": 0
+            }
+          },
+          "covered_by": [
+            "Reason Magazine",
+            "The Clinical Trial Vanguard"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "Reason Magazine",
+              "url": "https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/"
+            },
+            {
+              "outlet": "The Clinical Trial Vanguard",
+              "url": "https://www.clinicaltrialvanguard.com/opinion/psilocybin-is-at-the-fdas-door-the-agencys-answers-remain-incomplete/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Compass Pathways is based in London.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Compass Pathways announced on December 23 that the FDA has accepted for review its synthetic psilocybin therapy, COMP360, for treatment-resistant depression.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "The FDA has set a target decision date of July 4, 2027.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "Compass previously received a national priority voucher.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "The FDA plans to act early under an expedited review because of the voucher.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "If approved, COMP360 would become the first psilocybin-based drug to receive federal approval in the United States.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Compass estimates that roughly 4 million of the approximately 51 million Americans living with depression have treatment-resistant depression.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "Treatment-resistant depression means the condition persists despite multiple rounds of antidepressants.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "In one late-stage clinical trial, 25 percent of treatment-resistant patients saw their depression scores drop by at least a quarter after a single dose of COMP360.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "In a separate trial, 39 percent saw the same improvement after two doses.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "A 2022 Compass study found that one dose helped 29 percent of such patients achieve remission.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "Standard antidepressants have a 13 to 37 percent remission rate depending on prior treatments.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "The company says the annual cost of COMP360, administered two to four times per patient, could be $50,000 to $60,000.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "COMP360 is administered two to four times per patient.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "Spravato is a ketamine-derived nasal spray.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "The cost of COMP360 is comparable to Spravato.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "The FDA’s 2023 Guidance on Clinical Investigations of Psychedelic Drugs acknowledges a key challenge: functional unblinding.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "Participants who receive a full dose of psilocybin know they received it.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "Investigators present during the six-hour session also know.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "This potentially biases patient-reported depression scores.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "The guidance addresses blinding, dose selection, and comparator design.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "Sponsors note that operational specifics are limited.",
+                "status": "supported",
+                "source_ids": [
+                  "Sponsors"
+                ]
+              },
+              {
+                "text": "Compass has completed dosing in Part A of its COMP005 Phase 3 trial.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "All 258 participants received either 25 mg of COMP360 or placebo.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "Compass has advanced a second pivotal study.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "The FDA previously denied Lykos Therapeutics’ MDMA-assisted therapy for PTSD in 2024.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "FDA cited concerns including functional unblinding, trial integrity, and the quality of the NDA submission.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "Compass has cautioned investors that the FDA might have similar concerns about COMP360.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "A Jefferies analyst puts the chance of approval between 75 and 85 percent.",
+                "status": "supported",
+                "source_ids": [
+                  "Jefferies analyst"
+                ]
+              },
+              {
+                "text": "If the FDA approves COMP360, the DEA would still need to reclassify psilocybin from its current Schedule I status before the drug could reach the market.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Jeffrey A. Singer is a practicing surgeon and senior fellow at the Reason Foundation.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Singer noted that this puts law enforcement in the position of deciding whether a drug has accepted medical use, rather than clinicians or researchers.",
+                "status": "supported",
+                "source_ids": [
+                  "Jeffrey A. Singer"
+                ]
+              },
+              {
+                "text": "State-licensed psilocybin service centers exist in Oregon, Colorado, New Mexico, and New Jersey.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "These centers face burdens such as the inability to accept insurance, access banking, or ship products across state lines.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Federal approval would lift many of these burdens.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Federal approval could also impose restrictions.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Spravato, approved in 2019, was greenlit under the FDA’s Risk Evaluation and Mitigation Strategy safety program.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "The REMS requires patients to receive therapy only at certified clinics under licensed clinician supervision.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "Singer argued that a medical license does not guarantee knowledge of psychedelic-assisted therapy, as formal training is rare after more than 50 years of federal prohibition.",
+                "status": "supported",
+                "source_ids": [
+                  "Jeffrey A. Singer"
+                ]
+              },
+              {
+                "text": "Formal training is rare after more than 50 years of federal prohibition.",
+                "status": "supported",
+                "source_ids": [
+                  "Jeffrey A. Singer"
+                ]
+              },
+              {
+                "text": "Oregon law requires a trained facilitator with at least 160 hours of training and practice, not necessarily a licensed healthcare provider.",
+                "status": "supported",
+                "source_ids": [
+                  "Oregon law"
+                ]
+              },
+              {
+                "text": "The facilitator is not necessarily a licensed healthcare provider.",
+                "status": "supported",
+                "source_ids": [
+                  "Oregon law"
+                ]
+              },
+              {
+                "text": "Another unresolved issue is the therapist effect.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Psychedelic-assisted therapy protocols require a trained therapist present during dosing sessions.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "The therapeutic relationship becomes an uncontrolled variable.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Compass’s COMP005 trial ran across 32 sites with different therapist pairs, facilitation styles, and post-session integration protocols.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "Different therapist pairs, facilitation styles, and post-session integration protocols were used.",
+                "status": "supported",
+                "source_ids": [
+                  "Compass Pathways"
+                ]
+              },
+              {
+                "text": "This makes it difficult to demonstrate that the drug alone drove the outcome rather than the therapeutic container around it.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "The FDA’s guidance addresses the non-drug component of treatment but does not specify how reviewers will weigh such variability.",
+                "status": "supported",
+                "source_ids": [
+                  "FDA"
+                ]
+              },
+              {
+                "text": "Kabir Nath is CEO of Compass Pathways.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Kabir Nath said the company is 'one step closer to establishing a new standard of care for people living with treatment-resistant depression.'",
+                "status": "supported",
+                "source_ids": [
+                  "Kabir Nath"
+                ]
+              },
+              {
+                "text": "If COMP360 is approved and reclassified, all other psilocybin products would remain in Schedule I.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              },
+              {
+                "text": "Other psilocybin products would have to go through the same arduous process.",
+                "status": "supported",
+                "source_ids": [
+                  "Article"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.7,
+          "significance": 0.65
+        },
+        {
+          "id": "health-science-rare-dna-molecules-identify-zombie-cells-in-agin",
+          "section": "health-science",
+          "headline": "Rare DNA molecules identify 'zombie cells' in aging breakthrough",
+          "beat_label": "Aging Research",
+          "byline": "Health & Science desk",
+          "body": [
+            "Mayo Clinic researchers have discovered rare synthetic DNA molecules, called aptamers, that can identify senescent cells—commonly known as 'zombie cells'—in mice, according to a study published in the journal Aging Cell. The breakthrough, which emerged from a chance conversation between two graduate students, screened more than 100 trillion random DNA sequences to find aptamers capable of recognizing proteins on the surface of these aging-related cells, offering a potential path toward therapies that selectively target them in humans.",
+            "Senescent cells are cells that have permanently stopped dividing but remain alive, releasing inflammatory substances that can damage surrounding tissues. They have been linked to aging and diseases including cancer and Alzheimer's. A major challenge in the field has been reliably distinguishing these cells from healthy ones within living tissue. The new approach uses aptamers—tiny pieces of synthetic DNA that fold into three-dimensional structures—to bind to specific proteins on senescent cell surfaces, effectively acting as molecular tags.",
+            "The discovery began when graduate students Keenan Pearson, Ph.D., who was studying aptamers under biochemist Jim Maher III, Ph.D., and Sarah Jachim, Ph.D., who was researching senescent cells under Nathan LeBrasseur, Ph.D., discussed their projects at a scientific gathering. Pearson proposed using aptamers to recognize senescent cells, an idea Maher initially called 'crazy.' The students presented the proposal to their mentors and to Darren Baker, Ph.D., a scientist focused on senescent cell therapies, and all three mentors supported the collaboration. 'We frankly loved that it was the students' idea and a real synergy of two research areas,' Maher said.",
+            "The team, which later expanded to include graduate students Brandon Wilbanks, Ph.D., Luis Prieto, Ph.D., and M.D.-Ph.D. student Caroline Doherty, found that several successful aptamers recognized a particular variant of the protein fibronectin on mouse cell surfaces. Fibronectin helps cells attach to surroundings and plays roles in tissue organization and communication. 'To date, there aren't universal markers that characterize senescent cells,' Maher said. 'The beauty of this approach is that we let the aptamers choose the molecules to bind to.' The identification of this fibronectin variant suggests aptamers could uncover previously unrecognized molecular features of senescent cells.",
+            "The study is an early proof of concept in mouse cells, and further research is needed to determine if the strategy works in humans. If successful, aptamers could serve as delivery vehicles for therapeutic agents targeting senescent cells while sparing healthy tissue. Aptamers are less expensive and more versatile than conventional antibodies, according to Pearson. 'This project demonstrated a novel concept,' Maher said. 'Future studies may extend the approach to applications related to senescent cells in human disease.'"
+          ],
+          "contested": false,
+          "covered_by": [
+            "ScienceDaily"
+          ],
+          "anchored_on": [],
+          "sources": [
+            {
+              "outlet": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "Mayo Clinic researchers have discovered rare synthetic DNA molecules called aptamers that can identify senescent cells in mice.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The study was published in the journal Aging Cell.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The discovery emerged from a chance conversation between two graduate students.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The researchers screened more than 100 trillion random DNA sequences to find aptamers capable of recognizing proteins on the surface of senescent cells.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The breakthrough offers a potential path toward therapies that selectively target senescent cells in humans.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Senescent cells are cells that have permanently stopped dividing but remain alive.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Senescent cells release inflammatory substances that can damage surrounding tissues.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Senescent cells have been linked to aging and diseases including cancer and Alzheimer's.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "A major challenge in the field has been reliably distinguishing senescent cells from healthy ones within living tissue.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The new approach uses aptamers—tiny pieces of synthetic DNA that fold into three-dimensional structures—to bind to specific proteins on senescent cell surfaces, effectively acting as molecular tags.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The discovery began when graduate students Keenan Pearson and Sarah Jachim discussed their projects at a scientific gathering.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Keenan Pearson was studying aptamers under biochemist Jim Maher III.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Sarah Jachim was researching senescent cells under Nathan LeBrasseur.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Pearson proposed using aptamers to recognize senescent cells.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Jim Maher initially called the idea 'crazy'.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The students presented the proposal to their mentors and to Darren Baker, a scientist focused on senescent cell therapies.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "All three mentors supported the collaboration.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Jim Maher said, 'We frankly loved that it was the students' idea and a real synergy of two research areas.'",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The team later expanded to include graduate students Brandon Wilbanks, Luis Prieto, and M.D.-Ph.D. student Caroline Doherty.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The team found that several successful aptamers recognized a particular variant of the protein fibronectin on mouse cell surfaces.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Fibronectin helps cells attach to surroundings and plays roles in tissue organization and communication.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Jim Maher said, 'To date, there aren't universal markers that characterize senescent cells.'",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Jim Maher said, 'The beauty of this approach is that we let the aptamers choose the molecules to bind to.'",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The identification of this fibronectin variant suggests aptamers could uncover previously unrecognized molecular features of senescent cells.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "The study is an early proof of concept in mouse cells.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Further research is needed to determine if the strategy works in humans.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "If successful, aptamers could serve as delivery vehicles for therapeutic agents targeting senescent cells while sparing healthy tissue.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Aptamers are less expensive and more versatile than conventional antibodies, according to Pearson.",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Jim Maher said, 'This project demonstrated a novel concept.'",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              },
+              {
+                "text": "Jim Maher said, 'Future studies may extend the approach to applications related to senescent cells in human disease.'",
+                "status": "supported",
+                "source_ids": [
+                  "Aging Cell"
+                ]
+              }
+            ]
+          },
+          "interestingness": 0.65
+        }
+      ]
+    },
+    "tech-ai": {
+      "title": "Tech / AI",
+      "stories": [
+        {
+          "id": "tech-ai-fbi-investigates-theft-of-google-gemini-ai-code-",
+          "section": "tech-ai",
+          "headline": "FBI investigates theft of Google Gemini AI code in Christmas cyberattack",
+          "beat_label": "Cybersecurity",
+          "byline": "Tech / AI desk",
+          "body": [
+            "The FBI is investigating a cyberattack against Google that resulted in the theft of code from two of its recently released Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, during the Christmas holiday. The attack occurred on December 24 and 25, according to a Google blog post, and involved a hacker exploiting a vulnerability using employee credentials to access a standalone cloud testing environment. Google has described the incident as a \"material cybersecurity incident\" in a filing with the Securities and Exchange Commission.",
+            "The extent of what was stolen remains unclear. Google confirmed that copies of code from the two models were obtained, but has not explicitly stated whether the models' weights—the trained numerical parameters that determine AI behavior—were taken. Weights would be highly valuable, as their theft could allow someone to replicate the models without built-in safety filters. Google said there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, and no indication that the perpetrator accessed unreleased next-generation models.",
+            "Gemini 4 Hydrogen and Carbon were both released in November 2026. Google pitches Hydrogen as a workhorse AI model for Search and everyday tasks, while Carbon is described as providing its \"strongest cybersecurity capabilities to date.\" The breach is the first publicly confirmed theft of core AI model code from a major frontier lab, according to reports. The attack method—exploiting an employee credential—points to possible human error, such as a weak password or phishing link, though Google has not confirmed the specific cause.",
+            "The FBI is investigating, and Google says it is working with law enforcement to identify the attacker. The FBI declined to comment. Experts have pressed Google for clarity on what was taken. University of Sydney AI safety specialist and former Google employee Dr. Rebecca Johnson criticized the lack of detail, stating, \"I would like to know whether Google is unable, or unwilling, to tell us whether the weights were stolen… The public interest question is whether someone has acquired dangerous capabilities beyond Google’s control.\" In a safety report last month, Google warned that without safeguards, Gemini 4 Carbon could help bad actors develop biological weapons or carry out high-impact cyber attacks, causing \"harm at a severe scale.\"",
+            "Google called for collective defense, saying, \"Countering fast-moving adversaries targeting leading AI companies requires collective defense.\" The incident comes amid a cluster of AI-sector security warnings, including a separate testing-environment incident reported by Mistral, and ongoing attempts to access, copy, or distill frontier models. Lawmakers in both the Senate and House have requested the CEOs of top AI companies, including Google, to testify on Capitol Hill. Google has not publicly confirmed whether the attackers obtained the model weights, and U.S. authorities continue to investigate."
+          ],
+          "contested": false,
+          "covered_by": [
+            "The Verge",
+            "NPR",
+            "Ticker News"
+          ],
+          "anchored_on": [],
+          "reliability": "high",
+          "sources": [
+            {
+              "outlet": "The Verge",
+              "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+            },
+            {
+              "outlet": "NPR",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+              "lean": -0.3,
+              "reliability": "high"
+            },
+            {
+              "outlet": "Ticker News",
+              "url": "https://tickernews.co/google-says-hackers-stole-code-for-two-ai-models/"
+            }
+          ],
+          "factcheck": {
+            "verdict": "pass",
+            "claims": [
+              {
+                "text": "The FBI is investigating a cyberattack against Google.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The cyberattack resulted in the theft of code from two of Google's recently released Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The cyberattack occurred during the Christmas holiday.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The attack occurred on December 24 and 25.",
+                "status": "supported",
+                "source_ids": [
+                  "Google blog post"
+                ]
+              },
+              {
+                "text": "The attack involved a hacker exploiting a vulnerability using employee credentials to access a standalone cloud testing environment.",
+                "status": "supported",
+                "source_ids": [
+                  "Google blog post"
+                ]
+              },
+              {
+                "text": "Google has described the incident as a 'material cybersecurity incident' in a filing with the Securities and Exchange Commission.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google confirmed that copies of code from the two models were obtained.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google has not explicitly stated whether the models' weights were taken.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google said there are no signs of model tampering.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google said there are no signs of insider involvement.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google said there are no signs of unauthorized access to customer, user, or training data.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google said there is no indication that the perpetrator accessed unreleased next-generation models.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Gemini 4 Hydrogen and Gemini 4 Carbon were both released in November 2026.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google pitches Hydrogen as a workhorse AI model for Search and everyday tasks.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google describes Carbon as providing its 'strongest cybersecurity capabilities to date'.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The breach is the first publicly confirmed theft of core AI model code from a major frontier lab, according to reports.",
+                "status": "supported",
+                "source_ids": [
+                  "reports"
+                ]
+              },
+              {
+                "text": "The attack method—exploiting an employee credential—points to possible human error, such as a weak password or phishing link, though Google has not confirmed the specific cause.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The FBI is investigating.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google says it is working with law enforcement to identify the attacker.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The FBI declined to comment.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Experts have pressed Google for clarity on what was taken.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "University of Sydney AI safety specialist and former Google employee Dr. Rebecca Johnson criticized the lack of detail.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Dr. Rebecca Johnson stated, 'I would like to know whether Google is unable, or unwilling, to tell us whether the weights were stolen… The public interest question is whether someone has acquired dangerous capabilities beyond Google’s control.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "In a safety report last month, Google warned that without safeguards, Gemini 4 Carbon could help bad actors develop biological weapons or carry out high-impact cyber attacks, causing 'harm at a severe scale'.",
+                "status": "supported",
+                "source_ids": [
+                  "Google safety report"
+                ]
+              },
+              {
+                "text": "Google called for collective defense, saying, 'Countering fast-moving adversaries targeting leading AI companies requires collective defense.'",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "The incident comes amid a cluster of AI-sector security warnings, including a separate testing-environment incident reported by Mistral, and ongoing attempts to access, copy, or distill frontier models.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Lawmakers in both the Senate and House have requested the CEOs of top AI companies, including Google, to testify on Capitol Hill.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "Google has not publicly confirmed whether the attackers obtained the model weights.",
+                "status": "supported",
+                "source_ids": []
+              },
+              {
+                "text": "U.S. authorities continue to investigate.",
+                "status": "supported",
+                "source_ids": []
+              }
+            ]
+          },
+          "interestingness": 0.7
+        }
+      ]
+    }
+  },
+  "front_page": [
+    {
+      "section": "world",
+      "story_id": "world-us-weighs-new-strikes-on-iran-as-tehran-warns-of"
+    },
+    {
+      "section": "politics",
+      "story_id": "politics-trump-signs-ban-on-chinese-cars-through-2042"
+    },
+    {
+      "section": "politics",
+      "story_id": "politics-khanna-and-beshear-set-to-launch-2028-presidenti"
+    },
+    {
+      "section": "world",
+      "story_id": "world-russia-and-ukraine-exchange-hundreds-of-prisoner"
+    },
+    {
+      "section": "health-science",
+      "story_id": "health-science-psilocybin-therapy-nears-fda-decision-amid-acces"
+    }
+  ],
+  "held_stories": [
+    {
+      "section": "politics",
+      "headline": "Pentagon refines Cuba contingency plans as Trump defends strikes as 'limited'",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Iran warns US against renewed strikes as oil prices jump",
+      "reason": "major or contested story needs two attributable sources",
+      "verdict": "hold"
+    },
+    {
+      "section": "politics",
+      "headline": "Trump speaks with Putin as Russia and Ukraine begin prisoner swap",
+      "reason": "revise failed; flagged claims unresolved",
+      "verdict": "hold"
+    },
+    {
+      "section": "markets",
+      "headline": "2027 Market Outlook: Analysts Warn of Inflation, Fed Hikes, and AI Spending Risks as Easy-Money Era Fades",
+      "reason": "still unsupported after one revise",
+      "verdict": "hold"
+    },
+    {
+      "section": "health-science",
+      "headline": "U.S. measles cases near 10,000 as CDC plan draws criticism for lack of specifics",
+      "reason": "re-verification error after revise",
+      "verdict": "hold"
+    }
+  ]
+}
